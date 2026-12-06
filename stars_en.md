@@ -1,10 +1,11 @@
 # ⭐ GitHub Stars Index
 
-> Updated: 2026-12-05 19:40 UTC · Total: 660
+> Updated: 2026-12-06 11:22 UTC · Total: 661
 
 ---
 
 ## 📑 Index
+- [[#Infisical/infisical|Infisical/infisical]]
 - [[#Sophomoresty/gemini-web2api|Sophomoresty/gemini-web2api]]
 - [[#mxhm11cr/WSM|mxhm11cr/WSM]]
 - [[#tonsky/FiraCode|tonsky/FiraCode]]
@@ -668,10 +669,20 @@
 
 ---
 
+## Infisical/infisical
+
+> [!info]
+> ⭐ 32,253 · TypeScript · 2026-12-06T11:16:35Z  
+> [GitHub](https://github.com/Infisical/infisical) · [Website](https://infisical.com)  
+> `#AI Agent Access` `#DevOps Automation` `#Secrets Management` `#Security Infrastructure` `#acme` `#agents` `#ai-agents` `#certificate-management` `#devsecops` `#environment-variables` `#kubernetes` `#open-source` `#pam` `#pki` `#postgres` `#private-ca` `#privileged-access-management` `#secret-management` `#secret-manager` `#secrets` `#secrets-management` `#security` `#security-tools` `#vault` 
+> Infisical is an open-source security infrastructure platform that centralizes secrets, certificates, keys, privileged access, and AI agent access in one place. It offers a dashboard, secret versioning with point-in-time recovery, scheduled rotation, dynamic secrets, and native syncs to GitHub, Vercel, and AWS. Designed for multi-environment workflows from development to production, it supports cloud or self-hosted deployment, helping teams establish a single source of truth for secrets with leak prevention across modern DevOps and AI agent stacks.
+> <sub>Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.</sub>
+
+---
 ## Sophomoresty/gemini-web2api
 
 > [!info]
-> ⭐ 3,669 · Python · 2026-12-05T11:42:03Z  
+> ⭐ 3,667 · Python · 2026-12-06T07:03:14Z  
 > [GitHub](https://github.com/Sophomoresty/gemini-web2api)  
 > `#AI LLM` `#API Proxy` `#Automation Tool` `#Python` 
 > A single-file Python proxy that converts Google Gemini's web interface into an OpenAI-compatible API with zero auth, zero cost, and cross-platform support. It exposes /v1/chat/completions and /v1/models endpoints, full function calling, SSE streaming, and multiple models (Flash, Thinking, Pro, Auto, Lite) with adjustable reasoning depth via @think=N suffix. Built-in web search and drop-in compatibility with Cherry Studio, ChatBox, OpenAI SDK, Codex CLI, and Gemini CLI let any OpenAI client call Gemini for free.
@@ -681,7 +692,7 @@
 ## mxhm11cr/WSM
 
 > [!info]
-> ⭐ 3,647 · C++ · 2026-12-05T19:28:27Z  
+> ⭐ 3,995 · C++ · 2026-12-06T11:14:51Z  
 > [GitHub](https://github.com/mxhm11cr/WSM)  
 > `#Cross-Platform` `#Virtualized Runtime` `#macOS App Compatibility` `#桌面应用` 
 > WSM, inspired by WSL, runs a virtualized macOS runtime in the Windows background and presents Mac apps as individual windows alongside Windows programs, with taskbar, clipboard and drag-and-drop integration. It supports .dmg/.pkg/.app installers, automated Xcode setup, Metal GPU acceleration via a virtual GPU, and 38 built-in system apps. Version 0.2.5 remains experimental, and running macOS on non-Apple hardware raises licensing concerns.
@@ -691,7 +702,7 @@
 ## tonsky/FiraCode
 
 > [!info]
-> ⭐ 82,223 · Clojure · 2026-12-05T13:38:02Z  
+> ⭐ 82,223 · Clojure · 2026-12-06T06:50:04Z  
 > [GitHub](https://github.com/tonsky/FiraCode)  
 > `#Code Readability` `#OpenType Ligatures` `#Programming Font` `#font` `#ligatures` `#programming-ligatures` 
 > Fira Code is a free monospaced programming font by Nikita Prokopov that introduces ligatures for common multi-character symbols such as ->, <=, and :=. By visually merging these sequences into single logical glyphs, it reduces the cognitive effort to scan and parse code, while the underlying text stays fully ASCII-compatible. Beyond ligatures, it offers composable arrows, character variants, stylistic sets, Powerline and ASCII box-drawing support, and is the first programming font to ship dedicated progress bar glyphs.
@@ -721,7 +732,7 @@
 ## baidu/Unlimited-SVG
 
 > [!info]
-> ⭐ 2,942 · Python · 2026-12-05T19:07:56Z  
+> ⭐ 3,163 · Python · 2026-12-06T11:16:56Z  
 > [GitHub](https://github.com/baidu/Unlimited-SVG)  
 > `#MoE Architecture` `#Multimodal Model` `#SVG Generation` 
 > Unlimited-SVG is an open-source multimodal model from Baidu's ERNIE team that redraws any image as structured, editable SVG code. Built on DeepSeek-OCR, it uses DeepEncoder to compress 2048×2048 images into 1024 vision tokens and a mixture-of-experts decoder activating only ~0.5B parameters per token, sustaining real-time generation beyond 10,000 tokens on a locally deployable model. Ideal for logos, CAD drawings, diagrams, and charts, it offers an efficient alternative to heavy frontier APIs.
@@ -731,7 +742,7 @@
 ## infinitary-labs/infinitary-apps
 
 > [!info]
-> ⭐ 737 · TypeScript · 2026-12-05T19:25:36Z  
+> ⭐ 776 · TypeScript · 2026-12-06T10:53:21Z  
 > [GitHub](https://github.com/infinitary-labs/infinitary-apps) · [Website](https://getinfinitary.com)  
 > `#AI 大模型` `#AI 智能体` `#Automation Tool` `#桌面应用` `#agent-orchestration` `#ai-agents` `#claude` `#codex` `#desktop-app` `#multi-agent` `#open-source` 
 > Infinitary is a free, open-source cross-platform desktop AI studio where a "first mate" agent orchestrates a crew of AI crewmates that each work in parallel on their own isolated task copies. Results and decisions come back as cards, not walls of text. A rigorous engineering stack runs your project's tests, independent reviews and proofs before any merge. Use the Claude, Codex, Grok, Copilot, OpenRouter or custom API subscriptions you already have—no vendor lock-in—with iPhone and iPad companions.
@@ -741,7 +752,7 @@
 ## google-gemini/demolab
 
 > [!info]
-> ⭐ 4,729 · N/A · 2026-12-05T19:27:04Z  
+> ⭐ 4,867 · N/A · 2026-12-06T11:16:49Z  
 > [GitHub](https://github.com/google-gemini/demolab)  
 > `#AI Agents` `#AI 大模型` `#Automation Tools` `#提示工程` 
 > DemoLab is an open library of Agent Skills from Google's Gemini team, featuring deep-research, which orchestrates parallel subagents to verify sources and synthesize cited reports, and gemini-frontend-design, which crafts polished web interfaces. These lightweight, reusable instruction packages give coding agents on-demand craft and workflow guidance. Installable across Claude Code, Cursor, OpenAI Codex, Antigravity, and skills CLIs, they were validated on Gemini 4 models, with judges preferring deep-research over 90% of the time and frontend designs 67%–75% versus alternatives.
@@ -751,7 +762,7 @@
 ## axuitomo/CFST-GUI
 
 > [!info]
-> ⭐ 161 · Go · 2026-12-04T20:48:58Z  
+> ⭐ 163 · Go · 2026-12-06T06:17:20Z  
 > [GitHub](https://github.com/axuitomo/CFST-GUI)  
 > `#Cross-Platform` `#DevOps Automation` `#Network Speed Test` 
 > CFST-GUI is a cross-platform Cloudflare/CDN IP speed test tool built on Wails, Vue and Capacitor, with a shared Go kernel and Vue frontend powering desktop GUI, Linux WebUI and Android. It features a four-stage pipeline—IP pool, TCP latency, trace probing and file download—plus loss-rate and speed-threshold filtering, CSV export, Cloudflare API DNS record reads, and auto-push to Cloudflare, DNSHE, Aliyun DNS and DNSPod, ideal for CDN node selection and network quality evaluation.
@@ -761,7 +772,7 @@
 ## googlefonts/googlesans-code
 
 > [!info]
-> ⭐ 2,589 · Python · 2026-12-03T12:55:31Z  
+> ⭐ 2,590 · Python · 2026-12-06T01:46:06Z  
 > [GitHub](https://github.com/googlefonts/googlesans-code)  
 > `#Programming Font` `#Typography` `#Variable Font` 
 > Google Sans Code is a fixed-width variable font family by Google, derived from its brand typeface aesthetic and crafted specifically for reading and writing code. With a weight axis ranging from 300 to 800, it supports Extended Latin and OpenType stylistic sets, shipping in Roman and Italic variants. Already adopted in Gemini and Android Studio, it ensures character distinctness at small sizes, and is built from glyphspackage sources via the Rust-based fontc compiler with full GitHub Actions CI/CD QA and release pipelines.
@@ -771,7 +782,7 @@
 ## intel/intel-one-mono
 
 > [!info]
-> ⭐ 11,507 · N/A · 2026-12-05T19:31:01Z  
+> ⭐ 11,515 · N/A · 2026-12-06T11:04:38Z  
 > [GitHub](https://github.com/intel/intel-one-mono)  
 > `#Developer Tools` `#OpenType Font` `#Programming Font` 
 > Intel One Mono is an open-source monospaced font family from Intel, crafted by Frere-Jones Type with a panel of low-vision developers to maximize legibility and reduce eyestrain and coding errors. It ships in Light, Regular, Medium, and Bold weights with matching italics, covers 200+ Latin-script languages, and offers programming ligatures and OpenType features in OTF, TTF, WOFF, and WOFF2 formats with manual hinting for cross-platform clarity.
@@ -781,7 +792,7 @@
 ## hunvreus/pagescms
 
 > [!info]
-> ⭐ 4,356 · TypeScript · 2026-12-05T19:21:34Z  
+> ⭐ 4,360 · TypeScript · 2026-12-06T10:06:12Z  
 > [GitHub](https://github.com/hunvreus/pagescms) · [Website](https://pagescms.org)  
 > `#Content Management` `#Git Workflow` `#Static Sites` `#11ty` `#astro` `#cms` `#docusaurus` `#eleventy` `#gatsby` `#hugo` `#jekyll` `#nextjs` `#ssg` `#static-site` `#static-site-generator` `#vitepress` `#vue` `#vuejs` `#vuejs3` `#vuepress` 
 > Pages CMS is an open-source, Git-native content management system that lets teams edit Markdown, YAML, JSON, and media files stored in their GitHub repositories directly from a browser. Every save becomes a Git commit—no API, no migration, no integration required. A simple .pages.yml configuration defines editable fields and collections for non-technical editors. It supports self-hosting on Node.js, Cloudflare Workers, Vercel, and Netlify, making it ideal for collaborative content management on static sites, documentation, and Jamstack projects.
@@ -791,7 +802,7 @@
 ## ZiChuanLan/freebie-radar
 
 > [!info]
-> ⭐ 4,157 · TypeScript · 2026-12-05T19:35:02Z  
+> ⭐ 4,643 · TypeScript · 2026-12-06T11:17:13Z  
 > [GitHub](https://github.com/ZiChuanLan/freebie-radar) · [Website](https://radar.zichuanlan.top)  
 > `#AI LLM` `#Automation Tool` `#News Aggregation` `#Web Crawler` 
 > A self-hosted freebie and news aggregation radar that collects freebies, deals, open-source projects and news from 116 built-in sources spanning developer forums, game platforms, giveaway sites and social feeds. Rule-based pre-filtering with unified blockwords saves AI tokens, then a semantic engine classifies content into six kinds and grades obtain methods (free/conditional/lottery/trial/promo/paid), isolating real freebies from paid deals. Results flow through a 28-category multi-channel web workbench and configurable Telegram routes for instant or batched delivery. Zero external dependencies, one Docker command to deploy.
@@ -801,120 +812,120 @@
 ## CISOfy/lynis
 
 > [!info]
-> ⭐ 16,876 · Shell · 2026-12-05T18:23:10Z  
+> ⭐ 16,880 · Shell · 2026-12-06T09:58:31Z  
 > [GitHub](https://github.com/CISOfy/lynis) · [Website](https://cisofy.com/lynis/)  
-> `#auditing` `#compliance` `#devops` `#devops-tools` `#gdpr` `#hardening` `#hipaa` `#linux` `#pci-dss` `#security-audit` `#security-hardening` `#security-scanner` `#security-tools` `#security-vulnerability` `#shell` `#system-hardening` `#unix` `#vulnerability-assessment` `#vulnerability-detection` `#vulnerability-scanners` 
-> Generation failed
+> `#Security Auditing` `#Shell Script` `#System Hardening` `#auditing` `#compliance` `#devops` `#devops-tools` `#gdpr` `#hardening` `#hipaa` `#linux` `#pci-dss` `#security-audit` `#security-hardening` `#security-scanner` `#security-tools` `#security-vulnerability` `#shell` `#system-hardening` `#unix` `#vulnerability-assessment` `#vulnerability-detection` `#vulnerability-scanners` 
+> Lynis is an open-source security auditing tool built with POSIX shell scripts, running on Linux, macOS, and other UNIX-based systems. It performs an in-depth, read-only local scan to detect configuration weaknesses, vulnerable packages, and hardening gaps. The tool supports compliance testing for HIPAA, ISO27001, and PCI-DSS, providing actionable hardening suggestions and a security score. Agentless and installation-optional, it serves system administrators, auditors, and penetration testers, with plugin support for custom tests.
 > <sub>Lynis - Security auditing tool for Linux, macOS, and UNIX-based systems. Assists with compliance testing (HIPAA/ISO27001/PCI DSS) and system hardening. Agentless, and installation optional.</sub>
 
 ---
 ## nickrunning/wechat-selkies
 
 > [!info]
-> ⭐ 4,917 · Python · 2026-12-05T16:53:52Z  
+> ⭐ 4,935 · Python · 2026-12-06T11:17:41Z  
 > [GitHub](https://github.com/nickrunning/wechat-selkies) · [Website](https://hub.docker.com/r/nickrunning/wechat-selkies)  
-> `#docker` `#qq` `#vnc` `#web` `#wechat` 
-> Generation failed
+> `#AI 智能体` `#Remote Desktop` `#WeChat Automation` `#容器化` `#docker` `#qq` `#vnc` `#web` `#wechat` 
+> wechat-selkies packages the official WeChat and QQ Linux clients inside Docker containers and leverages Selkies WebRTC streaming to deliver browser-based remote access without any local installation. It supports native Chinese input methods, file transfer, persistent data storage, and both AMD64 and ARM64 architectures, with optional GPU hardware acceleration. A standout feature is the installable AI Agent Skill that lets AI agents operate WeChat through an API, making it ideal for server deployment, remote work, and WeChat cloudification.
 > <sub>基于Selkies的Linux网页版微信/QQ，支持AI Agent Skills操作微信，支持本地中文输入法，支持AMD64和ARM64。</sub>
 
 ---
 ## Alisa0808/vox-director
 
 > [!info]
-> ⭐ 3,432 · Python · 2026-12-05T19:04:17Z  
+> ⭐ 3,446 · Python · 2026-12-06T10:56:21Z  
 > [GitHub](https://github.com/Alisa0808/vox-director)  
-> `#ai` `#ai-video` `#claude-code` `#claude-skill` `#collage-video` `#dsh-plugin` `#explainer-video` `#ffmpeg` `#generative-ai` `#llm` `#motion-graphics` `#python` `#text-to-video` `#tts` `#video` `#video-generation` `#vox` 
-> Generation failed
+> `#AI 智能体` `#Automation Tool` `#Video Creation` `#ai` `#ai-video` `#claude-code` `#claude-skill` `#collage-video` `#dsh-plugin` `#explainer-video` `#ffmpeg` `#generative-ai` `#llm` `#motion-graphics` `#python` `#text-to-video` `#tts` `#video` `#video-generation` `#vox` 
+> Vox Director is an agent skill that turns a one-line topic into a finished Vox-style paper-collage explainer or ad video, fully automated end to end on the Atlas Cloud API and local ffmpeg. It handles script, collage keyframes, motion, voice-over, music and captions in one pipeline driven by a single beats.json file. Three input modalities are supported—topic, talking-head video, and a single photo—reusable by any coding agent like Claude Code or Codex. It targets short-form video creation, explainer production, and marketing content automation.
 > <sub>Turn one topic into a finished Vox-style paper-collage explainer/ad video — automated end to end on Atlas Cloud + ffmpeg. An agent skill.</sub>
 
 ---
 ## sobranie2406/modureader
 
 > [!info]
-> ⭐ 651 · Dart · 2026-12-05T15:26:48Z  
+> ⭐ 657 · Dart · 2026-12-06T11:15:42Z  
 > [GitHub](https://github.com/sobranie2406/modureader) · [Website](https://github.com/sobranie2406/modureader/releases/latest)  
-> `#ai` `#dart` `#ebook-reader` `#flutter` `#ocr-recognition` `#oss` `#pdf` `#text-to-speech` `#webdav` 
-> Generation failed
+> `#AI Reading` `#Cross-platform` `#Ebook Reader` `#Flutter` `#ai` `#dart` `#ebook-reader` `#flutter` `#ocr-recognition` `#oss` `#pdf` `#text-to-speech` `#webdav` 
+> Modu Reader is an open-source, cross-platform ebook reader built with Flutter, supporting EPUB, PDF, MOBI, AZW3 and more across Android, iOS, macOS, Windows, Linux and HarmonyOS. It offers scanned PDF cropping and enhancement, on-device OCR, paragraph-level translation, multi-engine TTS, AI-assisted reading with vector indexing, plus annotations, notes and WebDAV/S3 sync. Local reading needs no AI account; online services are optional. Customizable typography, vertical layout, CSS styling and e-ink mode suit deep readers who want books, notes and AI dialogue in one app.
 > <sub>An open-source, cross-platform ebook and PDF reader.</sub>
 
 ---
 ## hacdias/webdav
 
 > [!info]
-> ⭐ 6,033 · Go · 2026-12-05T15:49:25Z  
+> ⭐ 6,034 · Go · 2026-12-06T08:25:39Z  
 > [GitHub](https://github.com/hacdias/webdav)  
-> `#filesystem` `#go` `#http` `#server` `#webdav` 
-> Generation failed
+> `#File Sharing` `#Go` `#WebDAV Server` `#filesystem` `#go` `#http` `#server` `#webdav` 
+> hacdias/webdav is a lightweight standalone WebDAV server written in Go, delivered as a single binary alongside Docker images and Homebrew packages. It supports TLS encryption, per-user authentication, virtual roots, partial file updates, and SabreDAV PATCH extension compatibility. Suitable for remote file access, personal cloud storage, and file sharing scenarios, it runs cross-platform with flexible YAML, JSON, or TOML configuration.
 > <sub>A simple and standalone WebDAV server.</sub>
 
 ---
 ## poco-ai/Agentero
 
 > [!info]
-> ⭐ 3,125 · TypeScript · 2026-12-05T18:43:50Z  
+> ⭐ 3,132 · TypeScript · 2026-12-06T09:19:54Z  
 > [GitHub](https://github.com/poco-ai/Agentero) · [Website](https://agentero.app)  
-> `#academic` `#ai-agents` `#citations` `#desktop-app` `#dsh-plugin` `#knowledge-base` `#literature-review` `#llm` `#mcp` `#pdf` `#rag` `#research` `#research-assistant` `#tauri` `#typescript` `#writing-assistant` 
-> Generation failed
+> `#AI 智能体` `#Academic Research` `#Literature Management` `#桌面应用` `#academic` `#ai-agents` `#citations` `#desktop-app` `#dsh-plugin` `#knowledge-base` `#literature-review` `#llm` `#mcp` `#pdf` `#rag` `#research` `#research-assistant` `#tauri` `#typescript` `#writing-assistant` 
+> Agentero is a local-first research workbench that unifies PDF reading, linked Markdown notes, translation, and LaTeX writing in one window, bridging the context gaps left by Zotero-era toolchains. It connects local agents like Claude Code and Codex via Agent Client Protocol, exposes the knowledge base through a built-in MCP server, and uses on-device PP-DocLayoutV3 layout analysis to parse figures, formulas, and tables into agent-readable Markdown and LaTeX. Papers and notes stay as transparent local files, with S3 sync, SSH remote vaults, and Zotero migration support for researchers collaborating with agents.
 > <sub>Unified research workspace for humans & agents — PDF Q&A with citations, Vault, writing. 为人与 Agent 协作的科研工作台；补齐 Zotero 时代的人机上下文断点。</sub>
 
 ---
 ## txchen/govault
 
 > [!info]
-> ⭐ 346 · Go · 2026-12-04T21:43:41Z  
+> ⭐ 349 · Go · 2026-12-06T10:55:47Z  
 > [GitHub](https://github.com/txchen/govault)  
-> 
-> Generation failed
+> `#Cross-Platform` `#Go` `#Password Management` `#桌面应用` 
+> GoVault is a fast, lightweight, zero-CGO native desktop password manager built with Go and the NSGo framework. It connects to Vaultwarden and Bitwarden-compatible servers across macOS, Linux, and Windows. Key features include an encrypted local cache for offline access, real-time vault synchronization, Touch ID unlock on macOS, and support for logins, cards, SSH keys, and attachments. With self-updating signed builds, it is ideal for users managing self-hosted password vaults who want a nimble native alternative to the official Bitwarden client.
 > <sub>Fast, lightweight, zero-CGO native desktop client for Vaultwarden/Bitwarden in Go and NSGo</sub>
 
 ---
 ## TubeLabHQ/youtube-research-skills
 
 > [!info]
-> ⭐ 466 · JavaScript · 2026-12-05T18:11:12Z  
+> ⭐ 466 · JavaScript · 2026-12-06T02:12:14Z  
 > [GitHub](https://github.com/TubeLabHQ/youtube-research-skills) · [Website](https://tubelab.net/youtube-mcp)  
-> `#agent-skills` `#ai-agents` `#claude-code` `#claude-skills` `#codex` `#codex-skill` `#competitor-analysis` `#content-marketing` `#market-research` `#workflow-automation` `#youtube` `#youtube-research` `#youtube-research-automation` `#youtube-strategy` 
-> Generation failed
+> `#AI 智能体` `#MCP` `#YouTube Research` `#自动化工具` `#agent-skills` `#ai-agents` `#claude-code` `#claude-skills` `#codex` `#codex-skill` `#competitor-analysis` `#content-marketing` `#market-research` `#workflow-automation` `#youtube` `#youtube-research` `#youtube-research-automation` `#youtube-strategy` 
+> TubeLabHQ/youtube-research-skills is a collection of AI agent skills for YouTube research, powered by the TubeLab MCP. It delivers end-to-end workflows including niche discovery, outlier video attribution, competitor teardown, comment and transcript mining, title and thumbnail ideation, monetization risk audit, and sponsor prospecting. Compatible with Claude Code, Cursor, Codex, ChatGPT, and Grok, each skill produces traceable, data-backed findings with linked channels, view counts, outlier ratios, and dates, suited for creators and agency-style research automation.
 > <sub>AI agent skills for YouTube research. Outlier videos, niche finding & validation, competitor research, comment mining, title formulas, thumbnail concepts, script breakdowns, monetization gaps & sponsor prospecting. Powered by TubeLab. Works with Claude Code, Cursor, Codex, ChatGPT, Grok.</sub>
 
 ---
 ## firecrawl/firecrawl
 
 > [!info]
-> ⭐ 217,162 · TypeScript · 2026-12-05T19:35:18Z  
+> ⭐ 217,391 · TypeScript · 2026-12-06T11:15:39Z  
 > [GitHub](https://github.com/firecrawl/firecrawl) · [Website](https://firecrawl.dev)  
-> `#ai` `#ai-agents` `#ai-crawler` `#ai-scraping` `#ai-search` `#crawler` `#data-extraction` `#html-to-markdown` `#llm` `#markdown` `#scraper` `#scraping` `#web-crawler` `#web-data` `#web-data-extraction` `#web-scraper` `#web-scraping` `#web-search` `#webscraping` 
-> Generation failed
+> `#AI Agents` `#Automation Tools` `#网页爬虫` `#ai` `#ai-agents` `#ai-crawler` `#ai-scraping` `#ai-search` `#crawler` `#data-extraction` `#html-to-markdown` `#llm` `#markdown` `#scraper` `#scraping` `#web-crawler` `#web-data` `#web-data-extraction` `#web-scraper` `#web-scraping` `#web-search` `#webscraping` 
+> Firecrawl is knowledge infrastructure that makes AI agents smarter, connecting them to the live web and the Alexandria data provider library through a single API. It supports search, scrape, parse, interact and structured extraction from JavaScript-heavy dynamic pages, returning clean Markdown or JSON to cut token usage. Offered as a local binary, cloud service or self-hosted server with a built-in MCP server, it fits deep research, dataset building, monitoring and real-time retrieval-augmented workflows.
 > <sub>Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.</sub>
 
 ---
 ## bitwarden/agent-access
 
 > [!info]
-> ⭐ 752 · Rust · 2026-12-05T18:57:56Z  
+> ⭐ 753 · Rust · 2026-12-06T11:04:32Z  
 > [GitHub](https://github.com/bitwarden/agent-access)  
-> 
-> Generation failed
+> `#AI Agents` `#Credential Security` `#End-to-End Encryption` 
+> Agent Access by Bitwarden is an open protocol, CLI tool, and Rust SDK that delivers credentials to AI agents and automation systems via an end-to-end encrypted tunnel, without exposing the entire password vault. It supports scoped, human-approved credential requests and environment injection to keep secrets out of LLM context windows. With multi-language bindings including Python, JavaScript/WASM, and Rust, it integrates into agentic workflows, CI runners, and custom software, enabling secure credential access for any provider.
 > <sub>Agent Access is an open protocol, CLI tool, and SDK to provide agents with credentials without exposing their entire vault</sub>
 
 ---
 ## relatedb/relate
 
 > [!info]
-> ⭐ 743 · Rust · 2026-12-05T10:06:55Z  
+> ⭐ 746 · Rust · 2026-12-06T05:26:59Z  
 > [GitHub](https://github.com/relatedb/relate) · [Website](https://relatedb.ai)  
-> `#agent-memory` `#agent-sandbox-tools` `#agentic-ai` `#cypher` `#emedded-database` `#graph-database` `#graphdb` `#neo4j` `#relate` `#relatedb` 
-> Generation failed
+> `#AI 智能体` `#Graph Database` `#Rust` `#agent-memory` `#agent-sandbox-tools` `#agentic-ai` `#cypher` `#emedded-database` `#graph-database` `#graphdb` `#neo4j` `#relate` `#relatedb` 
+> Relate is an open-source embedded, in-memory property-graph database by Neo4j, written in Rust and supporting Cypher 25 (over 97% GQL compliant). Shipped as a single binary with no server to deploy, it persists data via an fsync'd write-ahead log and Parquet checkpoints. Purpose-built for AI agents, it fuses vector similarity search with graph traversal in one Cypher statement, delivers sub-millisecond reads, and provides Python, Node.js, WASM, and Rust bindings plus optional Bolt/HTTP/MCP server access for notebooks, browsers, and edge workloads.
 > <sub>An embedded local, agent-native graph database supporting Cypher 25 written in Rust. Memory or transactional filesystem.</sub>
 
 ---
 ## Vincentwei1021/video-shotcraft
 
 > [!info]
-> ⭐ 25,082 · TypeScript · 2026-12-05T19:30:38Z  
+> ⭐ 25,246 · TypeScript · 2026-12-06T11:17:25Z  
 > [GitHub](https://github.com/Vincentwei1021/video-shotcraft) · [Website](https://vincentwei1021.github.io/video-shotcraft/)  
-> `#agent-skills` `#ai-agents` `#ai-video` `#claude-code` `#claude-code-skills` `#claude-skills` `#codex` `#motion-design` `#motion-graphics` `#product-video` `#promo-video` `#remotion` `#video-generation` `#video-production` 
-> Generation failed
+> `#AI 智能体` `#Product Promo Automation` `#Remotion Video Rendering` `#agent-skills` `#ai-agents` `#ai-video` `#claude-code` `#claude-code-skills` `#claude-skills` `#codex` `#motion-design` `#motion-graphics` `#product-video` `#promo-video` `#remotion` `#video-generation` `#video-production` 
+> video-shotcraft is an AI video skill for Claude Code and Codex that turns real product pages into cinematic, fully editable promo videos. Using 124 shot recipe cards and a Remotion template, the agent captures screenshots, storyboards the film, animates frames in code, syncs to the beat, adds sound design, runs frame QA, and delivers an MP4. It supports a Motion Workbench browser editor and JianYing (CapCut CN) draft export, ideal for product marketing and brand promotion.
 > <sub>AI video skill for Claude Code & Codex — cinematic, editable product promos with Remotion: 124 shot recipe cards, 150 motion previews, beat sync, sound design, Motion Workbench & JianYing (CapCut CN) export.</sub>
 
 ---
@@ -923,25 +934,25 @@
 > [!info]
 > ⭐ 212 · Swift · 2026-12-05T19:31:21Z  
 > [GitHub](https://github.com/fedesanchez0/shader-lab)  
-> `#homeview` `#iphone-duo` `#metal` `#shaders` `#swiftui` `#tvos` `#visionos` `#wallpaper` `#watchos` 
-> Generation failed
+> `#Cross-platform Wallpaper App` `#Graphics Rendering` `#Metal/SwiftUI` `#Shader Playground` `#homeview` `#iphone-duo` `#metal` `#shaders` `#swiftui` `#tvos` `#visionos` `#wallpaper` `#watchos` 
+> Shader Lab is a SwiftUI and Metal playground for live shader experimentation, bundling fifteen effects such as gradients, dithering, a fractal cyanotype, an iridescent sphere, wave, ripple, pinch, fluted glass, chromatic aberration and rain on glass. You drag parameters to see the canvas update in real time, overlay text, save any shader as a wallpaper, and read or share the Metal source on screen. It runs on iPhone, iPad, iPhone Duo, Apple TV, Vision Pro and Apple Watch with tailored layouts.
 > <sub>A playground for live Metal shaders on iPhone, iPad, iPhone Duo, Apple TV, Apple Vision Pro and Apple Watch. Save any shader as a wallpaper.</sub>
 
 ---
 ## Immortal-Protocols/lastbook
 
 > [!info]
-> ⭐ 3,233 · Python · 2026-12-05T19:08:48Z  
+> ⭐ 3,237 · Python · 2026-12-06T05:35:10Z  
 > [GitHub](https://github.com/Immortal-Protocols/lastbook) · [Website](lastbook.org)  
-> 
-> Generation failed
+> `#AI LLM` `#Cross-Platform` `#Offline Knowledge Base` `#Offline Map` 
+> Lastbook is a community-maintained, open-source offline survival library for Mac, Windows, and Linux. It bundles manuals, PDFs, videos, offline encyclopedias (ZIM files), an offline state map with address search, and curated practical guides on a single computer. After one-time setup, everything runs fully offline. An optional local AI, based on Google's Gemma model, answers natural-language questions with citations to library pages. Built for disaster preparedness and societal rebuilding, it targets stable desktop platforms, with a native iPad preview in development. MIT-licensed and contribution-friendly.
 > <sub>Offline knowledge AI, maps and videos for survival and rebuilding</sub>
 
 ---
 ## Edwardxlai/easyread
 
 > [!info]
-> ⭐ 1,484 · Python · 2026-12-05T16:20:46Z  
+> ⭐ 1,485 · Python · 2026-12-06T04:40:18Z  
 > [GitHub](https://github.com/Edwardxlai/easyread) · [Website](https://edwardxlai.github.io/easyread/)  
 > `#AI Models` `#Academic Tool` `#PDF Processing` `#Paper Translation` `#academic` `#arxiv` `#chinese` `#claude-code` `#codex` `#electron` `#llm` `#paper-reading` `#pdf-translator` `#reference-manager` `#research-tool` `#translation` 
 > EasyRead is a local paper reading tool that supports PDF translation, side-by-side comparison, AI Q&A, and reference management. It leverages multiple model APIs to provide comfortable Chinese reading, helping researchers efficiently understand English papers.
@@ -951,7 +962,7 @@
 ## libracoder/kiri
 
 > [!info]
-> ⭐ 16,197 · Rust · 2026-12-05T19:34:52Z  
+> ⭐ 16,322 · Rust · 2026-12-06T11:16:46Z  
 > [GitHub](https://github.com/libracoder/kiri) · [Website](https://runkiri.com)  
 > `#Container Technology` `#Cross-platform` `#Developer Tools` `#Rust` `#containers` `#docker` `#kubernetes` `#linux` `#macos` `#oci` `#windows` 
 > Kiri is a lightweight container runtime written in Rust, compatible with Docker CLI, Compose, and buildx on macOS, Windows, and Linux. It runs containers in a single small Linux VM, starting about 80x faster than Docker Desktop with ~15 MB memory footprint. It offers local domains, HTTPS certificates, a one-command Kubernetes cluster, and a 38-language UI, serving as a fast alternative to Docker Desktop and OrbStack.
@@ -971,7 +982,7 @@
 ## oneamendez/crate-ios
 
 > [!info]
-> ⭐ 564 · Swift · 2026-12-05T00:30:36Z  
+> ⭐ 565 · Swift · 2026-12-06T04:21:48Z  
 > [GitHub](https://github.com/oneamendez/crate-ios) · [Website](https://oneamendez.github.io/crate/)  
 > `#Linux VM` `#Rust` `#Virtualization` `#iOS` 
 > crate is a virtual machine app that runs full Linux distributions on iPhone and iPad, entirely on-device with no remote connection or cloud dependency. Powered by a Rust-based arm64 translation engine that outperforms QEMU TCG, it supports Ubuntu, Debian, and Arch Linux ARM with GPU-accelerated desktops via virglrenderer, ANGLE, and MoltenVK, and is optimized for touch, keyboard, and foldable screens, turning your phone into a real Linux computer that can run developer tools like Claude Code.
@@ -991,7 +1002,7 @@
 ## openfilm/openfilm
 
 > [!info]
-> ⭐ 10,383 · TypeScript · 2026-12-05T19:29:57Z  
+> ⭐ 10,413 · TypeScript · 2026-12-06T11:13:20Z  
 > [GitHub](https://github.com/openfilm/openfilm) · [Website](https://openfilm.dev)  
 > `#AI Video Generation` `#AI 智能体` `#Browser Rendering` `#Web Technologies` `#ai-video` `#claude-code` `#codex` `#coding-agents` `#html` `#motion-graphics` `#video-agent` `#video-editor` 
 > OpenFilm is an open-source AI video agent that turns any coding agent into a video maker. Using a single HTML file with a frame(t) function, it renders each frame in the browser via WebGL, canvas, SVG, or CSS. The Studio editor lets you manually or conversationally refine every element, trim clips on the timeline, and render MP4s—enabling end-to-end video creation without frameworks like Remotion. It works with Codex, Claude Code, and other agents.
@@ -1001,7 +1012,7 @@
 ## vercel-labs/ui
 
 > [!info]
-> ⭐ 8,640 · TypeScript · 2026-12-05T17:20:42Z  
+> ⭐ 8,672 · TypeScript · 2026-12-06T11:01:46Z  
 > [GitHub](https://github.com/vercel-labs/ui) · [Website](https://ui-sdk.dev)  
 > `#AI 智能体` `#Accessibility` `#Cross-framework` `#UI Component Library` `#accessibility` `#agent` `#agents` `#ai` `#angular` `#aria` `#behaviors` `#component` `#component-library` `#headless` `#mcp` `#react` `#solid` `#svelte` `#vue` `#web-components` `#webmcp` 
 > UI SDK is a library of behaviors for AI agents to build next-generation user interfaces. It provides keyboard navigation, focus, selection, dismissal, popups, drag-and-drop, and ARIA accessibility. Built on @ui-sdk/core, it offers adapters for React, Vue, Svelte, Solid, and Web Components, enabling agents to generate UIs seamlessly.
@@ -1011,7 +1022,7 @@
 ## shinyobjectz/raea
 
 > [!info]
-> ⭐ 5,736 · TypeScript · 2026-12-05T18:01:25Z  
+> ⭐ 5,839 · TypeScript · 2026-12-06T11:08:06Z  
 > [GitHub](https://github.com/shinyobjectz/raea) · [Website](https://raea.io)  
 > `#AI Content Generation` `#React/TypeScript` `#Rust/Bevy` `#Video & Game Creation` `#3d` `#agent-skills` `#ai-agents` `#ai-video` `#bevy` `#claude-code` `#game-engine` `#gpu` `#linux` `#macos` `#motion-design` `#motion-graphics` `#react` `#rust` `#typescript` `#video-editing` `#video-rendering` `#wgpu` `#windows` 
 > raea is an AI-oriented rendering engine that lets you describe what to make in natural language, written as React and TypeScript, and rendered on your local GPU for videos, motion graphics, 3D, and games. Built with Rust and Bevy, it supports macOS, Linux, and Windows. It provides a desktop app and CLI tools, integrates with AI agents like Claude Code, and can render frames, play live as a game, export standalone programs, and check quality issues such as clipped text or low contrast. Designed for AI-driven content creation, it enables anyone to generate professional-grade visuals quickly.
@@ -1030,7 +1041,7 @@
 ## tylertms/Stela
 
 > [!info]
-> ⭐ 3,455 · N/A · 2026-12-05T16:31:06Z  
+> ⭐ 3,456 · N/A · 2026-12-06T06:21:26Z  
 > [GitHub](https://github.com/tylertms/Stela)  
 > `#Binary Translation` `#GPU Driver` `#System Software` `#macOS Compatibility` 
 > Stela is a general-purpose Apple Silicon layer for x86-64 PCs. It boots via UEFI, integrating an arm64-to-x86-64 translator (covering 3000+ instructions), a Metal driver for NVIDIA GPUs (AIR to NIR), and an Apple silicon hardware model, enabling macOS 27 to run on Intel/AMD machines. Currently in development, it is slow.
@@ -1040,7 +1051,7 @@
 ## homeassistant-ai/ha-mcp
 
 > [!info]
-> ⭐ 8,285 · Python · 2026-12-05T19:08:39Z  
+> ⭐ 8,293 · Python · 2026-12-06T11:14:36Z  
 > [GitHub](https://github.com/homeassistant-ai/ha-mcp) · [Website](https://homeassistant-ai.github.io/ha-mcp/)  
 > `#AI Automation` `#MCP Protocol` `#Smart Home` `#ai` `#claude` `#hacs` `#home-assistant` `#home-automation` `#llm` `#mcp` `#model-context-protocol` 
 > HA-MCP is a Model Context Protocol server that bridges AI assistants like Claude and ChatGPT with Home Assistant. Built with FastMCP, it exposes 87 tools for natural language configuration and automation of smart home devices. Installs via HACS or the built-in Marketplace, runs in-process, and supports all Home Assistant deployment types.
@@ -1050,7 +1061,7 @@
 ## we-promise/sure
 
 > [!info]
-> ⭐ 19,165 · Ruby · 2026-12-05T19:32:05Z  
+> ⭐ 19,188 · Ruby · 2026-12-06T10:27:53Z  
 > [GitHub](https://github.com/we-promise/sure) · [Website](https://sure.am)  
 > `#AI Assistant` `#FinTech` `#Personal Finance` `#Self-Hosted` 
 > Sure is an open-source personal finance and wealth management app, a community-maintained fork of Maybe Finance. It supports Docker self-hosting and offers multiple clients including browser, macOS desktop, mobile, API, and LLM agents. An AI assistant answers financial questions, helping users track cashflow, net worth, and spending.
@@ -1060,7 +1071,7 @@
 ## CokePokes/AppStorePlus-TrollStore
 
 > [!info]
-> ⭐ 1,178 · N/A · 2026-12-04T15:43:21Z  
+> ⭐ 1,179 · N/A · 2026-12-06T04:45:18Z  
 > [GitHub](https://github.com/CokePokes/AppStorePlus-TrollStore)  
 > `#App Downgrade` `#TrollStore` `#Tweak` `#iOS Jailbreak` 
 > AppStore++ is a TrollStore-based iOS jailbreak tweak that lets users downgrade installed apps to any historical version. It integrates App Store search, version compatibility detection, IPA library management, and app-data backups, with iPad split-view support, offering a convenient app version management solution for jailbroken devices.
@@ -1070,7 +1081,7 @@
 ## Tianyu199509/DeskBox
 
 > [!info]
-> ⭐ 10,409 · C# · 2026-12-05T19:34:30Z  
+> ⭐ 10,461 · C# · 2026-12-06T11:03:17Z  
 > [GitHub](https://github.com/Tianyu199509/DeskBox) · [Website](https://deskbox.fun)  
 > `#.NET Native AOT` `#Desktop Application` `#Desktop Organizer` `#WinUI 3` `#desktop-cleanup` `#desktop-organizer` `#desktop-widget` `#desktop-widgets` `#dotnet10` `#file-management` `#file-organization` `#file-organizer` `#open-source` `#productivity` `#tray-app` `#windows` `#windows-11` `#windows-app-sdk` `#windows-desktop` `#windows-tool` `#winui` `#winui-3` `#winui3` 
 > DeskBox is a free, open-source Windows desktop organizer built with WinUI 3 and .NET 10 Native AOT, offering native-feeling desktop widgets for file organization, todos, search, weather, and music controls. It is local-first, preserves existing file structures, supports Mica and Acrylic materials, works on x64 and ARM64, and provides 13 languages, serving as an open-source alternative to Stardock Fences.
@@ -1090,7 +1101,7 @@
 ## Zleap-AI/SAG-Wiki
 
 > [!info]
-> ⭐ 1,785 · Rust · 2026-12-05T17:49:55Z  
+> ⭐ 1,791 · Rust · 2026-12-06T08:48:24Z  
 > [GitHub](https://github.com/Zleap-AI/SAG-Wiki) · [Website](https://sag-wiki.zleap.com)  
 > `#AI 智能体` `#Knowledge Base` `#Local Search` `#SAG2 Retrieval` `#knowledge-base` `#knowledge-graph` `#rag` `#rust` `#sag` `#sag-wiki` `#wiki` 
 > SAG-Wiki is a lightweight local knowledge base for humans and AI agents, offering ultra-fast indexing and precise retrieval. Built with Rust/Tauri, it indexes a million characters in ~200ms without LLM calls. Its original SAG2 evidence retrieval outperforms RAG/GraphRAG, supports cross-language Q&A, global quick search, and multiple document formats with traceable answers.
@@ -1100,7 +1111,7 @@
 ## janestreet/agent_skills
 
 > [!info]
-> ⭐ 16,517 · N/A · 2026-12-05T19:35:45Z  
+> ⭐ 16,926 · N/A · 2026-12-06T11:16:00Z  
 > [GitHub](https://github.com/janestreet/agent_skills)  
 > `#AI 智能体` `#EdTech` `#提示工程` 
 > Jane Street open-sources a collection of skills for AI agents, each defined by a SKILL.md file. The first skill, socratic-tutor, turns an LLM into a strict personal tutor that teaches any topic via the Socratic method: diagnosis, a 0-5 level skill map, one question at a time, spaced review, and a final assessment. It works with coding agents or plain chatbots by copying the skill directory or pasting the instructions.
@@ -1110,7 +1121,7 @@
 ## threerocks/article2media
 
 > [!info]
-> ⭐ 622 · JavaScript · 2026-12-05T16:16:51Z  
+> ⭐ 627 · JavaScript · 2026-12-06T10:56:08Z  
 > [GitHub](https://github.com/threerocks/article2media)  
 > `#AI 智能体` `#Automation Tool` `#Content Creation` `#agent-skills` `#bilibili` `#chinese` `#claude-code` `#claude-code-plugin` `#claude-code-skill` `#claude-skills` `#codex` `#content-repurposing` `#douyin` `#infographic` `#rednote` `#short-video` `#text-to-video` `#transcript` `#tts` `#video-to-text` `#wechat` `#whisper` `#xiaohongshu` 
 > Open-source Claude Code / Codex Skill that transforms articles or videos into Xiaohongshu cards, WeChat layouts, magazine long images, and AI-narrated short videos. 10 independent capabilities, 21 themes, automated validation, zero npm dependencies, requiring only Node.js 22 and Chrome.
@@ -1120,7 +1131,7 @@
 ## amosblomqvist/learnharness
 
 > [!info]
-> ⭐ 15,558 · TypeScript · 2026-12-05T19:29:45Z  
+> ⭐ 15,696 · TypeScript · 2026-12-06T11:17:21Z  
 > [GitHub](https://github.com/amosblomqvist/learnharness) · [Website](learnharness.ai)  
 > `#AI 智能体` `#EdTech` `#Personalized Learning` `#知识图谱` 
 > LearnHarness is an AI-agent-powered learning tool that measures current understanding, plans dependency paths, teaches step-by-step, and builds a persistent knowledge graph for personalized adaptive learning. Available as a cross-platform desktop app with file attachment and dictation support, it helps users master difficult topics.
@@ -1130,7 +1141,7 @@
 ## reacher-z/Awesome-REA
 
 > [!info]
-> ⭐ 3,972 · Python · 2026-12-05T19:10:28Z  
+> ⭐ 3,996 · Python · 2026-12-06T09:44:36Z  
 > [GitHub](https://github.com/reacher-z/Awesome-REA) · [Website](https://awesomerea.org)  
 > `#Resource Hub` `#Reverse Engineering` `#Security Research` `#agent-skills` `#ai-agents` `#android-reverse-engineering` `#awesome` `#awesome-list` `#awesome-resources` `#binary-analysis` `#decompilation` `#firmware-analysis` `#game-reversing` `#ghidra` `#ios-reverse-engineering` `#javascript-deobfuscation` `#mcp` `#protocol-analysis` `#rea` `#research-papers` `#reverse-engineering` `#static-analysis` `#web-reverse-engineering` 
 > This repository curates tools, case studies, and papers for reverse engineering websites, games, apps, binaries, firmware, and protocols. With over 5,000 resources, all source-reviewed and bilingual, it serves as a comprehensive hub for security research, vulnerability discovery, and software analysis.
@@ -1140,7 +1151,7 @@
 ## storytold/craft-anything
 
 > [!info]
-> ⭐ 49,072 · Rust · 2026-12-05T19:32:13Z  
+> ⭐ 49,362 · Rust · 2026-12-06T11:12:47Z  
 > [GitHub](https://github.com/storytold/craft-anything)  
 > `#AI Development Tool` `#AI 智能体` `#Reverse Engineering` `#Rust` 
 > Craft Anything is an open-source, clean-room engine written in pure Rust that reverse-engineers any website, app, or game. It studies the original with real inspection tools, has an AI coding agent build a new project, then checks the result against the original and iteratively refines it to produce a functionally equivalent clone. Cross-platform for desktop and web.
@@ -1150,7 +1161,7 @@
 ## cloudflare/security-audit-skill
 
 > [!info]
-> ⭐ 82,511 · JavaScript · 2026-12-05T19:27:33Z  
+> ⭐ 82,638 · JavaScript · 2026-12-06T11:15:30Z  
 > [GitHub](https://github.com/cloudflare/security-audit-skill)  
 > `#AI 智能体` `#Automation Tool` `#Security Audit` `#提示工程` 
 > This skill turns a coding agent into a security auditor, orchestrating six phases—reconnaissance, coverage-led hunting, candidate validation, structured output, independent record verification, and target-neutral reporting—to produce machine-readable, independently verified findings for codebase security audits and vulnerability discovery.
@@ -1160,7 +1171,7 @@
 ## HKUDS/DeepTutor
 
 > [!info]
-> ⭐ 65,755 · Python · 2026-12-05T19:26:35Z  
+> ⭐ 65,862 · Python · 2026-12-06T11:14:52Z  
 > [GitHub](https://github.com/HKUDS/DeepTutor) · [Website](http://arxiv.org/abs/2604.26962)  
 > `#AI Education` `#AI 大模型` `#Personalized Learning` `#ai-agents` `#ai-tutor` `#clawbot` `#cli-tool` `#deepresearch` `#interactive-learning` `#learning` `#multi-agent-systems` `#rag` 
 > DeepTutor is a lifelong personalized tutoring system developed by HKUDS, powered by large language models. Available as cross-platform desktop apps for macOS and Windows, it supports multilingual interaction and delivers adaptive learning paths with continuous feedback, enabling students to achieve long-term knowledge mastery—an open-source practice in AI-driven education.
@@ -1170,7 +1181,7 @@
 ## meta/astryx
 
 > [!info]
-> ⭐ 35,036 · TypeScript · 2026-12-05T19:20:07Z  
+> ⭐ 35,154 · TypeScript · 2026-12-06T11:15:28Z  
 > [GitHub](https://github.com/meta/astryx) · [Website](http://astryx.atmeta.com)  
 > `#AI 智能体` `#Design System` `#Frontend Development` `#React` 
 > Astryx is an open-source design system from Meta, built on React 19 and StyleX, offering 150+ accessible components, theming, dark mode, and a CLI. Its open internals allow composition at any level and source ejection, with no styling lock-in, enabling seamless integration with Tailwind and other CSS approaches, designed for both human developers and AI agents.
@@ -1180,7 +1191,7 @@
 ## ppmpreetham/BUI
 
 > [!info]
-> ⭐ 2,829 · C++ · 2026-12-05T18:49:05Z  
+> ⭐ 2,833 · C++ · 2026-12-06T11:07:31Z  
 > [GitHub](https://github.com/ppmpreetham/BUI) · [Website](https://bui.preetham.top)  
 > `#Cross-platform UI` `#GPU Acceleration` `#Multi-language Binding` `#桌面应用` `#blender` `#blender-ui` `#bui` `#cplusplus` `#dlang` `#gpui` `#gpui-kit` `#lua` `#python` `#rust` 
 > BUI decouples Blender's decades-optimized GPU-accelerated GUI into a standalone library, supporting Python, Rust, JavaScript (React/Svelte), C, C++, and Dear ImGui. It delivers high energy efficiency, low memory footprint, and blazing-fast rendering across Windows, Linux, and macOS, ideal for building high-performance desktop UIs.
@@ -1190,7 +1201,7 @@
 ## Minglink/dsh-workflows
 
 > [!info]
-> ⭐ 325 · Python · 2026-12-05T10:34:48Z  
+> ⭐ 326 · Python · 2026-12-06T00:46:20Z  
 > [GitHub](https://github.com/Minglink/dsh-workflows)  
 > `#AI Security` `#AI 大模型` `#Workflow Automation` `#提示工程` `#adversarial-robustness` `#ai-agents` `#ai-safety` `#arxiv-research` `#cot-safety` `#deepseek` `#deepseek-harness` `#dsh-workflow-lite` `#jailbreak-research` `#llm-evaluation` `#llm-security` `#mcp-security` `#open-source` `#openorigin` `#prompt-engineering` `#red-teaming` `#reverse-engineering` `#workflow` 
 > dsh-workflows is a ready-to-use workflow package for the dsh-jailbreak-workflow plugin. Its first workflow, 'Armor Breaking', automates systematic jailbreak research on target LLMs via a 15-step pipeline covering probe testing, refusal pattern analysis, customized jailbreak word generation, API validation, and three-part output. Bundled Skill includes 10 test scripts and 4 prompt templates, lowering the barrier for LLM security research.
@@ -1200,7 +1211,7 @@
 ## hmjz100/LinkSwift
 
 > [!info]
-> ⭐ 42,512 · JavaScript · 2026-12-05T18:58:14Z  
+> ⭐ 42,614 · JavaScript · 2026-12-06T10:58:58Z  
 > [GitHub](https://github.com/hmjz100/LinkSwift) · [Website](https://github.com/hmjz100/LinkSwift/raw/main/%EF%BC%88%E6%94%B9%EF%BC%89%E7%BD%91%E7%9B%98%E7%9B%B4%E9%93%BE%E4%B8%8B%E8%BD%BD%E5%8A%A9%E6%89%8B.user.js)  
 > `#Cloud Drive Downloader` `#Direct Link Extraction` `#JavaScript` `#Userscript` `#123pan` `#aliyun-drive` `#aliyunpan` `#aria2` `#baidu` `#baidu-netdisk` `#baidunetdisk` `#baidupan` `#baiduyun` `#guangya-netdisk` `#motrix` `#quark-netdisk` `#tampermonkey` `#tampermonkey-script` `#tampermonkey-userscript` `#tianyi-netdisk` `#uc-netdisk` `#userscript` `#xunlei-netdisk` `#yidong-netdisk` 
 > LinkSwift is a JavaScript-based cloud drive direct link downloader supporting eight major cloud drives including Baidu, Aliyun, China Mobile, Tianyi, Xunlei, Quark, UC, and 123pan. By injecting scripts to parse page requests, it bypasses client restrictions and directly obtains file download URLs, improving download efficiency. Suitable for batch or high-speed downloads, featuring multi-drive compatibility, continuous updates, and open-source free.
@@ -1210,7 +1221,7 @@
 ## xixu-me/xget
 
 > [!info]
-> ⭐ 8,216 · JavaScript · 2026-12-05T12:04:43Z  
+> ⭐ 8,217 · JavaScript · 2026-12-06T04:42:42Z  
 > [GitHub](https://github.com/xixu-me/xget) · [Website](https://xuc.xi-xu.me)  
 > `#AI Video Generation` `#Developer Tools` `#Edge Computing` `#Resource Acceleration` `#agent-skills` `#xget` 
 > Xget is an ultra-high-performance, secure, all-in-one acceleration engine for developer resources. It accelerates the retrieval of models, datasets, and packages, supports browser extensions and edge platform deployment, and can turn resources into talking-head videos without timeline editing, boosting development and content creation efficiency.
@@ -1220,7 +1231,7 @@
 ## hirotomasato/jiofarm
 
 > [!info]
-> ⭐ 429 · Python · 2026-12-05T08:54:15Z  
+> ⭐ 428 · Python · 2026-12-06T05:49:01Z  
 > [GitHub](https://github.com/hirotomasato/jiofarm)  
 > `#Automation Tool` `#Live Dashboard` `#Python` 
 > JioFarm is a Python automation tool that rents virtual Jio numbers to hunt Google AI Pro/Gemini Pro redeem links via Jio selfcare. Features modular multi-provider architecture, Rich live dashboard, and Telegram notifications.
@@ -1229,7 +1240,7 @@
 ## ProxyShard/ShardBrowser
 
 > [!info]
-> ⭐ 1,917 · TypeScript · 2026-12-05T19:31:24Z  
+> ⭐ 1,923 · TypeScript · 2026-12-06T11:17:49Z  
 > [GitHub](https://github.com/ProxyShard/ShardBrowser)  
 > `#Anti-Detect Browser` `#Fingerprint Spoofing` `#Multi-Accounting` `#网页爬虫` `#ai-agents` `#anti-detect-browser` `#antidetect-browser` `#browser-fingerprinting` `#chromium` `#fingerprint` `#headless-browser` `#headless-chrome` `#multi-accounting` `#playwright` `#proxy` `#proxyshard` `#puppeteer` `#quic` `#stealth-browser` `#tauri` `#udp` `#web-scraping` `#webrtc` `#webscraping` 
 > ShardX is a free, open-source anti-detect browser launcher built on a patched Chromium 152 engine with deep fingerprint spoofing across WebGL, WebGPU, Client Hints, fonts, and TLS layers. It bundles 220+ device profiles, supports stable QUIC and WebRTC over SOCKS5 proxies, and provides multi-language SDKs for Python, Node.js, and Rust along with a local API and MCP server. Designed by the ProxyShard team, it is ideal for web scraping and multi-account management workflows at scale.
@@ -1249,7 +1260,7 @@
 ## yetone/magpie
 
 > [!info]
-> ⭐ 45,977 · Go · 2026-12-05T19:30:01Z  
+> ⭐ 46,090 · Go · 2026-12-06T11:16:49Z  
 > [GitHub](https://github.com/yetone/magpie) · [Website](https://usemagpie.ai)  
 > `#AI Agents` `#Automation Tool` `#Cross-platform` `#桌面应用` `#ai-agents` `#chatgpt` `#claude` `#claude-code` `#codex` `#deepseek` `#gemini-cli` `#github-copilot` `#glm` `#kimi` `#linux` `#llm` `#llm-gateway` `#macos` `#windows` 
 > Magpie is a cross-platform local gateway that centralizes model configuration for multiple AI coding agents including Claude Code, Codex, and Gemini CLI. It supports multi-provider switching, automatic failover when quotas are exhausted, and provides menu bar, TUI, Web UI, and CLI interfaces. Developers can flexibly pair any agent with any model across macOS, Windows, Linux, Docker, and Termux environments. One unified app manages all agent configs, provider keys, and routing rules, ensuring seamless model switching without manual intervention or downtime.
@@ -1259,7 +1270,7 @@
 ## DuarteSantos8/openGym
 
 > [!info]
-> ⭐ 25,599 · JavaScript · 2026-12-05T19:35:28Z  
+> ⭐ 25,673 · JavaScript · 2026-12-06T11:14:56Z  
 > [GitHub](https://github.com/DuarteSantos8/openGym) · [Website](https://opengym.ch)  
 > `#Cross-platform` `#Fitness Management` `#数据可视化` `#私有化部署` `#apple-watch` `#bodyweight` `#docker` `#fitness` `#fitness-tracker` `#gym` `#health` `#ios` `#mcp` `#nodejs` `#passkeys` `#progressive-web-applications` `#pwa` `#react` `#self-hosted` `#self-hosting` `#vite` `#webauthn` `#weightlifting` `#workout-tracker` 
 > openGym is a self-hosted gym and body-weight tracker that lets you plan weekly routines, log every set including supersets, warm-ups, and cardio, and visualize which muscles are trained, fatigued, or detrained. It supports cross-device sync, passkey login, and data import from FitNotes, Strong, and Hevy. Your data stays on your own server, giving you full ownership and privacy. Available as a web app and Android APK, it's a privacy-first, open-source alternative to commercial fitness subscriptions, with stats dashboards featuring heatmaps, charts, and personal records.
@@ -1269,7 +1280,7 @@
 ## since2006/shell-rs
 
 > [!info]
-> ⭐ 922 · Rust · 2026-12-05T14:23:32Z  
+> ⭐ 923 · Rust · 2026-12-06T08:24:16Z  
 > [GitHub](https://github.com/since2006/shell-rs) · [Website](https://shellrs.com)  
 > `#Cross-Platform` `#Desktop Application` `#GPU Rendering` `#Rust` `#ai-agents` `#cross-platform` `#desktop-app` `#devops` `#gpu` `#gpui` `#jump-host` `#port-forwarding` `#rust` `#sftp` `#sftp-client` `#ssh` `#ssh-client` `#terminal` `#terminal-emulator` `#winscp` `#xshell` 
 > ShellRS is a high-performance, cross-platform native SSH client written in Rust, featuring GPU-accelerated rendering powered by the GPUI framework from the Zed editor. It unifies Xshell-style host management, tabbed terminals, WinSCP-style dual-pane SFTP file transfer, and SSH port forwarding into a single integrated window. The client supports multi-level jump hosts, HTTP and SOCKS5 proxy connections, and stores credentials securely in the system keychain. With no Electron or JVM dependencies, it delivers native performance. A built-in CLI tool also enables AI agents like Claude Code to execute commands and transfer files on saved hosts.
@@ -1279,7 +1290,7 @@
 ## MengMengCode/VoCat
 
 > [!info]
-> ⭐ 1,429 · Go · 2026-12-05T14:15:34Z  
+> ⭐ 1,433 · Go · 2026-12-06T11:01:11Z  
 > [GitHub](https://github.com/MengMengCode/VoCat)  
 > `#Cellular Modem Management` `#IoT` `#Web Control Panel` 
 > Vocat is an open-source web control panel for Quectel EC20/EC25 cellular modems, integrating modem discovery, radio monitoring, AT/USSD terminals, SMS, WiFi Calling, eSIM management, network selection, and proxy routing. Built with Go and React, it deploys as a single binary with multi-arch Docker support.
@@ -1299,7 +1310,7 @@
 ## jhaizhou-ops/d2r-mobile
 
 > [!info]
-> ⭐ 5,439 · C · 2026-12-05T17:36:13Z  
+> ⭐ 5,441 · C · 2026-12-06T09:03:14Z  
 > [GitHub](https://github.com/jhaizhou-ops/d2r-mobile)  
 > `#Compatibility Layer` `#Game Porting` `#Metal` `#Native Execution` `#android` `#compatibility-layer` `#diablo-2-resurrected` `#diablo2` `#game-port` `#harmonyos` `#ios` `#ipad` `#iphone` `#mac` `#macos` `#metal` `#reign-of-the-warlock` `#vulkan` 
 > Open-source iOS/macOS compatibility layer for Diablo II: Resurrected with Reign of the Warlock. Runs the Switch build natively on Apple devices via aarch64 execution and Metal graphics reimplementation, with full touch controls and 60 fps.
@@ -1329,7 +1340,7 @@
 ## morluto/rea
 
 > [!info]
-> ⭐ 490,365 · TypeScript · 2026-12-05T19:33:41Z  
+> ⭐ 490,879 · TypeScript · 2026-12-06T11:17:00Z  
 > [GitHub](https://github.com/morluto/rea) · [Website](https://rea.tools)  
 > `#AI Agents` `#Cross-platform Analysis` `#MCP Protocol` `#Reverse Engineering` `#agent-skills` `#ai` `#android` `#claude-code` `#cli` `#cpp` `#dsh-plugin` `#html` `#java` `#javascript` `#linux` `#mcp` `#nodejs` `#python` `#rea` `#react` `#rust` `#security` `#touhou` `#typescript` 
 > REA is an MCP-based reverse engineering agent framework supporting multi-platform analysis of native binaries, JavaScript/Electron apps, .NET assemblies, and websites. It connects to Hopper, Ghidra, and IDA for local code inspection and behavioral reverse engineering with evidence-backed conclusions, ideal for competitive analysis and security research.
@@ -1339,7 +1350,7 @@
 ## Quincunx33/Ai-jailbreak
 
 > [!info]
-> ⭐ 692 · HTML · 2026-12-05T17:16:01Z  
+> ⭐ 696 · HTML · 2026-12-06T10:16:36Z  
 > [GitHub](https://github.com/Quincunx33/Ai-jailbreak) · [Website](https://quincunx33.github.io/Ai-jailbreak/)  
 > `#AI Safety` `#Red-Teaming` `#提示工程` `#ai-jailbreak` `#ai-jailbreak-prompts` `#ai-jailbreak-universal` `#ai-prompt` `#chatgpt` `#claude` `#deepseek` `#gemini` `#grok` `#jailbreak` `#jailbreak-codes` `#jailbreak-prompts` `#jailbreak-research` `#jailbreak-script` `#jailbreak-tweak` `#jailbreak-working-script` `#jailbreaking` 
 > A curated collection of jailbreak prompts and adversarial techniques for frontier AI models like GPT-5, Gemini 3, and Llama 4. Covers six core methods including role confusion, semantic hypnosis, reasoning-trace injection, and multilingual obfuscation for AI safety research and red-teaming.
@@ -1359,7 +1370,7 @@
 ## Panniantong/Agent-Reach
 
 > [!info]
-> ⭐ 117,374 · Python · 2026-12-05T19:21:47Z  
+> ⭐ 117,506 · Python · 2026-12-06T11:14:25Z  
 > [GitHub](https://github.com/Panniantong/Agent-Reach)  
 > `#AI 智能体` `#Cross-platform` `#网页爬虫` `#自动化工具` `#agent-infrastructure` `#ai-agent` `#ai-search` `#automation` `#bilibili` `#claude-code` `#cli` `#cursor` `#free-api` `#llm-tools` `#mcp` `#python` `#reddit-scraper` `#twitter-scraper` `#web-scraper` `#xiaohongshu` `#youtube-transcript` 
 > Agent-Reach is a CLI tool that equips AI agents with cross-platform internet access across Twitter, Reddit, YouTube, Bilibili, and XiaoHongShu. It automatically handles authentication, anti-bot measures, and data cleaning—zero API fees, one command to install.
@@ -1369,7 +1380,7 @@
 ## General-Legal/legal-templates
 
 > [!info]
-> ⭐ 3,833 · Python · 2026-12-05T15:24:47Z  
+> ⭐ 3,837 · Python · 2026-12-05T23:17:17Z  
 > [GitHub](https://github.com/General-Legal/legal-templates)  
 > `#LLM Optimization` `#LegalTech` `#Open Source Templates` 
 > A CC0-licensed collection of 12 attorney-drafted legal templates for startups and tech companies, covering NDAs, MSAs, privacy policies, and DPAs. Available in LLM-optimized Markdown and .docx formats, ideal for AI-powered legal document generation.
@@ -1379,7 +1390,7 @@
 ## yibaiba/hideck
 
 > [!info]
-> ⭐ 371 · Go · 2026-12-05T15:21:02Z  
+> ⭐ 373 · Go · 2026-12-05T21:14:24Z  
 > [GitHub](https://github.com/yibaiba/hideck)  
 > `#Go` `#IoT` `#Self-hosted Console` `#Vue 3` 
 > HiDeck is a self-hosted web console for managing Qualcomm 4G/LTE/5G cellular modems through a browser interface. It supports USB modem auto-discovery across QMI, MBIM, AT, and PC/SC protocols, SOCKS5/HTTP proxy binding, SMS inbox and sending, WiFi calling, native VoLTE, eSIM provisioning, and scheduled task automation with notifications via Telegram, email, Bark, Feishu, and WeChat. Built with Go and Vue 3, it deploys via Docker with SQLite storage, supporting both binary and containerized installation for Linux systems with multi-language documentation.
@@ -1388,7 +1399,7 @@
 ## finlater/weread.koplugin
 
 > [!info]
-> ⭐ 1,138 · N/A · 2026-12-05T17:44:43Z  
+> ⭐ 1,140 · N/A · 2026-12-06T10:58:11Z  
 > [GitHub](https://github.com/finlater/weread.koplugin)  
 > `#Cross-Platform` `#E-Reader` `#KOReader Plugin` `#kindle` `#kobo` `#koreader` `#koreader-kindle` `#koreader-plugin` `#koreader-plugins` `#plugin` `#weixin` `#weread` `#wxread` 
 > KOReader plugin for WeRead on Kindle/Kobo: progress sync, reading stats, highlights, pre-download.
@@ -1398,7 +1409,7 @@
 ## Kaliiiiiiiiii-Vinyzu/patchright
 
 > [!info]
-> ⭐ 5,358 · TypeScript · 2026-12-05T13:07:01Z  
+> ⭐ 5,358 · TypeScript · 2026-12-05T21:57:32Z  
 > [GitHub](https://github.com/Kaliiiiiiiiii-Vinyzu/patchright) · [Website](https://playwright.dev/)  
 > `#Playwright` `#Stealth` `#网页爬虫` `#自动化工具` `#antidetect` `#automation` `#bot` `#bots` `#botting` `#browser` `#chrome` `#chromedriver` `#chromium` `#cloudflare` `#cloudflare-bypass` `#playwright` `#stealth` `#undetectable` `#undetected` `#web-automation` `#web-scraping` `#webautomation` `#webdriver` `#webscraping` 
 > Patchright is a patched, undetected drop-in replacement for Playwright, focused on Chromium browsers. It fixes major detection leaks (Runtime.enable, automation flags, etc.) to bypass Cloudflare, Akamai, Kasada and similar anti-bot systems. Available for Python, NodeJS and .NET, ideal for stealth web scraping and browser automation.
@@ -1408,7 +1419,7 @@
 ## SunnyMaria/csapp-zh-markdown
 
 > [!info]
-> ⭐ 1,218 · Python · 2026-12-05T13:02:04Z  
+> ⭐ 1,224 · Python · 2026-12-06T06:40:51Z  
 > [GitHub](https://github.com/SunnyMaria/csapp-zh-markdown)  
 > `#Computer Systems` `#Lab Materials` `#Markdown Documentation` `#Online Learning` `#chinese` `#computer-architecture` `#computer-systems` `#csapp` `#csapp-labs` `#markdown` `#systems-programming` 
 > Complete Chinese Markdown resources for CSAPP 3rd Edition, including all 12 chapters, practice problem answers, appendices, and Chinese translations of the eight official labs with self-study packages. Features an online reading site with navigation, full-text search and dark mode, plus offline Markdown for systematic study of computer systems, problem-solving and hands-on labs.
@@ -1418,7 +1429,7 @@
 ## jinchenma94/bazi-skill
 
 > [!info]
-> ⭐ 4,370 · Python · 2026-12-05T17:51:50Z  
+> ⭐ 4,369 · Python · 2026-12-06T10:53:54Z  
 > [GitHub](https://github.com/jinchenma94/bazi-skill)  
 > `#AI 智能体` `#BaZi Chart` `#Chinese Metaphysics` 
 > A Claude Code Skill for BaZi (Four Pillars) destiny analysis. It interactively collects birth details, computes year/month/day/hour pillars plus luck cycles, and delivers professional readings on day-master strength, ten gods, five elements, patterns, and life advice, grounded in nine classical Chinese metaphysics texts. Pure standard-library Python, zero dependencies.
@@ -1428,7 +1439,7 @@
 ## okalachev/flix
 
 > [!info]
-> ⭐ 2,585 · C++ · 2026-12-05T14:03:51Z  
+> ⭐ 2,587 · C++ · 2026-12-06T08:58:36Z  
 > [GitHub](https://github.com/okalachev/flix) · [Website](https://t.me/opensourcequadcopter)  
 > `#Arduino` `#Drone` `#ESP32` `#Flight Control` `#arduino` `#autopilot` `#control-theory` `#drone` `#esp32` `#flight-control` `#flight-controller` `#mavlink` `#quadcopter` `#quadcopter-firmware` `#uav` 
 > Flix is an open-source ESP32-based quadcopter built from scratch for education and research. It uses general-purpose components and clean Arduino firmware under 2k lines, supports MAVLink over Wi-Fi or ESP-NOW, and can be controlled via gamepad, remote, or smartphone. Features precise Gazebo simulation running the original code and a Python library for scripting autonomous flights, with a flight control textbook in development.
@@ -1448,7 +1459,7 @@
 ## InterceptSuite/ProxyBridge
 
 > [!info]
-> ⭐ 7,584 · C · 2026-12-05T18:55:15Z  
+> ⭐ 7,597 · C · 2026-12-06T09:44:26Z  
 > [GitHub](https://github.com/InterceptSuite/ProxyBridge) · [Website](https://proxybridge.interceptsuite.com/download/)  
 > `#Cross-Platform` `#Proxy Client` `#网络安全` `#android` `#android-proxy` `#c` `#cybersecurity` `#http3` `#httpproxy` `#ios` `#ios-proxy` `#linux` `#linux-proxy` `#macos` `#macos-app` `#macos-proxy` `#proxifier` `#proxy-client` `#proxyclient` `#tcp` `#thick-client` `#udp` `#windows` 
 > ProxyBridge is a lightweight open-source cross-platform proxy client (Proxifier alternative) for Windows, macOS, and Linux. It transparently redirects TCP/UDP traffic from specific processes through SOCKS5 or HTTP proxies at the system level, supporting per-app routing, blocking, or allowing. Compatible with proxy-unaware apps without configuration changes, ideal for security testing and traffic analysis.
@@ -1478,7 +1489,7 @@
 ## Nanako0129/sepia
 
 > [!info]
-> ⭐ 4,037 · Python · 2026-12-05T16:05:41Z  
+> ⭐ 4,038 · Python · 2026-12-06T08:03:00Z  
 > [GitHub](https://github.com/Nanako0129/sepia)  
 > `#AI 智能体` `#De-AI Writing` `#提示工程` `#agent-skills` `#ai-writing` `#antigravity` `#claude-code` `#codex` `#developer-tools` `#fiction` `#grok` `#humanizer` `#llm` `#prompt-engineering` `#writing-tools` 
 > sepia is a portable Agent Skill that de-AIs writing at the architectural layer, based on StoryScope research. Fiction repairs narrative structure before style; professional prose applies venue-matched rules for release notes, PRs, postmortems and more. Works with 77+ agents via Skills CLI, plus native plugins for Claude Code, Codex, Grok Build and others, offering write, review, refactor and recreate operations.
@@ -1508,7 +1519,7 @@
 ## MemTensor/MemOS
 
 > [!info]
-> ⭐ 12,583 · TypeScript · 2026-12-05T15:58:11Z  
+> ⭐ 12,584 · TypeScript · 2026-12-06T10:16:48Z  
 > [GitHub](https://github.com/MemTensor/MemOS) · [Website](https://memos.openmem.net)  
 > `#AI Agents` `#Hybrid Retrieval` `#Long-term Memory` `#agent` `#agentic-ai` `#ai` `#ai-agents` `#chatgpt` `#claude` `#deepseek-harness` `#dsh-plugin` `#hermes` `#llm` `#long-term-memory` `#mcp` `#memory` `#memory-management` `#openclaw` `#rag` `#self-evolving` `#skills` `#token-savings` 
 > MemOS is a self-evolving Memory Operating System for LLMs and AI Agents, unifying store/retrieve/manage of long-term memory with multi-modal support, graph-structured API, MemCube knowledge bases and hybrid retrieval. It enables cross-task skill reuse, async scheduling and feedback correction, delivering major token savings and DeepSeek Harness compatibility for persistent, personalized agents.
@@ -1518,7 +1529,7 @@
 ## hieunc229/mailflare
 
 > [!info]
-> ⭐ 8,727 · TypeScript · 2026-12-05T18:24:34Z  
+> ⭐ 8,748 · TypeScript · 2026-12-06T10:46:24Z  
 > [GitHub](https://github.com/hieunc229/mailflare) · [Website](https://mailflare.co)  
 > `#Business Email` `#Cloudflare Workers` `#Email System` `#Self-Hosted` `#cloudflare` `#cloudflare-workers` `#email` `#open-source` 
 > Mailflare is a self-hosted professional email inbox for custom domains built on Cloudflare. It leverages Email Routing and Workers for full-featured send/receive with attachments, shared mailboxes, routing rules, real-time notifications and more. Data stays in your own D1 and R2. One-click deploy or Docker self-host, ideal for individuals and teams seeking low-cost control of business email.
@@ -1528,7 +1539,7 @@
 ## TechnitiumSoftware/DnsServer
 
 > [!info]
-> ⭐ 10,526 · C# · 2026-12-05T15:43:48Z  
+> ⭐ 10,529 · C# · 2026-12-06T09:29:45Z  
 > [GitHub](https://github.com/TechnitiumSoftware/DnsServer) · [Website](https://technitium.com/dns/)  
 > `#Ad Blocking` `#DNS Server` `#Networking` `#隐私安全` `#cross-platform` `#dhcp-server` `#dns` `#dns-client` `#dns-over-https` `#dns-over-quic` `#dns-over-tls` `#dns-over-tor` `#dns-server` `#dotnet` `#privacy` `#technitium-dns-server` 
 > Technitium DNS Server is an open-source cross-platform authoritative and recursive DNS server for self-hosting with strong privacy and security focus. It works out-of-the-box with a web console, enables network-wide ad/malware blocking, supports DoT/DoH/DoQ encrypted protocols, clustering, LDAP/OIDC auth, and high-performance async I/O. Ideal for home and enterprise networks, featuring advanced caching, DNSSEC, and an apps framework for enhanced control and speed.
@@ -1538,7 +1549,7 @@
 ## NationalSecurityAgency/ghidra
 
 > [!info]
-> ⭐ 102,225 · Java · 2026-12-05T19:22:57Z  
+> ⭐ 102,272 · Java · 2026-12-06T11:18:05Z  
 > [GitHub](https://github.com/NationalSecurityAgency/ghidra)  
 > `#Decompiler` `#Malware Analysis` `#Reverse Engineering` `#disassembler` `#reverse-engineering` `#software-analysis` 
 > Ghidra is an open-source software reverse engineering framework by the NSA, offering disassembly, decompilation, graphing, and scripting. It supports multiple platforms and processor architectures, enabling malware analysis, vulnerability research, and collaborative SRE in both interactive and automated modes, with extensibility via Java or Python.
@@ -1558,7 +1569,7 @@
 ## freemocap/freemocap
 
 > [!info]
-> ⭐ 10,981 · TypeScript · 2026-12-05T16:43:33Z  
+> ⭐ 10,982 · TypeScript · 2026-12-06T07:36:12Z  
 > [GitHub](https://github.com/freemocap/freemocap) · [Website](http://freemocap.org)  
 > `#Markerless Tracking` `#Motion Capture` `#Research Tool` `#计算机视觉` 
 > FreeMoCap is a free open-source markerless motion capture system delivering research-grade 3D human movement tracking from ordinary webcams. Hardware-agnostic and low-cost, it supports multi-camera sync, calibration, pose estimation and triangulation, with Blender/CSV exports for research, education, biomechanics and animation.
@@ -1568,7 +1579,7 @@
 ## 1N3/Sn1per
 
 > [!info]
-> ⭐ 11,618 · Shell · 2026-12-05T14:28:39Z  
+> ⭐ 11,619 · Shell · 2026-12-06T04:11:45Z  
 > [GitHub](https://github.com/1N3/Sn1per) · [Website](https://sn1persecurity.com)  
 > `#Attack Surface Management` `#Penetration Testing` `#网络安全` `#自动化工具` `#attack-surface` `#attack-surface-management` `#attacksurface` `#bugbounty-platform` `#cybersecurity` `#hacking` `#hacking-tools` `#osint-framework` `#osint-tool` `#penetration-testing` `#pentest-scripts` `#pentest-tool` `#pentest-tools` `#pentesting` `#pentesting-tools` `#security` `#security-tools` `#sn1per` `#sn1per-professional` 
 > Sn1per is an automated penetration testing and attack surface management platform that unifies recon, scanning, exploitation and reporting. It orchestrates 90+ tools, ships 600+ exploits and 10K+ detections, with Community to Enterprise editions for solo pentesters and global SOC teams.
@@ -1578,7 +1589,7 @@
 ## NVIDIA/garak
 
 > [!info]
-> ⭐ 10,319 · Python · 2026-12-05T19:24:09Z  
+> ⭐ 10,326 · Python · 2026-12-06T11:14:44Z  
 > [GitHub](https://github.com/NVIDIA/garak) · [Website](https://discord.gg/uVch4puUCs)  
 > `#AI Security` `#Large Language Models` `#Red Teaming` `#ai` `#llm-evaluation` `#llm-security` `#security-scanners` `#vulnerability-assessment` 
 > garak is NVIDIA’s open-source LLM vulnerability scanner and red-teaming kit. It probes for hallucination, data leakage, prompt injection, jailbreaks, toxicity and more. Supporting Hugging Face, OpenAI, Bedrock and many backends, it combines static, dynamic and adaptive probes—like nmap/Metasploit for generative AI—to harden model safety.
@@ -1588,7 +1599,7 @@
 ## projectdiscovery/nuclei
 
 > [!info]
-> ⭐ 33,579 · Go · 2026-12-05T18:53:23Z  
+> ⭐ 33,583 · Go · 2026-12-06T10:01:06Z  
 > [GitHub](https://github.com/projectdiscovery/nuclei) · [Website](https://docs.projectdiscovery.io/tools/nuclei)  
 > `#Vulnerability Scanner` `#YAML Templates` `#网络安全` `#attack-surface` `#cve-scanner` `#dast` `#hacktoberfest` `#nuclei-engine` `#security` `#security-scanner` `#subdomain-takeover` `#vulnerability-assessment` `#vulnerability-detection` `#vulnerability-scanner` 
 > Nuclei is a high-performance vulnerability scanner powered by YAML templates and the global security community. It enables custom real-world detection with zero false positives, supports multi-protocol scanning of apps, APIs, networks, DNS and cloud configs, and integrates seamlessly into CI/CD pipelines.
@@ -1608,7 +1619,7 @@
 ## duty1g/x64dbg-mcp-server
 
 > [!info]
-> ⭐ 2,955 · Zig · 2026-12-05T16:58:00Z  
+> ⭐ 2,956 · Zig · 2026-12-05T20:01:17Z  
 > [GitHub](https://github.com/duty1g/x64dbg-mcp-server) · [Website](https://duty1g.online)  
 > `#AI 智能体` `#MCP Protocol` `#Reverse Engineering` `#x64dbg Plugin` `#ai-agents` `#ai-debugging` `#binary-analysis` `#claude` `#claude-code` `#malware-analysis` `#malware-research` `#malware-scanner` `#mcp` `#mcp-server` `#mcp-servers` `#x64dbg` `#x64dbg-mcp` `#x64dbg-plugin` `#x64dbg-tools` `#xdbg` `#zig` `#zig-lang` `#ziglang` 
 > x64dbg-MCP Server is a native Zig-built MCP plugin for x64dbg with zero dependencies and single-binary output for both x32/x64. It exposes full debugger capabilities (84 tools: breakpoints, stepping, memory, registers, disassembly, PE analysis, etc.) over HTTP/SSE, enabling any MCP-compatible AI assistant to programmatically control the debugger for agentic reverse engineering.
@@ -1618,7 +1629,7 @@
 ## oomol-lab/open-connector
 
 > [!info]
-> ⭐ 6,345 · TypeScript · 2026-12-05T18:27:56Z  
+> ⭐ 6,345 · TypeScript · 2026-12-06T02:38:16Z  
 > [GitHub](https://github.com/oomol-lab/open-connector) · [Website](https://oomol.com)  
 > `#AI Agents` `#Connector Gateway` `#MCP` `#SaaS Integration` `#agent-tools` `#ai-agents` `#api-gateway` `#automation` `#cli` `#cloudflare-workers` `#connectors` `#integration-platform` `#mcp` `#model-context-protocol` `#oauth` `#oomol` `#openapi` `#openconnector` `#saas-integrations` `#sdk` `#self-hosted` `#typescript` 
 > OpenConnector is an open-source auth gateway for AI agents, an alternative to Pipedream/Composio. Connect 1500+ SaaS providers once and expose 10,000+ prebuilt Actions via SDK, CLI, MCP, HTTP and OpenAPI. It handles credentials, inspectable contracts, policies and logs, supporting self-hosting (Docker/Node/K8s) or OOMOL-hosted runtime.
@@ -1628,7 +1639,7 @@
 ## MengTo/threeui
 
 > [!info]
-> ⭐ 7,624 · HTML · 2026-12-05T19:15:30Z  
+> ⭐ 7,627 · HTML · 2026-12-06T10:32:38Z  
 > [GitHub](https://github.com/MengTo/threeui) · [Website](https://threeui.com)  
 > `#3D Component Library` `#Frontend` `#React` `#Three.js` `#react` `#shaders` `#threejs` `#ui-components` `#webgl` 
 > ThreeUI Community is an open-source catalog of procedural Three.js/WebGL 3D components and interactive shaders, featuring 50 parent components and 164 browse results. It offers live previews, variant controls, source access, and a React package via npm. Ideal for hero sections, 3D backgrounds, and visual effects. MIT-licensed, no login required.
@@ -1638,7 +1649,7 @@
 ## pranshuparmar/witr
 
 > [!info]
-> ⭐ 23,558 · Go · 2026-12-05T19:27:21Z  
+> ⭐ 23,559 · Go · 2026-12-06T08:58:02Z  
 > [GitHub](https://github.com/pranshuparmar/witr) · [Website](https://pranshuparmar.github.io/witr/)  
 > `#Process Tracing` `#System Administration` `#TUI` `#命令行工具` `#cli` `#containers` `#devops` `#docker` `#freebsd` `#go` `#golang` `#incident-response` `#kubernetes` `#linux` `#macos` `#monitoring` `#observability` `#process-management` `#sysadmin` `#systemd` `#terminal` `#troubleshooting` `#tui` `#windows` 
 > witr is a cross-platform diagnostic CLI+TUI tool that answers “Why is this running?”. It traces any process, port, container or file back to its full startup causality chain—including supervisors like systemd, Docker and PM2—delivering human-readable output or machine-readable JSON in one command, filling the gap left by traditional tools like ps and lsof.
@@ -1648,7 +1659,7 @@
 ## helloianneo/ian-xiaohei-illustrations
 
 > [!info]
-> ⭐ 13,444 · N/A · 2026-12-05T19:17:44Z  
+> ⭐ 13,450 · N/A · 2026-12-06T10:53:12Z  
 > [GitHub](https://github.com/helloianneo/ian-xiaohei-illustrations) · [Website](https://www.ianneo.xyz)  
 > `#AI 智能体` `#Codex Skill` `#Content Illustration` `#提示工程` `#ai-agent` `#chinese` `#codex-skill` `#handdrawn` `#illustration` `#image-generation` `#xiaohei` 
 > A Codex Skill that turns Chinese articles into 16:9 white-background hand-drawn surreal illustrations. Centered on the “Xiaohei” character actively performing key actions, it visualizes cognitive anchors as processes, states or metaphors with sparse red-orange-blue annotations, ideal for knowledge and methodology content.
@@ -1658,7 +1669,7 @@
 ## LainsNL/OutlookRegister
 
 > [!info]
-> ⭐ 1,400 · Python · 2026-12-05T00:28:47Z  
+> ⭐ 1,400 · Python · 2026-12-06T07:41:33Z  
 > [GitHub](https://github.com/LainsNL/OutlookRegister)  
 > `#Account Registration` `#Automation Tool` `#Browser Automation` `#firefox` `#oauth2` `#outlook` `#patchright` `#playwright` 
 > OutlookRegister is an automated Outlook/Hotmail account registration tool using Patchright/Playwright to simulate human form-filling, with auto captcha solving, proxy pools, concurrency, and support for moemail temp emails or Outlook Graph API verification. Successful accounts are saved to Results, ideal for bulk account generation.
@@ -1668,7 +1679,7 @@
 ## DasterProkio/awesome-ai-companion
 
 > [!info]
-> ⭐ 1,337 · HTML · 2026-12-05T18:52:14Z  
+> ⭐ 1,338 · HTML · 2026-12-06T03:04:23Z  
 > [GitHub](https://github.com/DasterProkio/awesome-ai-companion) · [Website](https://lutopia.app/companion/)  
 > `#AI Companion` `#Awesome List` `#Long-term Memory` `#ai-agents` `#ai-companion` `#ai-girlfriend` `#awesome` `#awesome-list` `#character-ai` `#chatbot` `#companion-ai` `#conversational-ai` `#desktop-pet` `#live2d` `#llm` `#local-llm` `#long-term-memory` `#memory` `#open-source` `#personal-assistant` `#self-hosted` `#sillytavern` `#virtual-companion` 
 > Curated open-source list of software, infrastructure and communities for long-term AI companion relationships. Covers clients, desktop pets, proactive messaging, memory systems, emotion state, voice/visual embodiment and data ownership, enabling independent, memory-rich and proactive companions beyond official platforms.
@@ -1678,7 +1689,7 @@
 ## cathrynlavery/diagram-design
 
 > [!info]
-> ⭐ 79,501 · HTML · 2026-12-05T19:32:13Z  
+> ⭐ 79,723 · HTML · 2026-12-06T11:17:59Z  
 > [GitHub](https://github.com/cathrynlavery/diagram-design) · [Website](https://diagramdesign.dev)  
 > `#AI Agents` `#Diagram Design` `#HTML SVG` `#数据可视化` `#agent-skills` `#claude-code` `#codex` `#data-visualization` `#diagrams` `#drawio` `#mermaid` `#svg` 
 > Editorial diagram skill for Claude Code, Codex, Pi and Agent Skills hosts. Produces self-contained HTML+SVG with no shadows or Mermaid-style clutter. Supports architecture, flowcharts, sequences, Sankey, Wardley maps and dozens more types. Auto-matches brand colors/fonts from your site in seconds. Static by default with optional accessible motion; redraws draw.io, Mermaid or Excalidraw sources. Delivers clean, designer-approved visuals with deliberate low density and focal accents.
@@ -1688,7 +1699,7 @@
 ## s1dashu/ip-as-logo-skill
 
 > [!info]
-> ⭐ 6,822 · N/A · 2026-12-05T15:37:49Z  
+> ⭐ 6,829 · N/A · 2026-12-06T08:25:03Z  
 > [GitHub](https://github.com/s1dashu/ip-as-logo-skill) · [Website](https://visualskills.dev/ip-as-logo)  
 > `#AI 图像生成` `#Agent Skill` `#Mascot Design` `#提示工程` `#codex` `#codex-skill` `#image-generation` `#logo-design` `#mascot-design` 
 > A compact Agent Skill that enables AI agents to generate extremely simple, cute, company-ready IP mascot logos. It enforces bold rounded silhouettes from 4–7 shapes, three semantic colors, lower-corner dominance and subtle neo-skeuomorphic depth. Compatible with Codex, Coze, Doubao and top image models; produces commercially usable square character assets.
@@ -1727,7 +1738,7 @@
 ## xinxinshuhao-create/grok-register
 
 > [!info]
-> ⭐ 518 · Python · 2026-11-29T06:59:01Z  
+> ⭐ 519 · Python · 2026-12-06T07:53:28Z  
 > [GitHub](https://github.com/xinxinshuhao-create/grok-register)  
 > `#Account Pool` `#Automation Tool` `#OAuth Device Flow` 
 > Automated x.ai (Grok) account registration toolkit with curl_cffi engine, YesCaptcha Turnstile solving, SSO-to-CPA token minting via OAuth Device Flow, auto-replenish and token-refresh daemons for API gateway account pools.
@@ -1737,7 +1748,7 @@
 ## MddIdd/mdd-sim-gateway
 
 > [!info]
-> ⭐ 707 · Python · 2026-12-05T03:41:19Z  
+> ⭐ 709 · Python · 2026-12-06T11:06:41Z  
 > [GitHub](https://github.com/MddIdd/mdd-sim-gateway)  
 > `#Communication Gateway` `#Isolated Egress` `#SIM/eSIM` `#VoWiFi` `#arm64` `#asterisk` `#cellular` `#eap-aka` `#esim` `#euicc` `#ims` `#modemmanager` `#raspberry-pi` `#self-hosted` `#sim-card` `#sing-box` `#vowifi` `#wifi-calling` 
 > MDD Sim Gateway is a self-hosted multi-SIM/eSIM communication gateway for Debian/Ubuntu/Armbian ARM64. It integrates cellular modules, USB readers, IMS, EAP-AKA, ModemManager and sing-box into a bilingual web console, enabling real SIM authentication (no Ki/OP exposure), browser softphone calls/SMS, multi-module management and isolated country egress TUNs that never leak on UDP failure. Ideal for self-hosted VoWiFi, regional network isolation and carrier line keepalive.
@@ -1757,7 +1768,7 @@
 ## dembrandt/dembrandt
 
 > [!info]
-> ⭐ 4,155 · TypeScript · 2026-12-05T06:16:10Z  
+> ⭐ 4,161 · TypeScript · 2026-12-06T09:26:31Z  
 > [GitHub](https://github.com/dembrandt/dembrandt) · [Website](http://dembrandt.com/)  
 > `#Automation Tool` `#Design System` `#Design Tokens` `#Playwright` `#brand-audits` `#claude-code` `#cli` `#css` `#design-engineering` `#design-md` `#design-ops` `#design-system` `#design-systems` `#design-to-code` `#design-tokens` `#developer-experience` `#dtcg` `#mcp` `#nodejs` `#open-source` `#playwright` `#reverse-engineering` `#tailwind-css` `#token-drift` 
 > Dembrandt is a CLI tool that extracts any website’s design system into standardized tokens in one command. Powered by Playwright, it analyzes computed DOM styles to capture logo, colors, typography, spacing, borders, shadows, motion and components. Outputs W3C DTCG, shadcn/ui, Tailwind themes and more; supports CI drift detection, brand guides and AI-agent ready DESIGN.md.
@@ -1767,7 +1778,7 @@
 ## guillaumemeyer/watermarks-remover
 
 > [!info]
-> ⭐ 29,737 · Python · 2026-12-05T18:39:26Z  
+> ⭐ 29,780 · Python · 2026-12-06T11:15:50Z  
 > [GitHub](https://github.com/guillaumemeyer/watermarks-remover) · [Website](https://github.com/guillaumemeyer/watermarks-remover)  
 > `#AI 智能体` `#Privacy Tool` `#Python Service` `#Watermark Removal` `#agent-skill` `#ai` `#anthropic` `#c2pa` `#chatgpt` `#claude` `#gemini` `#openai` `#provenance` `#synthid` `#watermark` `#watermark-detection` `#watermark-tools` `#watermarking` `#watermarks` 
 > Privacy-first open-source tool combining an agent skill with a pure-stdlib Python HTTP service to strip multi-vendor AI provenance watermarks from text and files you own. Handles invisible Unicode, statistical token marks, and C2PA/EXIF/XMP metadata across images, docs, audio/video. Supports Claude, Gemini, OpenAI and open LLMs with zero-dependency core.
@@ -1777,7 +1788,7 @@
 ## LiamGvchi/gc-minimal-zine-poster
 
 > [!info]
-> ⭐ 7,583 · N/A · 2026-12-05T15:11:33Z  
+> ⭐ 7,585 · N/A · 2026-12-06T04:34:52Z  
 > [GitHub](https://github.com/LiamGvchi/gc-minimal-zine-poster)  
 > `#AI 图像生成` `#AI 智能体` `#Minimal Poster Design` `#提示工程` 
 > Codex skill that turns themes, sentences, moods or references into sparse paper-texture minimal zine-style editorial posters, production-ready image prompts or reusable visual systems. Features 3:5 aged-paper canvas, 70-90% negative space, one high-chroma accent, restrained serif/typewriter typography and xerox/risograph defects for quiet Japanese/Korean indie-zine mood, avoiding commercial layouts.
@@ -1797,7 +1808,7 @@
 ## Nutlope/logocreator
 
 > [!info]
-> ⭐ 9,016 · TypeScript · 2026-12-05T15:07:49Z  
+> ⭐ 9,015 · TypeScript · 2026-12-06T03:29:05Z  
 > [GitHub](https://github.com/Nutlope/logocreator) · [Website](https://www.logo-creator.io/)  
 > `#AI 智能体` `#Logo Generator` `#Next.js` 
 > Free open-source AI logo generator powered by FLUX.2 pro and FLUX.1 Kontext on Together AI. Creates brand-ready logos in seconds and exports a full brand kit, fully account-less. Supports reference image upload, multiple styles and SVG export. Built with Next.js + TypeScript, Radix + Tailwind UI, optional Clerk auth and Upstash rate limiting. Ideal for designers and founders needing professional visual identity fast.
@@ -1826,7 +1837,7 @@
 ## 6551Team/opennews-mcp
 
 > [!info]
-> ⭐ 2,449 · Python · 2026-12-05T15:24:56Z  
+> ⭐ 2,450 · Python · 2026-12-06T06:22:27Z  
 > [GitHub](https://github.com/6551Team/opennews-mcp) · [Website](https://6551.io/mcp)  
 > `#AI Trading Signals` `#FinTech` `#MCP Server` `#News Aggregation` 
 > OpenNews MCP is a real-time news and market data aggregation server for AI assistants, covering 85+ sources across six categories (news, listings, on-chain, meme, market, prediction). It delivers AI impact scores, long/short trading signals, bilingual summaries, advanced filters, and WebSocket live updates for crypto trading insights.
@@ -1836,7 +1847,7 @@
 ## browser-use/video-use
 
 > [!info]
-> ⭐ 31,947 · Python · 2026-12-05T19:24:22Z  
+> ⭐ 31,971 · Python · 2026-12-06T10:55:44Z  
 > [GitHub](https://github.com/browser-use/video-use) · [Website](https://video-use.com)  
 > `#AI Agents` `#Automated Editing` `#Video Editing` 
 > video-use is an open-source skill that lets coding agents (Claude Code etc.) edit videos via natural language. Drop raw footage, chat, and get final.mp4: auto-cuts fillers/dead space, color grades, burns subtitles, generates overlays, and self-evaluates. LLM reasons from ElevenLabs word-level transcripts plus on-demand visual composites, rendered via ffmpeg, with session memory—no timelines or menus needed.
@@ -1856,7 +1867,7 @@
 ## kaomei/stickman-video-director
 
 > [!info]
-> ⭐ 10,044 · JavaScript · 2026-12-05T19:31:14Z  
+> ⭐ 10,126 · JavaScript · 2026-12-06T11:11:03Z  
 > [GitHub](https://github.com/kaomei/stickman-video-director) · [Website](https://telegram.me/stickmanskill)  
 > `#Content Creation` `#Gemini AI` `#Short Video Generation` `#提示工程` `#agent-skills` `#ai-animation-generator` `#ai-video-production` `#animation` `#claude-code` `#claude-skills` `#codex-skill` `#content-creation` `#creator-tools` `#explainer-video` `#faceless-youtube` `#generative-ai` `#stick-figure` `#stickman` `#storytelling` `#text-to-video` `#tiktok` `#video-generation` `#youtube-automation` `#youtube-shorts` 
 > Stickman Video Director is a Codex Skill that transforms any copy or idea into a complete one-minute stickman video prompt package using Gemini Omni Flash. It produces a confirmed English voiceover, a detailed six-scene director's proposal, and six standalone production-ready prompts. Supports 9:16, 16:9, and 1:1 formats with light/dark themes. Key highlights include stronger story architecture, dense motion planning with metaphors and camera moves, production consistency locks across prompts, format-aware direction, and source fidelity. Ideal for educational shorts, motivational stories, and visual explainers on YouTube Shorts, TikTok, Instagram Reels, and YouTube via conversational iterative approval.
@@ -1866,7 +1877,7 @@
 ## loopx-project/loopx
 
 > [!info]
-> ⭐ 6,802 · Python · 2026-12-05T15:15:08Z  
+> ⭐ 6,812 · Python · 2026-12-06T09:58:46Z  
 > [GitHub](https://github.com/loopx-project/loopx) · [Website](https://loopx-project.github.io/loopx/)  
 > `#AI Agents` `#Control Plane` `#Local-First` `#Long-Horizon Governance` `#agent-control-plane` `#agent-harness` `#agentic-software` `#ai-agents` `#always-on-agents` `#auto-research` `#autonomous-agents` `#claude-code` `#codex` `#context-engineering` `#local-first` `#long-horizon-agents` `#multi-agent` `#rsi` 
 > LoopX is an open, provider-neutral, local-first control plane for long-horizon AI agents. It layers a lightweight state kernel atop harnesses like Codex and Claude Code, preserving objectives, gates, todos, evidence and handoffs across turns while enabling governance, recovery and human-agent collaboration for durable, reviewable work.
@@ -1886,7 +1897,7 @@
 ## wzdnzd/aggregator
 
 > [!info]
-> ⭐ 7,613 · Python · 2026-12-05T15:00:01Z  
+> ⭐ 7,614 · Python · 2026-12-06T11:00:53Z  
 > [GitHub](https://github.com/wzdnzd/aggregator) · [Website](https://github.com/wzdnzd/aggregator)  
 > `#Proxy Aggregation` `#Proxy Tools` `#Web Crawler` `#proxypool` 
 > wzdnzd/aggregator is a one-stop platform for building free proxy pools. It crawls proxy resources from Telegram, GitHub, Google and other sources, automatically validates activity and quality, aggregates them, and converts to formats like Clash, V2Ray and SingBox. It offers full-featured process.py and simplified collect.py modes, with plugin system, multi-threading, and flexible storage backends like Gist. Ideal for personal proxy needs, subscription collection and automated management, highlighting efficient multi-source crawling, intelligent validation and broad protocol support.
@@ -1925,7 +1936,7 @@
 ## Resinat/Resin
 
 > [!info]
-> ⭐ 2,863 · Go · 2026-12-05T14:11:35Z  
+> ⭐ 2,865 · Go · 2026-12-06T07:39:04Z  
 > [GitHub](https://github.com/Resinat/Resin)  
 > `#Go Language` `#Proxy Gateway` `#Proxy Pool Management` `#Sticky Sessions` `#proxy` `#proxypool` 
 > Resin is a high-performance intelligent proxy pool gateway that aggregates massive proxy subscriptions into a stable, smart, observable unified entrypoint with sticky sessions. It manages 100k+ nodes using passive+active health checks, P2C algorithm, and domain-aware latency-weighted scoring for optimal routing and circuit breaking. Supports HTTP/SOCKS5 forward proxies and URL reverse proxy, with Web UI, metrics, and structured logs for observability. Features include cross-subscription deduplication, hot reload, persistence, and header-based account extraction. Built in Go for native high concurrency, it supports diverse protocols and formats, ideal for stable outbound IP business scenarios.
@@ -1935,7 +1946,7 @@
 ## uvwt/agentdock
 
 > [!info]
-> ⭐ 1,310 · Go · 2026-12-05T14:57:23Z  
+> ⭐ 1,311 · Go · 2026-12-06T00:40:12Z  
 > [GitHub](https://github.com/uvwt/agentdock) · [Website](https://nexusdock.co)  
 > `#AI Agents` `#Automation Tools` `#Cross-Platform` `#DevOps Automation` `#agent-skills` `#ai-agents` `#automation` `#devops` `#docker` `#mcp` `#model-context-protocol` `#remote-control` `#self-hosted` `#tool-calling` 
 > AgentDock is a secure MCP runtime empowering AI agents with controlled access to local machines, servers, and containers via multi-device orchestration. It unifies file operations, command execution, Git, browser automation, and extensible Skills into an MCP interface compatible with clients like ChatGPT and Claude. Multiple instances connect to one conversation for cross-device coordination, featuring explicit permissions, recoverable tasks, and structured results. Ideal for development, deployment, and operations beyond coding quotas across platforms.
@@ -1945,7 +1956,7 @@
 ## petergyang/no-ai-slop
 
 > [!info]
-> ⭐ 14,026 · Python · 2026-12-05T17:52:52Z  
+> ⭐ 14,034 · Python · 2026-12-06T08:44:47Z  
 > [GitHub](https://github.com/petergyang/no-ai-slop) · [Website](https://creatoreconomy.so/p/use-my-no-ai-slop-skill-to-remove-20-ai-slop-patterns)  
 > `#Content Creation` `#Writing Enhancement` `#提示工程` 
 > No AI Slop is a prompt-based skill for AI harnesses like Claude Code and Codex that detects and removes 20+ patterns of AI-generated writing clichés, including binary contrasts, weasel attributions, faux-insights, and dramatic fragmentation. It enforces active voice, concrete details, and clear structure while providing minimal edits with change summaries or detailed slop detection. Self-evaluated via eval.md, it excels at refining AI-assisted drafts into authentic, high-quality prose for content creation and editing workflows.
@@ -1955,7 +1966,7 @@
 ## buchidonggua/dg-ai-notes
 
 > [!info]
-> ⭐ 3,811 · MDX · 2026-12-05T19:04:36Z  
+> ⭐ 3,817 · MDX · 2026-12-06T09:04:01Z  
 > [GitHub](https://github.com/buchidonggua/dg-ai-notes) · [Website](https://dg-ai-notes.pages.dev/)  
 > `#AI Agents` `#Agent SDK` `#Source Tutorial` `#ai-agent` `#learning-notes` `#pi-agent` `#python` `#tutorial` `#typescript` 
 > dg-ai-notes is Winter Melon's AI learning notes repo focused on an in-depth tutorial for the Pi-Agent SDK. Pi-Agent is a production-grade runtime base for AI Agents, featuring Agent Loop, tool system, messaging, event-driven architecture, and session management. The 10-chapter tutorial dissects source code design with both TypeScript and Python versions, offering web reading, Markdown/PDF downloads, and an interactive notebook. It helps developers understand and build reliable AI Agent systems.
@@ -1964,7 +1975,7 @@
 ## Graphify-Labs/graphify
 
 > [!info]
-> ⭐ 157,374 · Python · 2026-12-05T19:27:08Z  
+> ⭐ 157,579 · Python · 2026-12-06T11:13:19Z  
 > [GitHub](https://github.com/Graphify-Labs/graphify) · [Website](graphify.com)  
 > `#AI Agents` `#Code Parsing` `#知识图谱` `#ai-agents` `#antigravity` `#ast` `#claude-code` `#code-analysis` `#code-search` `#codex` `#cursor` `#developer-tools` `#gemini` `#graphify` `#graphrag` `#knowledge-graph` `#leiden` `#llm` `#mcp` `#openclaw` `#rag` `#skills` `#tree-sitter` 
 > Graphify turns any codebase—including code, docs, SQL, configs, PDFs, images, and videos—into a queryable knowledge graph. It installs as a /graphify skill for 17+ AI coding assistants like Claude Code, Cursor, Codex, and Gemini CLI. Code is parsed locally and deterministically via tree-sitter AST across 36+ languages with no LLM or data leaving the machine. Every edge is tagged EXTRACTED or INFERRED for auditability. It outputs interactive graph.html, a report, and graph.json for path queries, community detection, and concept exploration instead of vector stores or grepping. Ideal for onboarding, codebase navigation, PR reviews, and grounding AI responses with significant token savings.
@@ -1974,7 +1985,7 @@
 ## img2threejs/img2threejs
 
 > [!info]
-> ⭐ 22,760 · Python · 2026-12-05T16:51:05Z  
+> ⭐ 22,779 · Python · 2026-12-06T10:34:27Z  
 > [GitHub](https://github.com/img2threejs/img2threejs) · [Website](https://img2threejs.io)  
 > `#AI 智能体` `#Image-to-3D` `#Procedural Modeling` `#Three.js` `#3d` `#ai-agents` `#claude-code` `#computer-graphics` `#generative` `#image-to-3d` `#procedural-generation` `#threejs` `#typescript` `#webgl` 
 > img2threejs is an open-source skill for AI coding agents (e.g., Claude) that reconstructs a single reference image into a code-only, procedural Three.js 3D model. It uses a multi-stage sculpting pipeline with strict quality gates, detail inventory, and agent-vision reviews for high-fidelity proportions, materials, and details. Python stdlib scripts handle validation and state for token efficiency, with the LLM focused on judgment. Outputs are animation-ready TypeScript factories from primitives and shaders, supporting hard-surface objects and characters. Ideal for web 3D apps, game props, and interactive experiences via code reconstruction rather than meshes.
@@ -1984,7 +1995,7 @@
 ## every-app/open-seo
 
 > [!info]
-> ⭐ 29,735 · TypeScript · 2026-12-05T19:18:24Z  
+> ⭐ 29,828 · TypeScript · 2026-12-06T11:09:26Z  
 > [GitHub](https://github.com/every-app/open-seo) · [Website](https://openseo.so)  
 > `#AI Agents` `#SEO Tools` `#Self-Hosted` `#backlink-analysis` `#google-search-console-mcp` `#keyword-research` `#mcp` `#seo` `#seo-agent` `#seo-audit` `#seo-automation` `#seo-skills` `#seo-tools` `#site-audit` 
 > OpenSEO is an open-source, pay-as-you-go alternative to Semrush and Ahrefs, delivering essential SEO workflows including keyword research, rank tracking, competitor insights, backlinks, site audits, and AI visibility. It features deep AI agent integration via MCP server and customizable skills for tools like Claude, with self-hosting options (Docker or Cloudflare) and BYO DataForSEO API key for usage-based costs. The modern, focused UI empowers individuals, teams, and AI-powered SEO strategies with full control and customization.
@@ -2023,7 +2034,7 @@
 ## microsoft/Ontology-Playground
 
 > [!info]
-> ⭐ 3,141 · TypeScript · 2026-12-05T16:39:08Z  
+> ⭐ 3,145 · TypeScript · 2026-12-06T08:14:43Z  
 > [GitHub](https://github.com/microsoft/Ontology-Playground)  
 > `#Education Tool` `#React` `#数据可视化` `#知识图谱` 
 > Ontology Playground is a free, open-source, fully static web app for learning ontologies and Microsoft Fabric IQ semantic modeling. Explore a catalogue of pre-built ontologies across six domains like Retail and Healthcare, visually design with live Cytoscape.js graph previews, import/export RDF/XML, and submit PRs via GitHub. Features a learning hub with courses, labs, quests, and embeddable widgets. Built with React 19 and TypeScript, zero backend. Ideal for data professionals and AI developers mastering enterprise knowledge graphs.
@@ -2052,7 +2063,7 @@
 ## RyanCodrai/turbovec
 
 > [!info]
-> ⭐ 17,536 · Rust · 2026-12-05T18:02:31Z  
+> ⭐ 17,548 · Rust · 2026-12-06T10:17:37Z  
 > [GitHub](https://github.com/RyanCodrai/turbovec) · [Website](https://pypi.org/project/turbovec/)  
 > `#RAG 检索增强` `#Rust` `#TurboQuant` `#Vector Search` `#ann` `#avx512` `#embedding` `#embeddings` `#faiss` `#nearest-neighbor` `#neon` `#python` `#quant` `#quantization` `#rag` `#rust` `#simd` `#turboquant` `#vector-search` 
 > turbovec is a Rust vector index with Python bindings built on Google's TurboQuant algorithm. It enables training-free online ingestion, compressing a 10M float32 vector corpus from 31GB to 4GB while matching or exceeding FAISS search speeds via SIMD kernels. Features include in-kernel filtering for hybrid retrieval, stable IDs with O(1) deletes, and persistence. Ideal for privacy-focused, memory-efficient, low-latency RAG, with drop-in integrations for LangChain, LlamaIndex, and others for fully local vector search.
@@ -2072,7 +2083,7 @@
 ## GoogleCloudPlatform/knowledge-catalog
 
 > [!info]
-> ⭐ 9,787 · TypeScript · 2026-12-05T06:12:18Z  
+> ⭐ 9,789 · TypeScript · 2026-12-06T09:26:44Z  
 > [GitHub](https://github.com/GoogleCloudPlatform/knowledge-catalog) · [Website](https://cloud.google.com/products/knowledge-catalog?e=48754805)  
 > `#AI Agents` `#Data Management` `#Metadata Enrichment` `#知识图谱` 
 > The GoogleCloudPlatform/knowledge-catalog repository delivers tools, agents, and samples for Google Cloud Knowledge Catalog, an AI-powered data catalog and metadata platform. It uses a dynamic knowledge graph to unify structured and unstructured data, providing semantics and business context for AI agents. Key elements include the Open Knowledge Format (OKF) for portable, vendor-neutral markdown-based knowledge; LLM-powered enrichment and discovery agents integrated with BigQuery; Metadata as Code tools; and interactive visualizations. It enables context management, enrichment, and retrieval solutions for enterprise AI applications.
@@ -2082,7 +2093,7 @@
 ## oso95/scroll-world
 
 > [!info]
-> ⭐ 11,600 · JavaScript · 2026-12-05T18:23:53Z  
+> ⭐ 11,631 · JavaScript · 2026-12-06T11:08:11Z  
 > [GitHub](https://github.com/oso95/scroll-world)  
 > `#AI Agents` `#Brand Marketing` `#生成式 AI` 
 > An agent skill for Claude Code, Codex and similar tools that generates immersive scroll-scrubbed 3D world landing pages for any brand. Scrolling drives continuous camera flights through connected scenes without cuts. Uses Higgsfield AI for isometric scenes and frame-locked videos, with a vanilla JS scrub engine and mobile portrait support. Framework-agnostic for brand marketing.
@@ -2092,7 +2103,7 @@
 ## phuryn/pm-skills
 
 > [!info]
-> ⭐ 28,549 · N/A · 2026-12-05T18:29:24Z  
+> ⭐ 28,559 · N/A · 2026-12-06T11:13:14Z  
 > [GitHub](https://github.com/phuryn/pm-skills) · [Website](https://www.productcompass.pm/p/pm-skills-2-red-team-ship)  
 > `#AI Agents` `#Product Management` `#Workflow Automation` `#agent-skill-repository` `#agent-skills` `#agentic-skills` `#claude-code-marketplace` `#claude-code-plugins` `#claude-cowork-plugin` `#product-management` 
 > PM Skills Marketplace delivers 68 PM skills and 42 chained workflows across 9 plugins for AI assistants like Claude. It encodes proven frameworks from experts such as Teresa Torres and Marty Cagan into structured processes covering discovery, strategy, execution, launch, and growth. Commands like /discover chain skills for assumption mapping, PRD writing, and metrics definition. Designed for Claude Code and Cowork with broad compatibility, it provides rigorous, decision-focused workflows instead of generic text, enhancing product outcomes through embedded PM expertise.
@@ -2112,7 +2123,7 @@
 ## op7418/logo-generator-skill
 
 > [!info]
-> ⭐ 2,431 · HTML · 2026-12-05T00:39:42Z  
+> ⭐ 2,432 · HTML · 2026-12-06T09:49:01Z  
 > [GitHub](https://github.com/op7418/logo-generator-skill)  
 > `#AI Models` `#Design Tools` `#Logo Generation` 
 > The logo-generator-skill repository delivers a professional SVG logo generation skill powered by Gemini AI. It produces 6+ distinct design variants based on product characteristics and proven principles like extreme simplicity and negative space, then generates high-end showcase images with 12 curated professional backgrounds using Gemini 3.1 Flash Image Preview. Outputs include editable SVGs, PNG exports, and interactive HTML previews. Ideal for startups, developers, designers, and product teams needing fast, production-ready logo solutions and presentations.
@@ -2122,7 +2133,7 @@
 ## coreyhaines31/marketingskills
 
 > [!info]
-> ⭐ 64,546 · JavaScript · 2026-12-05T19:35:49Z  
+> ⭐ 64,652 · JavaScript · 2026-12-06T11:18:16Z  
 > [GitHub](https://github.com/coreyhaines31/marketingskills) · [Website](https://marketing-skills.com)  
 > `#AI Agents` `#Marketing Automation` `#提示工程` `#agent-skills` `#ai-agents` `#ai-seo` `#claude` `#claude-code` `#claude-code-plugin` `#claude-skills` `#codex` `#content-marketing` `#conversion-rate-optimization` `#copywriting` `#cursor` `#email-marketing` `#generative-engine-optimization` `#growth-marketing` `#marketing` `#marketing-automation` `#saas-marketing` `#seo` `#skill-md` 
 > This repository delivers a curated collection of markdown-based skills for AI coding agents, specializing in CRO, copywriting, SEO, analytics, and growth engineering. Built to the Agent Skills spec, skills interconnect with product-marketing as the foundational layer providing product, audience, and positioning context. It empowers technical marketers and founders using Claude Code, Cursor, and similar agents to automate and optimize marketing workflows efficiently.
@@ -2142,7 +2153,7 @@
 ## bmad-code-org/BMAD-METHOD
 
 > [!info]
-> ⭐ 56,224 · Python · 2026-12-05T19:14:00Z  
+> ⭐ 56,254 · Python · 2026-12-06T10:34:55Z  
 > [GitHub](https://github.com/bmad-code-org/BMAD-METHOD)  
 > `#AI Agents` `#Agile Development` `#LLMs` `#agile` `#ai` `#context-engineering` `#sdlc` `#spec-driven-development` 
 > BMad Method is an open-source AI-driven agile development framework featuring 12+ specialized AI agents (PM, Architect, Developer, UX, etc.) that act as expert collaborators in structured workflows. It is scale-adaptive, automatically adjusting planning depth from bug fixes to enterprise systems based on agile best practices. Key highlights include Party Mode for multi-agent collaboration, bmad-help guidance, full lifecycle coverage from ideation to deployment, and seamless integration with AI IDEs like Claude Code and Cursor. With modules for testing and more, plus V6 enhancements in cross-platform teams and skills architecture, it empowers superior results through guided AI partnership. 100% free and open-source.
@@ -2152,7 +2163,7 @@
 ## hasaneyldrm/exercises-dataset
 
 > [!info]
-> ⭐ 24,339 · HTML · 2026-12-05T19:10:27Z  
+> ⭐ 24,346 · HTML · 2026-12-06T11:06:15Z  
 > [GitHub](https://github.com/hasaneyldrm/exercises-dataset)  
 > `#Fitness & Health` `#Fitness App Development` `#JSON Dataset` `#dataset` `#exercise-database` `#exercises` `#fitness` `#fitness-app` `#gym` `#json` `#logpress` `#react-native` `#workout` 
 > This repository delivers a ready-to-use dataset of 1,324 fitness exercises, each with animated GIFs, 180×180 thumbnails, metadata on body parts, equipment, targets and muscle groups, plus step-by-step instructions in 9 languages. It powers the LogPress AI-assisted workout tracker and supports fitness app development, ML exercise recognition/recommendation, health research, and education. Highlights include validated JSON with schema, client-side interactive browser with search/filters/multilingual details, and developer tools offering DB SQL generators, API examples across languages, and LLM prompts for backend generation. Media licensed from Gym visual.
@@ -2162,7 +2173,7 @@
 ## vinvcn/mattpocock-skills-zh-CN
 
 > [!info]
-> ⭐ 6,338 · JavaScript · 2026-12-05T18:41:00Z  
+> ⭐ 6,346 · JavaScript · 2026-12-06T10:03:32Z  
 > [GitHub](https://github.com/vinvcn/mattpocock-skills-zh-CN) · [Website](https://skills.sh/vinvcn/mattpocock-skills-zh-CN)  
 > `#AI 智能体` `#Automation Tool` `#Chinese Localization` `#提示工程` `#ai-agent` `#chinese` `#developer-skills` `#productivity` `#prompt-engineering` `#skills` `#translation` `#vibe-coding` 
 > This repository is the Simplified Chinese localization of mattpocock/skills, optimized for Chinese large language models and native developers. It applies a skill-guided content localization strategy, translating only natural language while preserving skill names, commands, code blocks, paths, and identifiers to ensure full installation and runtime compatibility. It delivers AI skills across engineering and productivity domains, enabling Chinese prompt engineering with reduced cognitive load and seamless integration into Chinese development workflows. Updates are synced from upstream with rigorous validation.
@@ -2172,7 +2183,7 @@
 ## zhaoxuya520/reverse-skill
 
 > [!info]
-> ⭐ 45,812 · PowerShell · 2026-12-05T19:25:55Z  
+> ⭐ 45,828 · PowerShell · 2026-12-06T11:07:23Z  
 > [GitHub](https://github.com/zhaoxuya520/reverse-skill)  
 > `#AI 智能体` `#Security Research` `#Skill Routing` 
 > reverse-skill is an AI-powered skill router pack for reverse engineering, authorized penetration testing, and security research, designed for AI coding clients like Claude Code and Cursor. It automatically routes tasks involving APKs, binaries, JS encryption, CTF, and firmware to the correct methodologies and tools via a routing matrix and RULES.md. Highlights include on-demand toolchain bootstrapping, a self-evolving knowledge base, and integration with IDA Pro, Ghidra, and Frida. It prevents blind command guessing, enables experience reuse, and supports cross-platform deployments for efficient security workflows.
@@ -2192,7 +2203,7 @@
 ## emilkowalski/skills
 
 > [!info]
-> ⭐ 62,970 · Markdown · 2026-12-05T19:33:14Z  
+> ⭐ 63,117 · Markdown · 2026-12-06T11:17:50Z  
 > [GitHub](https://github.com/emilkowalski/skills) · [Website](https://aiforui.dev/skills)  
 > `#AI Agents` `#Animation Design` `#UI Optimization` `#提示工程` `#agent-skills` `#animation` `#claude-code` `#codex` `#cursor` `#design-engineering` 
 > The emilkowalski/skills repository delivers curated skills for design engineers and AI agents to build superior user interfaces with emphasis on animations and design decisions. Drawing from experience at Vercel and Linear, these skills equip agents with professional taste to avoid pitfalls like incorrect easing or suboptimal visual choices. Modules include emil-design-eng for core guidance, strict animation reviews, precise vocabulary, and Apple-inspired motion principles. Installable via the skills.sh CLI, it offers a shortcut to polished, expert-level UI outputs from AI agents.
@@ -2202,7 +2213,7 @@
 ## YusufB5/ASCILINE
 
 > [!info]
-> ⭐ 2,823 · Python · 2026-12-05T11:53:32Z  
+> ⭐ 2,823 · Python · 2026-12-06T04:25:09Z  
 > [GitHub](https://github.com/YusufB5/ASCILINE) · [Website](asciline.dev)  
 > `#Multimedia Processing` `#Real-time Rendering` `#WebSocket Streaming` 
 > ASCILINE is a high-performance, cross-platform real-time ASCII video rendering engine that streams binary-encoded frames via WebSockets to HTML5 Canvas for ultra-low latency 30 FPS playback. It transforms video into pure typographic canvas content, enabling real-time CSS filters, low-bandwidth zero-GPU operation on constrained devices, and seamless integration with lightweight LLMs for AI processing. Python/FastAPI backend uses OpenCV and NumPy for decoding and mapping; vanilla JS frontend handles rendering. Supports multiple color modes, adaptive codecs, audio sync, playlists, YouTube, and webcam streaming. Ideal for interactive web media, embedded systems, and low-resource environments without video elements.
@@ -2212,7 +2223,7 @@
 ## Mai-with-u/MaiBot
 
 > [!info]
-> ⭐ 7,194 · Python · 2026-12-05T15:51:23Z  
+> ⭐ 7,198 · Python · 2026-12-06T08:44:36Z  
 > [GitHub](https://github.com/Mai-with-u/MaiBot) · [Website](https://maibot.chat/)  
 > `#AI 大模型` `#AI 智能体` `#Human-Computer Interaction` `#agent` `#chat` `#chatbot` `#llm` `#llm-agent` `#llms` `#python` `#qq-bot` `#qqbot` 
 > MaiBot (MaiSaka) is an LLM-powered interactive agent designed as a digital lifeform that engages in authentic human-like interactions, prioritizing warmth, authenticity, and genuine connection over perfection or efficiency. Key highlights include natural conversational styles, reading the room in group chats while mimicking styles and learning slang, building user profiles via personality theory, and a robust plugin system for extensibility. Ideal for personal companionship, immersive group conversations, and customizable AI experiences.
@@ -2222,7 +2233,7 @@
 ## signerlabs/ShipSwift
 
 > [!info]
-> ⭐ 3,292 · Swift · 2026-12-05T19:27:57Z  
+> ⭐ 3,295 · Swift · 2026-12-05T21:40:59Z  
 > [GitHub](https://github.com/signerlabs/ShipSwift) · [Website](https://shipswift.app)  
 > `#AI Agents` `#Component Library` `#SwiftUI` `#iOS Development` `#agent-skills` `#ai` `#animation` `#chart` `#claude-code` `#codex` `#component-library` `#cursor` `#ios` `#ios-app` `#mcp` `#metal-shaders` `#swift` `#swiftui` `#swiftui-components` 
 > ShipSwift is an AI-native SwiftUI component library providing production-ready components and full-stack recipes for animations, charts, UI elements, and modules. Via MCP server or local skills, AI tools like Claude and Cursor instantly access code and context to build real iOS apps. Compatible with 30+ AI coding assistants, it includes a searchable catalog, App Store showcase app, and custom development services. Accelerates native iOS development with AI assistance for Swift 5.0+ and iOS 18+.
@@ -2232,7 +2243,7 @@
 ## cclank/lanshu-animated-architecture-diagram
 
 > [!info]
-> ⭐ 1,067 · Python · 2026-12-05T06:07:49Z  
+> ⭐ 1,068 · Python · 2026-12-05T23:11:53Z  
 > [GitHub](https://github.com/cclank/lanshu-animated-architecture-diagram)  
 > `#Architecture Diagram` `#Python Rendering` `#数据可视化` 
 > This Codex skill generates premium hand-drawn animated architecture diagrams from JSON specs, producing editable Excalidraw files, PNG previews, and genuinely animated GIFs with moving glow points and pulsing modules on a dark canvas. It uses local Python Pillow rendering with no external dependencies, ideal for technical articles, system architectures, and workflows, including built-in frame-diff verification for motion.
@@ -2242,7 +2253,7 @@
 ## mekos2772/ios-location-spoofer
 
 > [!info]
-> ⭐ 4,626 · JavaScript · 2026-12-05T13:21:57Z  
+> ⭐ 4,626 · JavaScript · 2026-12-06T09:07:07Z  
 > [GitHub](https://github.com/mekos2772/ios-location-spoofer)  
 > `#Location Spoofing` `#MITM Proxy` `#iOS Apps` 
 > A jailbreak-free iOS GPS location spoofer that intercepts Apple's location responses via proxy apps' HTTPS decryption and MITM. It modifies WiFi and cell tower coordinates to fake any location. Ported from an original Go app to JavaScript modules for Shadowrocket, Surge, Loon, Quantumult X, and Stash. Adds cell tower spoofing, multi-format support, and motion state faking. Ideal for privacy protection, app testing, and map verification with simple config parameters.
@@ -2252,7 +2263,7 @@
 ## ibelick/ui-skills
 
 > [!info]
-> ⭐ 11,731 · TypeScript · 2026-12-05T19:23:42Z  
+> ⭐ 11,771 · TypeScript · 2026-12-06T11:10:51Z  
 > [GitHub](https://github.com/ibelick/ui-skills) · [Website](https://www.ui-skills.com/)  
 > `#AI Agents` `#UI Design` `#提示工程` `#skills` `#ui-skills` 
 > UI Skills is a curated collection of over 132 specialized skills for design engineers and AI agents to create superior interfaces. It covers accessibility audits, motion performance fixes, baseline UI polish, and production-grade frontend design. The core value is its CLI routing tool that intelligently matches tasks to the right skill set. Applications include refining AI-generated UIs, ensuring WCAG compliance, optimizing animations, and building polished components with frameworks like React and shadcn/ui. Key highlights are modular expert-contributed guidelines that avoid generic AI aesthetics and promote high craft quality and consistency.
@@ -2262,7 +2273,7 @@
 ## isjiamu/gzh-design-skill
 
 > [!info]
-> ⭐ 4,553 · HTML · 2026-12-05T18:47:20Z  
+> ⭐ 4,574 · HTML · 2026-12-06T11:16:30Z  
 > [GitHub](https://github.com/isjiamu/gzh-design-skill) · [Website](https://github.com/AlephMuYe)  
 > `#AI 智能体` `#Automation Tool` `#WeChat Formatting` `#agent-skill` `#ai-agent` `#claude-code` `#codex` `#cursor` `#gongzhonghao` `#html` `#markdown` `#rich-text` `#skill` `#typesetting` `#wechat` `#weixin` 
 > gzh-design-skill is an AI-agent skill that converts Markdown into paste-ready, inline-styled HTML optimized for the WeChat public account editor. It features 6 curated themes, a theme generator, automatic chapter numbering, keyword highlighting, code block/image/GIF support, and dual Python validation scripts. Ideal for tutorials, reviews, analyses, and reports, it ensures WeChat compatibility and deterministic quality for agents like Claude Code, Codex, and Cursor.
@@ -2272,7 +2283,7 @@
 ## BigDawnGhost/wenyi
 
 > [!info]
-> ⭐ 3,026 · Python · 2026-12-05T18:06:54Z  
+> ⭐ 3,028 · Python · 2026-12-06T10:32:56Z  
 > [GitHub](https://github.com/BigDawnGhost/wenyi) · [Website](https://bigdawnghost.github.io/wenyi/)  
 > `#AI 智能体` `#Automation Tool` `#Literature Translation` `#ai-translation` `#book-translations` `#book-translator` `#document-translation` `#literary-translation` `#machine-translation` `#novel` `#pdf-translation` `#python` `#translation-tools` `#translations` 
 > Wenyi is an AI-powered tool for translating multilingual novels from EPUB, FB2 or TXT into Chinese while preserving original formatting, images, TOC and links. It uses a multi-tier LLM pipeline (strong/cheap/fast) with book pre-scan, glossary management, rolling context, polishing, chapter review and consistency QA for accurate long-form translations. Features CLI with resumable processing, ideal for efficient localization of foreign literature.
@@ -2282,7 +2293,7 @@
 ## withastro/astro
 
 > [!info]
-> ⭐ 64,531 · TypeScript · 2026-12-05T19:31:53Z  
+> ⭐ 64,552 · TypeScript · 2026-12-06T11:18:02Z  
 > [GitHub](https://github.com/withastro/astro) · [Website](https://astro.build)  
 > `#Content-Driven Websites` `#Islands Architecture` `#Static Site Generator` `#Web Framework` `#astro` `#blog` `#browser` `#components` `#hybrid` `#islands` `#node` `#server` `#static` `#static-site-generator` `#universal` 
 > Astro is a web framework optimized for content-driven websites, delivering powerful developer experience alongside lightweight output. It uses server-first rendering and the islands architecture for selective interactivity and minimal JavaScript. Astro supports integrations with React, Vue, Svelte and other frameworks, along with Markdown content collections. Features include zero JS by default, view transitions, optimized images, and deployment adapters. It excels in building blogs, documentation sites, and marketing pages with fast builds and excellent performance.
@@ -2322,7 +2333,7 @@
 ## tt-a1i/archify
 
 > [!info]
-> ⭐ 103,608 · JavaScript · 2026-12-05T19:31:30Z  
+> ⭐ 104,137 · JavaScript · 2026-12-06T11:17:33Z  
 > [GitHub](https://github.com/tt-a1i/archify) · [Website](https://archify.si)  
 > `#AI 智能体` `#Automation Tool` `#数据可视化` `#agent-skills` `#ai-agents` `#architecture-diagram` `#claude-code` `#claude-skills` `#code-analysis` `#codex` `#coding-agents` `#deepseek-harness` `#developer-tools` `#diagrams` `#diagrams-as-code` `#dsh-plugin` `#flowchart` `#llm` `#mermaid` `#opencode` `#software-architecture` `#system-design` `#visualization` 
 > Archify is an agent skill for AI tools like Claude that generates high-quality architecture, workflow, sequence, data-flow, and lifecycle diagrams from plain English text. It outputs self-contained HTML files featuring instant dark/light theme toggles, clipboard PNG copy, and native 4× resolution exports in PNG, JPEG, WebP, or SVG. SVGs include dual themes with media queries for automatic adaptation. Requiring no design expertise, it supports conversational refinements and is ideal for technical documentation, system design, CI/CD pipelines, and data engineering visualizations.
@@ -2332,7 +2343,7 @@
 ## darusc/VCamdroid
 
 > [!info]
-> ⭐ 521 · C++ · 2026-12-05T10:01:09Z  
+> ⭐ 522 · C++ · 2026-12-06T00:59:30Z  
 > [GitHub](https://github.com/darusc/VCamdroid)  
 > `#Desktop Application` `#DirectShow` `#RTSP` `#Virtual Webcam` `#android-camera` `#camerax` `#directshow` `#directshow-filter` `#rtsp` `#rtsp-streaming` `#softcam` `#video-streaming` `#virtual-webcam` `#webcam` `#webcam-streaming` `#windows` `#windows-webcam` 
 > VCamdroid turns your Android phone's camera into a high-performance virtual webcam for Windows. It uses a custom DirectShow filter from the Softcam library for seamless compatibility with Zoom, OBS, Discord, and Teams. Supporting both ADB wired and Wi-Fi wireless connections via RTSP, it delivers low-latency, hardware-accelerated streams using Camera2 API, OpenGL preprocessing, and MediaCodec encoding. Features include multi-device support, full camera controls, and real-time image adjustments, ideal for video calls, streaming, and recording.
@@ -2342,7 +2353,7 @@
 ## fingerprintjs/fingerprintjs
 
 > [!info]
-> ⭐ 28,896 · TypeScript · 2026-12-05T17:36:14Z  
+> ⭐ 28,899 · TypeScript · 2026-12-06T10:45:59Z  
 > [GitHub](https://github.com/fingerprintjs/fingerprintjs) · [Website](https://fingerprint.com/github/)  
 > `#Browser Fingerprinting` `#JavaScript` `#网络安全` `#audio-fingerprinting` `#browser` `#browser-fingerprint` `#browser-fingerprinting` `#detection` `#fingerprint` `#fingerprinting` `#fingerprintjs` `#fraud` `#fraud-detection` `#identification` `#javascript` `#visitor-identifier` 
 > FingerprintJS is the most advanced free and open-source browser fingerprinting library. It generates a unique hashed visitor identifier by querying browser attributes on the client-side. Unlike cookies, the fingerprint remains consistent in incognito mode and after clearing browser data. It is ideal for visitor identification, fraud detection, and analytics in web applications. Key highlights include easy installation via npm or CDN, MIT license, high compatibility, and React support. A demo is available to showcase its persistence. However, it has lower accuracy than commercial versions and is vulnerable to spoofing.
@@ -2352,7 +2363,7 @@
 ## leaperone/MultiPost-Extension
 
 > [!info]
-> ⭐ 3,973 · TypeScript · 2026-12-04T11:49:34Z  
+> ⭐ 3,974 · TypeScript · 2026-12-06T09:26:57Z  
 > [GitHub](https://github.com/leaperone/MultiPost-Extension) · [Website](https://multipost.app)  
 > `#Automation Tool` `#Content Distribution` `#浏览器插件` `#article` `#automation` `#content-platform` `#marketing` `#marketing-automation` `#social-media` 
 > MultiPost is a browser extension that allows users to publish content such as text, images, and videos to over 10 social media platforms including Zhihu, Weibo, Xiaohongshu, and Douyin with just one click. No login, registration, or API key is needed, and the service is completely free. It provides an Extension API and a RESTful API for easy integration into web applications or scripts. This tool solves the challenges content creators face when posting across multiple platforms, greatly improving efficiency. It is ideal for social media marketing and automated content distribution scenarios, with a companion Markdown editor available.
@@ -2362,7 +2373,7 @@
 ## andyhuo520/aetherviz-master
 
 > [!info]
-> ⭐ 1,774 · N/A · 2026-12-05T19:23:34Z  
+> ⭐ 1,775 · N/A · 2026-12-06T10:50:45Z  
 > [GitHub](https://github.com/andyhuo520/aetherviz-master)  
 > `#AI Model` `#EdTech` `#Interactive Teaching` `#数据可视化` 
 > AetherViz Master is an AI-powered interactive educational visualization tool that instantly converts any teaching topic into immersive 3D interactive web pages. It supports subjects like physics, chemistry, biology, and math with automatic domain recognition and optimal rendering selection. Core value lies in zero-code generation of professional teaching pages using Three.js 3D engine, hybrid SVG rendering, KaTeX formulas, and OrbitControls. Ideal for teachers, students, and creators, it integrates with AI assistants like Claude for rapid immersive content creation, featuring particle systems, quizzes, and responsive glassmorphism UI.
@@ -2372,7 +2383,7 @@
 ## sickn33/agentic-awesome-skills
 
 > [!info]
-> ⭐ 50,876 · Python · 2026-12-05T18:28:03Z  
+> ⭐ 50,916 · Python · 2026-12-06T11:17:23Z  
 > [GitHub](https://github.com/sickn33/agentic-awesome-skills) · [Website](https://aaskills.tech/)  
 > `#AI Agents` `#Automation Tools` `#提示工程` `#agent-skills` `#agentic-skills` `#ai-agent-skills` `#ai-agents` `#ai-coding` `#ai-workflows` `#antigravity` `#antigravity-skills` `#claude-code` `#claude-code-skills` `#codex-cli` `#codex-skills` `#cursor` `#cursor-skills` `#developer-tools` `#gemini-cli` `#gemini-skills` `#kiro` `#mcp` `#skill-library` 
 > Agentic Awesome Skills is an installable GitHub library with 1,936+ reusable agentic skills for AI coding assistants like Claude Code, Cursor, and Gemini CLI. It delivers structured SKILL.md playbooks, plugins, bundles, and workflows for coding, debugging, testing, and security tasks. Featuring an npm installer and multi-tool compatibility, it strengthens prompt engineering to improve AI agent context and outputs, serving as a community hub for AI-assisted development automation.
@@ -2382,7 +2393,7 @@
 ## yuaotian/antigravity-proxy
 
 > [!info]
-> ⭐ 6,627 · JavaScript · 2026-12-05T18:51:42Z  
+> ⭐ 6,657 · JavaScript · 2026-12-06T11:06:16Z  
 > [GitHub](https://github.com/yuaotian/antigravity-proxy)  
 > `#DLL Injection` `#Proxy Tool` `#Traffic Hijacking` `#antigravity` `#dll-injection` `#force-proxy-network-hook` `#http-proxy` `#minhook` `#no-tun` `#proxy` `#socks5` `#transparent-proxy` `#windows-proxy` 
 > Antigravity-Proxy is a Windows-specific transparent proxy injector tailored for Google's Antigravity AI-powered agentic IDE. It uses DLL injection (e.g., version.dll) and MinHook to hijack network traffic from Antigravity processes like language_server_windows_x64.exe and node.exe, forcing SOCKS5/HTTP proxy routing without TUN mode. This enables selective proxying for Chinese users facing system proxy bypass issues, avoiding global traffic impact. Features C++17 implementation, detailed logging, IP diagnostics for location restrictions, and easy deployment to the app directory.
@@ -2392,7 +2403,7 @@
 ## proxifly/free-proxy-list
 
 > [!info]
-> ⭐ 7,161 · N/A · 2026-12-05T15:26:00Z  
+> ⭐ 7,165 · N/A · 2026-12-06T07:50:11Z  
 > [GitHub](https://github.com/proxifly/free-proxy-list) · [Website](https://proxifly.dev)  
 > `#Automation Tool` `#Network Tools` `#Proxy List` `#网页爬虫` `#anonymity` `#free-proxy` `#free-proxy-list` `#http` `#http-proxy` `#https-proxy` `#javascript` `#nodejs` `#proxies` `#proxy` `#proxy-api` `#proxy-list` `#proxy-scraper` `#proxy-server` `#scraping` `#socks` `#socks-proxy` `#socks4-proxy` `#socks5` `#socks5-proxy` 
 > The proxifly/free-proxy-list repository provides a free, frequently updated list of HTTP, HTTPS, SOCKS4, and SOCKS5 proxies, fetched and validated every 5 minutes from 105 countries with around 3900 working entries. Available in TXT, JSON, and CSV formats, categorized by protocol and country with no duplicates. Core value lies in delivering real-time, reliable proxy resources ideal for web scraping, data collection, anonymity, and bypassing restrictions. Technical highlights include automated validation, multi-protocol support, easy downloads, and NPM module integration.
@@ -2412,7 +2423,7 @@
 ## reacherhq/check-if-email-exists
 
 > [!info]
-> ⭐ 10,593 · Rust · 2026-12-05T18:53:10Z  
+> ⭐ 10,594 · Rust · 2026-12-06T09:38:42Z  
 > [GitHub](https://github.com/reacherhq/check-if-email-exists) · [Website](https://reacher.email)  
 > `#Automation Tool` `#Email Verification` `#Rust` `#SMTP Probing` `#email` `#email-validation` `#email-validation-api` `#email-verification` `#email-verification-api` `#email-verifier` `#hacktoberfest` 
 > reacherhq/check-if-email-exists is a high-performance Rust open-source tool to verify email address existence and deliverability without sending any emails. It provides a popular Dockerized HTTP backend, CLI tool, and Rust library for integration. Key features include syntax validation, MX record checks, SMTP probing, detection of disposable emails, role accounts, catch-all addresses, and more, with detailed JSON output on reachability. Ideal for email marketing, user onboarding, data cleaning, and fraud prevention. Supports proxies for scale and uses dual licensing.
@@ -2432,7 +2443,7 @@
 ## Mouseww/anything-analyzer
 
 > [!info]
-> ⭐ 3,961 · TypeScript · 2026-12-05T10:45:00Z  
+> ⭐ 3,963 · TypeScript · 2026-12-06T04:14:52Z  
 > [GitHub](https://github.com/Mouseww/anything-analyzer)  
 > `#AI Large Model` `#MITM Proxy` `#Protocol Reverse Engineering` `#网络安全` `#2api` `#ai-tools` `#analysis-cli` `#api-analysis` `#automation-tools` `#blackbox-testing` `#network-analysis` `#protocol-analysis` `#reverse-engineering` `#traffic-analysis` 
 > Anything Analyzer is an all-in-one protocol analysis toolkit combining embedded browser capture (CDP), MITM proxy, JS hooks for fingerprint spoofing and encryption interception, and AI-powered analysis. It unifies traffic from websites, desktop apps, terminals, scripts, and mobile apps into sessions for automated API reverse engineering, security audits, JS encryption reversal, and more. Built-in MCP server/client enables seamless integration with AI agents and IDEs like Claude and Cursor. Developed with Electron, React, and TypeScript, it provides a cross-platform desktop solution to streamline protocol analysis and debugging.
@@ -2462,7 +2473,7 @@
 ## dockur/windows
 
 > [!info]
-> ⭐ 54,477 · Shell · 2026-12-05T19:29:49Z  
+> ⭐ 54,481 · Shell · 2026-12-06T10:00:27Z  
 > [GitHub](https://github.com/dockur/windows)  
 > `#Docker Container` `#KVM Acceleration` `#Virtualization` `#Windows Deployment` `#docker` `#docker-container` `#virtualization` `#windows` `#windows-virtual-desktop` `#windows-virtual-machine` `#windows-virtual-machines` `#windows-vm` 
 > The dockur/windows repository delivers a Docker image for running full Windows operating systems inside containers. It features automatic ISO downloading, KVM hardware acceleration, and a web-based viewer. Supporting Windows 11, 10, servers, and older versions, it enables quick deployment via Docker Compose, CLI, or Kubernetes. Ideal for development/testing, legacy software support, and containerized Windows apps in cloud or Linux environments. Highlights include fully automated setup, performance acceleration, and broad DevOps integration.
@@ -2472,7 +2483,7 @@
 ## simplex-chat/simplex-chat
 
 > [!info]
-> ⭐ 19,844 · Haskell · 2026-12-05T19:09:01Z  
+> ⭐ 19,849 · Haskell · 2026-12-06T10:32:58Z  
 > [GitHub](https://github.com/simplex-chat/simplex-chat) · [Website](https://simplex.chat)  
 > `#End-to-End Encryption` `#Metadata Protection` `#Privacy Messaging` `#SMP Protocol` `#chat` `#double-ratchet` `#e2ee` `#encryption` `#haskell` `#messaging` `#privacy` `#protocol` `#security` 
 > SimpleX is the first messaging network operating without any user identifiers whatsoever, providing 100% privacy by design through protection of both message content and metadata. Built on the SimpleX Messaging Protocol (SMP), it uses unidirectional queues with pairwise anonymous addresses for decentralized, server-relayed communication where anyone can host servers. It features double-ratchet end-to-end encryption augmented with additional layers, out-of-band key exchange via links or QR codes, support for encrypted groups, calls, files, and optional Tor access. Cross-platform apps for iOS, Android, desktop, and terminal CLI enable portable encrypted data storage. Ideal for users prioritizing metadata privacy and spam resistance in secure communications.
@@ -2482,7 +2493,7 @@
 ## inulute/freedium-app
 
 > [!info]
-> ⭐ 1,966 · Java · 2026-12-03T08:21:38Z  
+> ⭐ 1,965 · Java · 2026-12-06T01:05:25Z  
 > [GitHub](https://github.com/inulute/freedium-app) · [Website](https://medium-unlocker.inulute.com)  
 > `#Android App` `#Paywall Bypass` `#WebView Mirror` `#bypass-paywalls` `#medium` `#medium-article` `#medium-articles` `#medium-unlimited` `#medium-unlocker` 
 > Freedium (formerly Medium Unlocker) is a native Android app built with Java and WebView that unlocks paywalled articles from Medium, NYT, Washington Post, Bloomberg, Reuters, The Economist and Financial Times via Freedium and Archive.is mirrors. It offers share-sheet integration, deep links, auto-fallback mirrors, history, bookmarks, scroll memory, Markdown export and offline-friendly reading for casual multi-publisher access.
@@ -2502,7 +2513,7 @@
 ## Silentely/eSIM-Tools
 
 > [!info]
-> ⭐ 2,241 · JavaScript · 2026-12-05T02:29:54Z  
+> ⭐ 2,244 · JavaScript · 2026-12-06T10:36:23Z  
 > [GitHub](https://github.com/Silentely/eSIM-Tools) · [Website](http://esim.cosr.eu.org)  
 > `#Automation Tool` `#Telecom Services` `#Web Application` `#eSIM Management` `#esim` `#giffgaff` `#simyo` `#tools` 
 > eSIM Tools is a modern online eSIM management toolset designed for existing Giffgaff and Simyo users. It supports converting physical SIMs to eSIMs, device replacements, and QR code generation through fully automated processes that take only 1-2 minutes without customer support. All data is processed locally in the browser for privacy, with PWA support for offline use. Built with native JavaScript and no frameworks, it features OAuth 2.0 PKCE, SMS verification, and GraphQL integration. The tool is ideal for users switching devices or migrating to eSIM on compatible iOS and Android phones.
@@ -2512,7 +2523,7 @@
 ## gamosoft/NoteDiscovery
 
 > [!info]
-> ⭐ 2,896 · JavaScript · 2026-12-05T01:01:09Z  
+> ⭐ 2,897 · JavaScript · 2026-12-06T09:26:39Z  
 > [GitHub](https://github.com/gamosoft/NoteDiscovery) · [Website](https://www.notediscovery.com)  
 > `#AI Integration` `#Knowledge Management` `#Markdown` `#Self-Hosted` `#alternative` `#docker` `#evernote` `#fastapi` `#free` `#hosted` `#knowledge-base` `#markdown` `#note` `#note-taking` `#notion` `#obsidian` `#onenote` `#open-source` `#privacy` `#python` `#second-brain` `#self-hosted` `#zettelkasten` 
 > NoteDiscovery is a lightweight self-hosted note-taking and knowledge base application that empowers users with full control over their data. Notes are stored as plain Markdown files, featuring an elegant web UI with graph visualization, LaTeX/MathJax support, Mermaid diagrams, a drawing editor, and extensive customization via themes and plugins. It stands out with MCP integration for AI tools like Claude and Cursor, enabling direct note search, creation, and organization. Responsive across devices with optional auth and multi-language support, it serves as a free, open-source alternative to Notion or Obsidian for privacy-focused developers and knowledge workers, with effortless Docker deployment and zero subscriptions or lock-in.
@@ -2522,7 +2533,7 @@
 ## headroomlabs-ai/headroom
 
 > [!info]
-> ⭐ 81,543 · Python · 2026-12-05T19:24:19Z  
+> ⭐ 81,590 · Python · 2026-12-06T11:04:42Z  
 > [GitHub](https://github.com/headroomlabs-ai/headroom) · [Website](https://docs.headroomlabs.ai/docs)  
 > `#AI Agents` `#Context Compression` `#Token Optimization` `#agent` `#ai` `#anthropic` `#claude-code` `#compression` `#context-engineering` `#context-window` `#cursor` `#fastapi` `#langchain` `#llm` `#mcp` `#openai` `#prompt-engineering` `#proxy` `#python` `#rag` `#token-optimization` `#tokens` `#typescript` 
 > Headroom acts as the context optimization layer for LLM applications and AI agents. It compresses tool outputs, logs, RAG chunks, files, DB results, and more before they reach the model, achieving 60-95% token reduction while preserving 100% answer accuracy. Deployable as a Python or TypeScript library, transparent proxy, MCP server, or integrations with LangChain, Agno, Vercel AI SDK, and 100+ LLM providers. Key highlights include reversible CCR compression, smart content detection across formats, persistent hierarchical memory, failure learning that updates agent docs, image compression via ML, cache optimization, and six specialized algorithms. Local-first and multi-agent compatible, it drastically cuts costs and latency for LLM interactions.
@@ -2561,7 +2572,7 @@
 ## freestylefly/awesome-gpt-image-2
 
 > [!info]
-> ⭐ 36,430 · JavaScript · 2026-12-05T19:34:07Z  
+> ⭐ 36,437 · JavaScript · 2026-12-06T10:52:52Z  
 > [GitHub](https://github.com/freestylefly/awesome-gpt-image-2) · [Website](https://gpt-image2.canghe.ai)  
 > `#AI Image Generation` `#Template Library` `#提示工程` `#agents` `#ai-image-generation` `#chatgpt` `#dsh-plugin` `#gpt-image-2` `#image-prompts` `#prompt-as-code` `#prompt-engineering` `#skills` `#workflow-automation` 
 > The awesome-gpt-image-2 repository provides an industrial-grade Prompt as Code engine and template library for GPT-Image2. It features over 506 reverse-engineered cases across 13 categories including UI, posters, products, and photography, plus 20+ industrial templates and Agent Skills. A companion website enables browsing, copying prompts, filtering by style or scene, and testing generations. Designed for professional AI image generation, automation workflows, and agent integration with ongoing updates.
@@ -2581,7 +2592,7 @@
 ## opendataloader-project/opendataloader-pdf
 
 > [!info]
-> ⭐ 30,381 · Java · 2026-12-05T17:08:24Z  
+> ⭐ 30,388 · Java · 2026-12-06T08:16:14Z  
 > [GitHub](https://github.com/opendataloader-project/opendataloader-pdf) · [Website](https://opendataloader.org)  
 > `#Accessibility Automation` `#Document Processing` `#Hybrid AI Mode` `#PDF Parsing` `#a11y` `#accessibility` `#ai` `#bounding-box` `#document-parsing` `#eaa` `#html` `#json` `#markdown` `#ocr` `#ocr-recognition` `#pdf` `#pdf-accessibility` `#pdf-converter` `#pdf-extraction` `#pdf-parser` `#pdf-ua` `#rag` `#tables` `#tagged-pdf` 
 > OpenDataLoader PDF is an open-source PDF parser focused on AI-ready data extraction and PDF accessibility automation. It converts PDFs to Markdown, JSON with bounding boxes, and HTML, ranking #1 in benchmarks with 0.907 overall and 0.928 table accuracy. Features deterministic local mode plus hybrid AI/OCR for multi-column layouts, scanned docs, and complex tables. Offers Python, Node.js, and Java SDKs; first open-source end-to-end auto-tagging to Tagged PDF for PDF/UA compliance. Ideal for RAG/LLM pipelines and accessibility remediation.
@@ -2591,7 +2602,7 @@
 ## shadcn/improve
 
 > [!info]
-> ⭐ 12,271 · N/A · 2026-12-05T18:53:02Z  
+> ⭐ 12,273 · N/A · 2026-12-06T09:08:21Z  
 > [GitHub](https://github.com/shadcn/improve)  
 > `#AI Agents` `#Code Auditing` `#Large Language Models` 
 > improve is an agent skill that uses the most capable models to audit any codebase and produce self-contained Markdown implementation plans for cheaper models to execute. Core value lies in intelligent division of labor: powerful models handle recon (mapping stack, conventions, verification commands), parallel multi-category audits (security, perf, tech debt, direction), vetting, and prioritization; execution is offloaded. Plans include verification gates, hard boundaries, STOP conditions, and drift checks. Supports focused/branch audits, isolated worktree execution with review, GitHub issue publishing, and reconciliation. Ideal for efficient codebase maintenance in multi-model AI agent ecosystems.
@@ -2611,7 +2622,7 @@
 ## NiuTrans/NLPBook
 
 > [!info]
-> ⭐ 923 · N/A · 2026-12-01T09:22:18Z  
+> ⭐ 924 · N/A · 2026-12-05T23:42:00Z  
 > [GitHub](https://github.com/NiuTrans/NLPBook)  
 > `#Educational Resource` `#Large Language Models` `#Natural Language Processing` `#Transformer` `#deep-learning` `#large-language-models` `#natural-language-processing` `#neural-networks` 
 > The NiuTrans/NLPBook repository presents the book 'Natural Language Processing: Neural Networks and Large Language Models' by Tong Xiao and Jingbo Zhu. It comprehensively covers ML and neural network foundations, word vectors, RNN/CNN, Seq2Seq, Transformers, plus LLM topics including pre-training, generative models, prompting, alignment, and inference. Free PDF chapters and full book are available, expanded from arXiv papers. Ideal educational resource for NLP researchers, students, and practitioners, with translations into multiple languages.
@@ -2621,7 +2632,7 @@
 ## 233boy/sing-box
 
 > [!info]
-> ⭐ 5,798 · Shell · 2026-12-05T13:07:17Z  
+> ⭐ 5,805 · Shell · 2026-12-06T11:02:04Z  
 > [GitHub](https://github.com/233boy/sing-box) · [Website](https://233boy.com/sing-box/sing-box-script/)  
 > `#Automation Tool` `#Network Proxy` `#sing-box` `#hysteria2` `#reality` `#sing-box` `#trojan` `#tuic` `#v2ray` `#xray` 
 > The 233boy/sing-box repo offers the ultimate one-click installation and management script for sing-box. It supports VLESS-REALITY by default and all common protocols including TUIC, Trojan, Hysteria2, Shadowsocks 2022, and various WS/H2/QUIC variants with TLS. Core value is high-efficiency automation for multi-config operation, one-click protocol addition and config changes, auto TLS, and BBR activation. Ideal for quickly deploying secure proxy servers on Linux for privacy protection and network optimization. Highlights include zero learning curve, Caddy fake site integration, full sing-box command compatibility, and powerful shortcuts.
@@ -2631,7 +2642,7 @@
 ## VigoZhao/AI-Visual-Prompt-Cookbook
 
 > [!info]
-> ⭐ 946 · HTML · 2026-12-05T08:14:50Z  
+> ⭐ 949 · HTML · 2026-12-06T06:31:26Z  
 > [GitHub](https://github.com/VigoZhao/AI-Visual-Prompt-Cookbook) · [Website](https://prompts.vigocreativeai.com/site/)  
 > `#AI Image Generation` `#JSON Templates` `#提示工程` `#ai-art` `#ai-prompts` `#design-resources` `#gemini` `#generative-ai` `#gpt-image` `#gpt-image-2` `#graphic-design` `#image-generation` `#json` `#midjourney` `#nano-banana` `#nano-banana-pro` `#poster-design` `#prompt-engineering` `#prompt-library` `#prompt-templates` `#prompts` `#style-transfer` `#text-to-image` 
 > This repo curates 68 reusable JSON prompt templates for consistent AI image generation. Each style.json packages visual design references into structured prompts with variables, fidelity anchors, and examples for plug-and-play use in LLMs like ChatGPT and Claude. It solves inconsistent one-off prompts by enabling repeatable styles across doodle, poster, collage, editorial, and travel themes. Updated daily with previews and catalog; ideal for designers seeking reliable, high-quality visual outputs in multimodal workflows.
@@ -2641,7 +2652,7 @@
 ## Agents365-ai/drawio-skill
 
 > [!info]
-> ⭐ 11,132 · Python · 2026-12-05T14:15:22Z  
+> ⭐ 11,142 · Python · 2026-12-06T09:45:07Z  
 > [GitHub](https://github.com/Agents365-ai/drawio-skill) · [Website](https://agents365-ai.github.io/drawio-skill/)  
 > `#AI 大模型` `#AI 智能体` `#Automation Tool` `#数据可视化` `#agent-skills` `#architecture` `#architecture-diagram` `#asyncapi` `#bpmn` `#c4-model` `#claude-code` `#diagram` `#diagrams-as-code` `#drawio` `#flowchart` `#github-actions` `#graphql` `#image-to-diagram` `#kubernetes` `#mcp-server` `#protobuf` `#sysml` `#terraform` `#uml` 
 > drawio-skill is an AI agent skill that converts natural language into professional draw.io diagrams. It offers 6 presets (ERD, UML, Sequence, Architecture, ML/Deep Learning, Flowchart), codebase visualization for Python/JS/Go/Rust via Graphviz auto-layout, search across 10,000+ official shapes, and 321 AI/LLM logos. Features vision self-check with up to 5 rounds of refinement, auto-fixes layout issues, and exports to PNG/SVG/PDF/JPG. Compatible with Claude Code, Cursor and other agents, ideal for architecture design, code analysis, and LLM app documentation.
@@ -2651,7 +2662,7 @@
 ## caamer20/Telegram-Drive
 
 > [!info]
-> ⭐ 5,923 · Rust · 2026-12-05T16:43:22Z  
+> ⭐ 5,928 · Rust · 2026-12-06T10:39:37Z  
 > [GitHub](https://github.com/caamer20/Telegram-Drive) · [Website](https://www.cameronamer.com)  
 > `#Cloud Storage` `#Tauri Framework` `#桌面应用` `#open-source` `#react` `#rust` `#tauri` `#telegram` `#telegramapi` `#typescript` 
 > Telegram Drive is an open-source cross-platform desktop app that turns your Telegram account into unlimited, secure cloud storage. Built with Tauri, Rust, and React, it provides a familiar file explorer using Saved Messages and Channels as folders. Highlights include high-performance virtual scrolling, media streaming, built-in PDF viewer, drag-and-drop, password-protected shareable links, local REST API for AI integration, proxy/VPN optimization, and privacy focus with all data local and no third-party servers. Supports Windows, macOS, Linux, and Android.
@@ -2661,7 +2672,7 @@
 ## LLMQuant/quant-mind
 
 > [!info]
-> ⭐ 3,291 · Python · 2026-12-05T14:37:13Z  
+> ⭐ 3,292 · Python · 2026-12-06T07:28:23Z  
 > [GitHub](https://github.com/LLMQuant/quant-mind) · [Website](http://llmquantdata.com/)  
 > `#Intelligent Retrieval` `#Large Language Models` `#Quantitative Finance` `#知识图谱` `#agent` `#context-engineering` `#data` `#harness-engineering` `#knowledge` `#llm` `#pipeline` `#quantitative-finance` `#quantitative-research` `#workflow` 
 > QuantMind is an intelligent knowledge extraction and retrieval framework for quantitative finance. It transforms unstructured content such as papers, news, reports, and SEC filings into a semantic knowledge graph. Built on a decoupled two-stage architecture, the extraction stage uses multi-modal parsing, domain-specific LLMs, tagging, and agentic workflows for structuring and deduplication; the retrieval stage enables embeddings, RAG, DeepResearch multi-hop reasoning, and knowledge-aware generation. Ideal for hedge funds and research teams to accelerate factor and risk model discovery. Accepted at NeurIPS 2025 GenAI in Finance Workshop.
@@ -2681,7 +2692,7 @@
 ## GorvGoyl/Clone-Wars
 
 > [!info]
-> ⭐ 37,355 · N/A · 2026-12-05T17:35:25Z  
+> ⭐ 37,352 · N/A · 2026-12-06T08:34:56Z  
 > [GitHub](https://github.com/GorvGoyl/Clone-Wars) · [Website](https://gourav.io/clone-wars)  
 > `#Learning Resource` `#Open Source Clones` `#Web Development` `#airbnb` `#clone` `#instagram` `#netflix` `#reddit` `#spotify` `#tiktok` `#twitter` `#whatsapp` 
 > Clone Wars is a curated GitHub repository featuring 100+ open-source clones and alternatives to popular sites like Airbnb, Instagram, Netflix, and Spotify. It includes source code links, demos, tech stacks, and star counts for learning web development. Divided into a tutorials table for guided full-stack projects and a clones/alternatives table distinguishing UI clones from functional alternatives. Showcasing technologies such as React, Next.js, Firebase, and more, it enables developers to explore implementations of popular features, enhance skills through practical examples, and find open-source substitutes. Perfect for self-learners and portfolio building.
@@ -2691,7 +2702,7 @@
 ## google-labs-code/design.md
 
 > [!info]
-> ⭐ 29,545 · TypeScript · 2026-12-05T18:55:55Z  
+> ⭐ 29,611 · TypeScript · 2026-12-06T10:45:18Z  
 > [GitHub](https://github.com/google-labs-code/design.md) · [Website](https://stitch.withgoogle.com/docs/design-md/specification)  
 > `#AI Agents` `#Design Tokens` `#UI Generation` 
 > DESIGN.md is a Google Labs open-sourced format specification for describing visual identities to coding agents. It combines YAML front matter for machine-readable design tokens (colors, typography, spacing) with Markdown prose explaining the rationale. This provides agents with a persistent, structured understanding of design systems for consistent UI generation. Ideal for AI-assisted frontend development and design system portability. Key highlights include WCAG contrast linting, version diffing, token references, and the hybrid machine-human readable format.
@@ -2710,7 +2721,7 @@
 ## hydropix/TranslateBooksWithLLMs
 
 > [!info]
-> ⭐ 2,651 · Python · 2026-12-05T17:22:55Z  
+> ⭐ 2,652 · Python · 2026-12-06T02:27:44Z  
 > [GitHub](https://github.com/hydropix/TranslateBooksWithLLMs) · [Website](https://github.com/hydropix/TranslateBooksWithLLMs/wiki)  
 > `#AI LLM` `#Cross-platform Desktop App` `#Long Document Translation` `#book-translation` `#docx` `#ebook-translator` `#epub` `#gemini` `#llm` `#lmstudio` `#localization-tool` `#ollama` `#openai-api` `#openrouter` `#pdf` `#poe` `#srt-subtitles` `#translation` `#translation-tool` 
 > TranslateBooksWithLLMs is a cross-platform desktop app that leverages LLMs like local Ollama, OpenAI, Gemini and others to translate full-length books, subtitles and documents. It supports EPUB, SRT, DOCX and TXT formats with perfect preservation of structure and styling, uses intelligent chunking for unlimited file sizes while maintaining context, and features automatic checkpoints for resuming translations. Offers both offline local processing and cloud APIs via a simple local web interface.
@@ -2720,7 +2731,7 @@
 ## eooce/nodejs-argo
 
 > [!info]
-> ⭐ 8,511 · JavaScript · 2026-12-05T15:58:51Z  
+> ⭐ 8,512 · JavaScript · 2026-12-06T11:01:56Z  
 > [GitHub](https://github.com/eooce/nodejs-argo) · [Website](https://www.npmjs.com/package/nodejs-argo)  
 > `#Argo Tunnel` `#Network Proxy` `#Node.js` `#Proxy Deployment` `#argo` `#cfip` `#trojan-ws-tls` `#tunnel` `#vless-ws-tls` `#vmess-ws-tls` `#xray` 
 > nodejs-argo is a powerful Argo tunnel deployment tool designed for PaaS and game toy platforms. It supports multiple proxy protocols including VLESS, VMess, and Trojan, with integrated Nezha probe functionality. Built on Node.js, it enables easy configuration via environment variables for fixed or temporary tunnels, subscription generation, and auto keep-alive, ideal for personal proxy node setup on cloud platforms. Key highlights include multi-protocol support, Nezha monitoring, and npm package deployment.
@@ -2740,7 +2751,7 @@
 ## Andyyyy64/whichllm
 
 > [!info]
-> ⭐ 6,901 · Python · 2026-12-05T17:49:03Z  
+> ⭐ 6,903 · Python · 2026-12-06T11:17:55Z  
 > [GitHub](https://github.com/Andyyyy64/whichllm)  
 > `#AI Models` `#Benchmarking` `#Hardware Detection` `#Model Recommendation` `#localllm` 
 > whichllm is a CLI tool that auto-detects hardware (GPU/CPU/RAM) and ranks the best-fitting local LLMs from Hugging Face using aggregated real-world benchmarks like LiveBench and Chatbot Arena, with recency awareness rather than size or VRAM heuristics. It supports GPU simulation, upgrade comparisons, model planning, chat launching, and JSON output. Run instantly via one uvx command. Delivers evidence-graded recommendations for optimal performance on specific hardware.
@@ -2769,7 +2780,7 @@
 ## hyhmrright/brooks-lint
 
 > [!info]
-> ⭐ 1,604 · HTML · 2026-12-05T17:57:53Z  
+> ⭐ 1,605 · HTML · 2026-12-06T03:12:51Z  
 > [GitHub](https://github.com/hyhmrright/brooks-lint) · [Website](https://hyhmrright.github.io/brooks-lint/)  
 > `#AI Models` `#Code Review` `#Software Engineering` `#agent-skills` `#ai-code-review` `#architecture-review` `#claude-code-plugin` `#clean-architecture` `#code-quality` `#code-review` `#codex-cli-plugin` `#coding-agents` `#cursor` `#deepseek-harness` `#formal-verification` `#gemini-cli-extension` `#github-actions` `#github-copilot` `#lean4` `#opencode` `#refactoring` `#technical-debt` `#test-quality` 
 > brooks-lint is an AI-powered code review tool grounded in twelve classic engineering books including The Mythical Man-Month and Refactoring. It diagnoses code across six decay risks such as Cognitive Overload and Change Propagation, producing structured findings with book citations, severity labels, and actionable remedies. Featuring six analysis modes including PR reviews, architecture audits, tech debt assessments, test suite reviews, and full-sweep auto-fix, it integrates as a Claude Code plugin and Codex CLI skill. This delivers consistent, traceable code quality insights superior to plain LLMs or traditional linters, ideal for software teams improving maintainability and reducing technical debt.
@@ -2779,7 +2790,7 @@
 ## roboflow/supervision
 
 > [!info]
-> ⭐ 51,922 · Python · 2026-12-05T19:17:57Z  
+> ⭐ 51,947 · Python · 2026-12-06T08:32:16Z  
 > [GitHub](https://github.com/roboflow/supervision) · [Website](https://supervision.roboflow.com)  
 > `#Object Detection` `#Python Library` `#数据可视化` `#计算机视觉` `#classification` `#coco` `#computer-vision` `#deep-learning` `#hacktoberfest` `#image-processing` `#instance-segmentation` `#low-code` `#machine-learning` `#metrics` `#object-detection` `#oriented-bounding-box` `#pascal-voc` `#python` `#pytorch` `#tensorflow` `#tracking` `#video-processing` `#yolo` 
 > Supervision is Roboflow's open-source Python library for computer vision, providing reusable tools for building CV applications. It features a unified Detections object for integrating outputs from models like Ultralytics and Transformers, along with customizable annotators, object tracking, zone counting, dataset conversion between YOLO/COCO/Pascal VOC, and performance benchmarking. Model-agnostic by design, it emphasizes efficient post-processing and cross-framework compatibility, enabling developers to focus on real-time video analysis and application development.
@@ -2789,7 +2800,7 @@
 ## jonasstrehle/supercookie
 
 > [!info]
-> ⭐ 7,396 · HTML · 2026-12-04T07:33:21Z  
+> ⭐ 7,397 · HTML · 2026-12-05T22:54:50Z  
 > [GitHub](https://github.com/jonasstrehle/supercookie) · [Website](https://supercookie.me)  
 > `#Browser Fingerprinting` `#Educational Demo` `#Privacy & Security` `#browser` `#browser-fingerprint` `#browser-fingerprinting` `#chrome` `#cookie` `#edge` `#express` `#favicon` `#fingerprint` `#firefox` `#html` `#identification` `#javascript` `#nodejs` `#privacy` `#safari` `#security` `#supercookie` `#tracking` `#typescript` 
 > Supercookie demonstrates persistent browser fingerprinting via favicon caching, assigning unique, hard-to-clear IDs to visitors. The ID survives incognito mode, cache clears, browser restarts, VPNs, and ad blockers. Built for educational purposes only, it highlights privacy risks from favicon tracking. Key features include cross-session persistence, live demo APIs, and easy deployment with Node.js and Docker, ideal for security research and awareness.
@@ -2809,7 +2820,7 @@
 ## OpenMili/aimili-vpngate
 
 > [!info]
-> ⭐ 2,498 · Python · 2026-12-05T13:34:41Z  
+> ⭐ 2,502 · Python · 2026-12-06T09:19:26Z  
 > [GitHub](https://github.com/OpenMili/aimili-vpngate)  
 > `#Automation Tool` `#Cross-Platform` `#Network Proxy` `#Python` 
 > aimili-vpngate is a VPNGate node management and proxy gateway for Linux VPS, built with Python standard library. It offers HTTP/HTTPS/SOCKS5 proxy, node auto-detection and switching, a web dashboard, one-click install, and Docker deployment for clean IP outbound use cases.
@@ -2819,7 +2830,7 @@
 ## eishare/Node.js
 
 > [!info]
-> ⭐ 458 · JavaScript · 2026-12-05T06:07:34Z  
+> ⭐ 459 · JavaScript · 2026-12-06T09:06:48Z  
 > [GitHub](https://github.com/eishare/Node.js)  
 > `#Low Memory Optimization` `#Network Proxy` `#Node.js` 
 > Node.js deployment environment for Yilong Panel supporting Argo dual-mode tunnels (QUIC/HTTP2), TUIC, Hysteria2, and VLESS-Reality proxy protocols. Deeply optimized for 64MB low-memory platforms with 6-level adaptive matching and active memory reclamation, compatible with multiple free hosting services for network operations and anti-blocking.
@@ -2829,7 +2840,7 @@
 ## eooce/Sing-box
 
 > [!info]
-> ⭐ 5,333 · Shell · 2026-12-05T09:43:31Z  
+> ⭐ 5,334 · Shell · 2026-12-06T04:51:24Z  
 > [GitHub](https://github.com/eooce/Sing-box) · [Website](https://serv00.eooce.com)  
 > `#Multi-Protocol` `#Network Proxy` `#One-Click Deployment` `#sing-box` `#anytls` `#argo` `#hysteria2` `#oneclick` `#reality` `#serv00` `#sing-box` `#tuic` `#tunnel` `#vmess-ws-tls` 
 > One-click installation script for sing-box multi-protocol proxy, supporting VLESS-reality, VMess-ws-tls (Argo), Hysteria2, Tuic5. Compatible with VPS, Serv00, CT8, Alpine and more. Integrates Nezha monitoring, Argo tunnels and subscription features for automated deployment, custom ports and traffic routing in proxy and acceleration use cases.
@@ -2839,7 +2850,7 @@
 ## exon-research/genomi
 
 > [!info]
-> ⭐ 493 · Python · 2026-12-04T07:14:41Z  
+> ⭐ 494 · Python · 2026-12-05T23:06:31Z  
 > [GitHub](https://github.com/exon-research/genomi) · [Website](https://www.genomiagent.com/)  
 > `#AI Agents` `#DNA Analysis` `#Genomics` `#Local Privacy` `#agent-harness` `#genome-analysis` `#whole-genome-sequencing` 
 > Genomi is an open-source AI agent runtime that turns your AI agent into a personal DNA expert. It provides a private local workspace with an Active Genome Index for variants, public genetics evidence queries, exploration memory, and report tools for evidence-backed answers. Genome data stays on-device. Compatible with MCP hosts like Claude, it parses raw DNA files, enables local querying on health risks, medication responses and traits, and self-updates with latest research for secure, personalized genomic insights.
@@ -2859,7 +2870,7 @@
 ## GoogleChrome/modern-web-guidance
 
 > [!info]
-> ⭐ 29,223 · N/A · 2026-12-05T19:34:13Z  
+> ⭐ 29,306 · N/A · 2026-12-06T11:10:53Z  
 > [GitHub](https://github.com/GoogleChrome/modern-web-guidance) · [Website](https://goo.gle/modern-web-guidance)  
 > `#AI 智能体` `#Code Generation` `#Modern Web APIs` 
 > Modern Web Guidance, supported by the Google Chrome team, is an agent skill (SKILL.md) with a CLI that injects web platform expertise, best practices, and modern API patterns into AI coding agents. It guides agents to use high-performance, accessible, and secure native APIs instead of legacy patterns, covering 102 modern features and 128 real-world use cases across UX, CSS, performance, accessibility, and built-in AI. It integrates with tools like Cursor, Claude, and Gemini for better web development.
@@ -2878,7 +2889,7 @@
 ## datawhalechina/learn-world-model
 
 > [!info]
-> ⭐ 506 · TypeScript · 2026-12-05T14:01:46Z  
+> ⭐ 507 · TypeScript · 2026-12-06T01:59:24Z  
 > [GitHub](https://github.com/datawhalechina/learn-world-model) · [Website](https://datawhalechina.github.io/learn-world-model/)  
 > `#AI Agents` `#Reinforcement Learning` `#World Models` `#self-teaching` `#tutorial` `#world-model` 
 > This Datawhale GitHub repository presents the 'Learn World Models' course, offering a structured path from intuition to implementation of world models in AI. It covers historical evolution, VAE encoding, RSSM dynamics, architecture patterns, planning algorithms, and evaluation metrics. Five lectures and five projects enable building VAE encoders, RSSM models, Dreamer agents, and evaluation dashboards. The highlight is combining theory with hands-on practice for simulation, planning, and assessment systems, ideal for AI agent developers and reinforcement learning researchers.
@@ -2888,7 +2899,7 @@
 ## K-Dense-AI/scientific-agents
 
 > [!info]
-> ⭐ 270 · Python · 2026-12-04T08:38:08Z  
+> ⭐ 271 · Python · 2026-12-05T21:12:49Z  
 > [GitHub](https://github.com/K-Dense-AI/scientific-agents) · [Website](https://arxiv.org/abs/2610.00084)  
 > `#AGENTS.md Standard` `#AI Agents` `#Domain Expert Simulation` `#Scientific Research` `#agentic-ai` `#agents-md` `#ai-agents` `#llm` `#prompt-engineering` `#science` 
 > This repository curates 503 expert AGENTS.md profiles for scientific and engineering professions, teaching AI agents to reason like senior practitioners by encoding domain-specific problem framing, tool and database selection, evidence evaluation, failure mode detection, and reporting standards. Research-grounded and built to pass field-expert validation, they leverage the open AGENTS.md standard for seamless integration with Cursor, Claude Code, OpenAI Codex, and other tools. The core value lies in transforming generalist AI into specialized AI scientists, enhancing precision in research workflows across physics, biology, chemistry, medicine, and engineering.
@@ -2898,7 +2909,7 @@
 ## Snouzy/workout-cool
 
 > [!info]
-> ⭐ 8,734 · TypeScript · 2026-12-05T15:08:19Z  
+> ⭐ 8,738 · TypeScript · 2026-12-06T10:45:31Z  
 > [GitHub](https://github.com/Snouzy/workout-cool) · [Website](https://workout.cool)  
 > `#Fitness App` `#Next.js` `#Prisma` `#Workout Tracking` `#coach` `#exercise` `#feature-sliced-design` `#fitness` `#gym` `#health` `#nextjs` `#open-source` `#postgresql` `#prisma` `#radix-ui` `#react` `#shadcn-ui` `#tailwindcss` `#training` `#typescript` `#webapp` `#workout` 
 > Workout.cool is a modern open-source fitness coaching platform for creating personalized workout plans, tracking progress, and accessing a comprehensive exercise database with detailed instructions and video demos. Built on Next.js 16, Prisma ORM, and Feature-Sliced Design architecture, it supports Docker self-hosting, i18n, and Stripe integration, reviving reliable tools for the fitness open-source community.
@@ -2908,7 +2919,7 @@
 ## tiantianGPU/reg-factory
 
 > [!info]
-> ⭐ 2,126 · Python · 2026-12-05T04:48:16Z  
+> ⭐ 2,127 · Python · 2026-12-06T04:42:17Z  
 > [GitHub](https://github.com/tiantianGPU/reg-factory) · [Website](https://gmails.tiantianai.pro/)  
 > `#Automation Tool` `#Browser Automation` `#Bulk Account Registration` 
 > reg-factory is a fully automated registration pipeline: batch self-register Outlook emails, then use them to create accounts on ChatGPT/Grok/Claude and export direct-login cookies. It uses BitBrowser for fingerprint isolation, Clash Verge for proxy switching to bypass geo-blocks and Cloudflare, plus SMS/captcha services. Built on Python + Playwright, ideal for bulk AI service testing and account management.
@@ -2918,7 +2929,7 @@
 ## iniwex5/vohive-release
 
 > [!info]
-> ⭐ 825 · N/A · 2026-12-05T13:15:07Z  
+> ⭐ 827 · N/A · 2026-12-06T05:38:11Z  
 > [GitHub](https://github.com/iniwex5/vohive-release)  
 > `#IoT` `#Multi-SIM Management` `#Proxy Service` 
 > VoHive is an integrated management and proxy platform for Quectel EC20 4G modules. It enables SMS sending and receiving via web or bots, multi-SIM card management, eSIM profile add/switch/delete, SOCKS5 and HTTP proxies strongly bound to device network cards, remote control using Telegram, Feishu or QQ bots, and VoWiFi activation with simulated outgoing calls. The platform supports easy one-click installation on Linux or Docker deployment and is compatible with ModemManager. It is suitable for scenarios involving multiple modems for SMS services and proxy pools. Its technical highlight lies in hardware-level device binding for proxies and automation in operations.
@@ -2927,7 +2938,7 @@
 ## virgiliojr94/book-to-skill
 
 > [!info]
-> ⭐ 39,753 · Python · 2026-12-05T19:03:14Z  
+> ⭐ 39,796 · Python · 2026-12-06T10:54:11Z  
 > [GitHub](https://github.com/virgiliojr94/book-to-skill)  
 > `#AI Models` `#Automation Tools` `#Document Parsing` `#agent-skills` `#ai-agents` `#book-to-skill` `#context-engineering` `#document-processing` `#edtech` `#knowledge-base` `#knowledge-management` `#llm` `#pdf-to-markdown` `#rag` `#self-study` `#study-tools` 
 > book-to-skill transforms technical books and documents such as PDFs and EPUBs into structured Claude Code skills. It creates a SKILL.md with core mental models and chapter index, plus on-demand chapter files, glossary, patterns, and cheatsheet. This setup allows accurate, hallucination-free referencing and studying directly in Claude workflows. Ideal for technical professionals who want to retain and apply book knowledge on the job without searching PDFs or relying on potentially inaccurate AI responses. Key advantages include support for various formats, efficient token management via lazy loading, and seamless integration as a custom skill.
@@ -2937,7 +2948,7 @@
 ## eugeniughelbur/obsidian-second-brain
 
 > [!info]
-> ⭐ 5,570 · Python · 2026-12-05T18:42:50Z  
+> ⭐ 5,578 · Python · 2026-12-06T11:17:05Z  
 > [GitHub](https://github.com/eugeniughelbur/obsidian-second-brain) · [Website](https://theaioperator.io)  
 > `#AI Agents` `#Knowledge Management` `#Second Brain` `#提示工程` `#agent-memory` `#agent-skills` `#ai-note-taking` `#ai-second-brain` `#claude` `#claude-code` `#claude-code-skill` `#claude-memory` `#claude-plugin` `#claude-skill` `#codex` `#karpathy-llm-wiki` `#knowledge-graph` `#knowledge-management` `#obsidian` `#obsidian-md` `#obsidian-second-brain` `#personal-knowledge-management` `#pkm` `#second-brain` 
 > obsidian-second-brain transforms your Obsidian vault into a living AI-first second brain across Claude Code, Codex CLI, Gemini CLI, and OpenCode. With 43 commands, it delivers self-rewriting notes that update existing pages and auto-reconcile contradictions, following Karpathy's LLM Wiki pattern. Features include live research from web/X/YouTube, /obsidian-architect for codebase docs, keyless research, Google Calendar integration, scheduled agents, role presets, and anti-hallucination tools, enabling autonomous knowledge compounding.
@@ -2947,7 +2958,7 @@
 ## google-deepmind/science-skills
 
 > [!info]
-> ⭐ 3,713 · Python · 2026-12-05T19:10:20Z  
+> ⭐ 3,720 · Python · 2026-12-06T09:13:33Z  
 > [GitHub](https://github.com/google-deepmind/science-skills) · [Website](https://antigravity.google/use-cases/science)  
 > `#AI 大模型` `#AI 智能体` `#Automation Tool` `#提示工程` 
 > The google-deepmind/science-skills repo delivers a bundle of agent skills from Google DeepMind to enhance scientific workflows for AI agents. It integrates over 30 databases and tools like AlphaGenome, AFDB, and UniProt, offering structured instructions and scripts for better grounding and token efficiency. Covering genomics, structural biology, cheminformatics, and literature search, these skills are optimized for the Google Antigravity platform, improving reliability and enabling efficient scientific automation.
@@ -2966,7 +2977,7 @@
 ## funstory-ai/BabelDOC
 
 > [!info]
-> ⭐ 9,943 · Rust · 2026-12-05T13:10:56Z  
+> ⭐ 9,946 · Rust · 2026-12-06T04:40:33Z  
 > [GitHub](https://github.com/funstory-ai/BabelDOC) · [Website](https://funstory-ai.github.io/BabelDOC/)  
 > `#Academic Tool` `#Document Translation` `#Large Language Models` `#PDF Processing` 
 > BabelDOC is a specialized library for translating PDF scientific papers with bilingual comparison. It uses large language models for high-quality translations while precisely preserving original PDF layout, formulas, and tables. It provides CLI, Python API, and online services for embedding into applications or self-deployment. Ideal for academic researchers translating papers, with Zotero integrations. Key highlights include layout analysis, term extraction, and robust format handling.
@@ -2976,7 +2987,7 @@
 ## PDFMathTranslate-next/PDFMathTranslate-next
 
 > [!info]
-> ⭐ 3,235 · Python · 2026-12-05T13:13:31Z  
+> ⭐ 3,236 · Python · 2026-12-06T11:16:38Z  
 > [GitHub](https://github.com/PDFMathTranslate-next/PDFMathTranslate-next) · [Website](https://pdf2zh-next.com)  
 > `#AI Large Models` `#Academic Translation` `#Automation Tools` `#PDF Translation` 
 > PDFMathTranslate-next is an AI-powered tool for translating scientific PDF papers while fully preserving layout, formulas, charts, and annotations. It supports multiple services including Google, DeepL, Ollama, and OpenAI, offering CLI, GUI, and Docker interfaces. Ideal for researchers to read and analyze academic documents bilingually. Built on BabelDOC for high-fidelity format retention, boosting research efficiency.
@@ -2986,7 +2997,7 @@
 ## rohitg00/ai-engineering-from-scratch
 
 > [!info]
-> ⭐ 81,739 · Python · 2026-12-05T19:14:06Z  
+> ⭐ 81,777 · Python · 2026-12-06T11:03:04Z  
 > [GitHub](https://github.com/rohitg00/ai-engineering-from-scratch) · [Website](https://aiengineeringfromscratch.com)  
 > `#AI Engineering` `#Agent Engineering` `#LLMs from Scratch` `#agents` `#ai` `#ai-agents` `#ai-engineering` `#computer-vision` `#course` `#deep-learning` `#dsh` `#from-scratch` `#generative-ai` `#llm` `#machine-learning` `#mcp` `#python` `#rea` `#reinforcement-learning` `#rust` `#transformers` `#tutorial` `#typescript` 
 > AI Engineering from Scratch is a comprehensive open-source curriculum with 473 lessons across 20 phases (~320 hours). It spans math foundations to deep learning, transformers, LLMs built from scratch, agent engineering, multi-agent swarms, production, and ethics. Learners implement algorithms from raw math in Python, TypeScript, Rust, and Julia before frameworks. Every lesson ships reusable artifacts: prompts, skills, agents, MCP servers. Emphasizes deep understanding over API calls. Free MIT license with website and agent skills for personalized paths.
@@ -2996,7 +3007,7 @@
 ## oleeskild/obsidian-digital-garden
 
 > [!info]
-> ⭐ 2,547 · TypeScript · 2026-12-04T11:32:10Z  
+> ⭐ 2,548 · TypeScript · 2026-12-06T04:11:26Z  
 > [GitHub](https://github.com/oleeskild/obsidian-digital-garden)  
 > `#Digital Garden` `#Knowledge Management` `#Obsidian Plugin` `#Static Site` 
 > The Obsidian Digital Garden plugin transforms Obsidian vaults into beautiful, customizable digital garden websites. It enables selective publishing via 'dg-publish: true' frontmatter for privacy control. It supports extensive Obsidian features including Dataview queries, Canvas, Excalidraw, Mermaid diagrams, plus advanced navigation like search, graphs, and backlinks. Customization includes themes, CSS variables, and custom components. Powered by Eleventy for static sites, it offers seamless deployment to Vercel/Netlify or managed hosting via Forestry.md, giving users full ownership of their evolving knowledge base.
@@ -3005,7 +3016,7 @@
 ## microsoft/SkillOpt
 
 > [!info]
-> ⭐ 19,596 · Python · 2026-12-05T16:45:43Z  
+> ⭐ 19,624 · Python · 2026-12-06T11:13:56Z  
 > [GitHub](https://github.com/microsoft/SkillOpt) · [Website](https://aka.ms/skillopt)  
 > `#AI Agents` `#Self-Evolving Agents` `#提示工程` `#agent-skills` `#agentopt` `#ai-agents` `#llm-agents` `#prompt-optimization` `#self-evolving-agents` `#skill-learning` 
 > SkillOpt is a Microsoft text-space optimizer that trains reusable natural-language skills for frozen LLM agents. It uses trajectory-driven edits, reflection, bounded updates, and held-out validation gates, mirroring neural network training with epochs, minibatches, learning rates, and gates—but entirely in text space without weight changes. It produces deployable best_skill.md artifacts and shows strong gains across benchmarks like SearchQA, ALFWorld, DocVQA, and others. Ideal for self-evolving, transferable agent skills in QA, tool-use, math, and embodied tasks.
@@ -3025,7 +3036,7 @@
 ## dexhunter/seedance2-skill
 
 > [!info]
-> ⭐ 4,641 · N/A · 2026-12-05T13:12:40Z  
+> ⭐ 4,644 · N/A · 2026-12-06T10:20:03Z  
 > [GitHub](https://github.com/dexhunter/seedance2-skill) · [Website](https://seedance2.help)  
 > `#AI Video Generation` `#AI 智能体` `#提示工程` `#prompt` `#seedance` `#seedance-2` `#video-prompt` 
 > This repository provides specialized skills for AI agents to craft optimal prompts for ByteDance's Seedance 2.0 multimodal video generation model. It covers input constraints, @ reference syntax, camera language, prompt structures, and ready-to-use templates for ads, dramas, MVs, and educational content. Based on official docs, it enables efficient high-quality prompt engineering in tools like Claude Code and Cursor, boosting video output across creative and commercial scenarios.
@@ -3035,7 +3046,7 @@
 ## Leonxlnx/taste-skill
 
 > [!info]
-> ⭐ 125,908 · JavaScript · 2026-12-05T19:33:41Z  
+> ⭐ 126,192 · JavaScript · 2026-12-06T11:17:53Z  
 > [GitHub](https://github.com/Leonxlnx/taste-skill) · [Website](https://tasteskill.dev)  
 > `#AI Agents` `#Frontend Design` `#提示工程` `#agent-skills` `#ai-agents` `#anti-slop` `#claude-code` `#codex` `#cursor` `#design-system` `#frontend` `#landing-page` `#ui-design` `#web-design` 
 > Taste-Skill is an open-source anti-slop frontend framework for AI agents. It provides portable SKILL.md files that guide coding agents like Cursor, Claude Code, and Codex to generate premium interfaces with refined layout, typography, motion, and spacing instead of generic boilerplate. The repo includes style-specific skills, redesign audits, image-to-code pipelines, and image-generation skills for web/mobile/brand reference boards. Installable via npx skills add with adjustable dials (variance, motion, density), it works across frameworks and AI tools to deliver high-quality, non-templated frontends.
@@ -3045,7 +3056,7 @@
 ## VectifyAI/OpenKB
 
 > [!info]
-> ⭐ 5,051 · Python · 2026-12-05T02:22:20Z  
+> ⭐ 5,052 · Python · 2026-12-06T08:03:45Z  
 > [GitHub](https://github.com/VectifyAI/OpenKB) · [Website](https://pageindex.ai)  
 > `#AI Knowledge Management` `#AI 大模型` `#Automation Tool` `#知识图谱` `#agents` `#ai` `#knowledge-base` `#llm` `#rag` `#retrieval` 
 > OpenKB is an open-source CLI system that uses LLMs to compile raw documents into a structured, interlinked wiki-style knowledge base. Powered by PageIndex for vectorless long-document retrieval and reasoning, it compiles knowledge once into a persistent wiki with automatic summaries, concepts, and cross-references—unlike traditional RAG. Supports multi-LLM via LiteLLM, multi-modality, query/chat, and Skill Factory for portable expert skills. Ideal for knowledge management, research, and AI agent development.
@@ -3074,7 +3085,7 @@
 ## Dr-TSNG/Hide-My-Applist
 
 > [!info]
-> ⭐ 5,720 · Kotlin · 2026-12-05T10:19:46Z  
+> ⭐ 5,722 · Kotlin · 2026-12-06T02:25:26Z  
 > [GitHub](https://github.com/Dr-TSNG/Hide-My-Applist)  
 > `#App Hiding` `#Privacy Protection` `#Xposed Framework` `#android` `#xposed` 
 > An Xposed module for Android that intercepts app list requests to hide installed applications from other apps. It prevents apps from detecting root-related tools (such as Fake Location or Storage Isolation) that would reveal a device is rooted. Additionally, it blocks apps from using app list enumeration as fingerprinting data or for other nefarious purposes. The module also provides built-in verification methods to test whether app list hiding is working properly, ensuring comprehensive privacy protection on rooted Android devices.
@@ -3084,7 +3095,7 @@
 ## Qeccentric/GlobalTraveling
 
 > [!info]
-> ⭐ 405 · Java · 2026-12-05T14:52:56Z  
+> ⭐ 406 · Java · 2026-12-06T00:57:35Z  
 > [GitHub](https://github.com/Qeccentric/GlobalTraveling)  
 > `#LSPosed Framework` `#Mobile Security` `#System-level Hooking` `#Virtual Location` 
 > Shadow is an LSPosed-based Android module for system-level virtual location and environment spoofing. It hooks system services and map SDKs (Gaode/Tencent) to fake GPS, cell info, and Wi-Fi lists with anti-rebound features and GMS compatibility. Core value lies in superior stealth over traditional mock location via low-level file interactions. Ideal for privacy protection and app testing, with highlights in system-layer hooking and random fingerprint generation.
@@ -3094,7 +3105,7 @@
 ## basketikun/chatgpt2api
 
 > [!info]
-> ⭐ 7,074 · Go · 2026-12-05T14:04:29Z  
+> ⭐ 7,076 · Go · 2026-12-06T03:46:26Z  
 > [GitHub](https://github.com/basketikun/chatgpt2api) · [Website](https://linux.do)  
 > `#AI LLM` `#AI 图像生成` `#Automation Tool` 
 > ChatGPT2API is a reverse-engineered implementation of ChatGPT's official interfaces, offering OpenAI-compatible APIs for image generation and editing using models like gpt-image-2. It features account pool management with automatic quota refresh, multiple import methods including CPA and sub2api, proxy support, and Docker self-hosting. Includes an online drawing workbench and compatibility with tools like Cherry Studio and New API. Ideal for personal, non-commercial image generation and editing services with sustained account usage.
@@ -3104,7 +3115,7 @@
 ## open-gsd/gsd-core
 
 > [!info]
-> ⭐ 12,071 · JavaScript · 2026-12-05T19:15:47Z  
+> ⭐ 12,075 · JavaScript · 2026-12-06T10:15:51Z  
 > [GitHub](https://github.com/open-gsd/gsd-core) · [Website](https://opengsd.net)  
 > `#AI 智能体` `#Automated Development` `#Context Engineering` `#提示工程` `#claude-code` `#context-engineering` `#meta-prompting` `#spec-driven-development` 
 > GSD-Core is a lightweight meta-prompting, context engineering, and spec-driven development system for AI coding tools like Claude Code, Cursor, Gemini CLI, and more. It solves context rot with a six-command loop: initialize or map codebases, discuss phases, plan with verification, execute in parallel sub-agents using fresh contexts, verify, and ship with clean Git history. Ideal for solo builders and small teams. Cross-platform via npm, trusted by engineers at Amazon, Google, Shopify, and Webflow.
@@ -3114,7 +3125,7 @@
 ## mksglu/context-mode
 
 > [!info]
-> ⭐ 34,863 · JavaScript · 2026-12-05T19:19:36Z  
+> ⭐ 34,886 · JavaScript · 2026-12-06T11:10:34Z  
 > [GitHub](https://github.com/mksglu/context-mode) · [Website](https://contextmode.ai)  
 > `#AI Agents` `#Automation Tools` `#Context Optimization` `#Cross-Platform` `#antigravity` `#claude` `#claude-code` `#claude-code-hooks` `#claude-code-plugins` `#claude-code-skill` `#codex` `#codex-cli` `#context-mode` `#copilot` `#cursor-plugin` `#kiro` `#mcp` `#mcp-server` `#mcp-tools` `#openclaw` `#opencode` `#pi-agent` `#skills` `#zed-extension` 
 > Context Mode optimizes context windows for AI coding agents as an MCP server. It sandboxes tool outputs for 98% reduction, e.g., 315KB to 5.4KB. SQLite with FTS5 and BM25 ensures session continuity by indexing and retrieving relevant events on compaction. 'Think in code' via ctx_* tools lets agents script data processing instead of loading raw data. Supports 15 platforms like Claude Code, Cursor, VS Code Copilot via plugins and hooks. Adopted by Microsoft, Google, Meta teams.
@@ -3124,7 +3135,7 @@
 ## st-tech/ppf-contact-solver
 
 > [!info]
-> ⭐ 4,636 · Python · 2026-12-05T13:57:44Z  
+> ⭐ 4,637 · Python · 2026-12-06T10:59:27Z  
 > [GitHub](https://github.com/st-tech/ppf-contact-solver)  
 > `#Clothing Simulation` `#Computer Graphics` `#GPU Computing` `#Physics Simulation` `#cloth` `#collision` `#contact` `#physics` `#simulation` 
 > ZOZO's high-performance GPU contact solver for physics simulation of shells, solids and rods. Leveraging FEM with symbolic force jacobians, it handles over 180M contacts in parallel with penetration-free accuracy. Features Blender integration, Docker deployment and Python APIs, ideal for fashion e-commerce and visual effects. Single-precision GPU acceleration ensures efficiency.
@@ -3134,7 +3145,7 @@
 ## browser-use/terminal
 
 > [!info]
-> ⭐ 668 · Rust · 2026-12-01T12:46:53Z  
+> ⭐ 669 · Rust · 2026-12-05T22:35:14Z  
 > [GitHub](https://github.com/browser-use/terminal) · [Website](https://browser-use.com/terminal)  
 > `#AI 智能体` `#Browser Automation` `#Rust` `#Terminal UI` `#browser-automation` `#browser-use` `#cdp` `#terminal` `#tui` 
 > Browser Use Terminal is a Rust-based TUI that enables LLM agents to automate browser tasks via direct CDP control. It leverages real Chrome sessions with existing login states, supports headless and cloud execution, and offers an interactive interface for task monitoring and intervention. The custom LLM harness achieves 2x cost reduction and performance gains, perfect for complex authenticated web workflows.
@@ -3144,7 +3155,7 @@
 ## firecrawl/pdf-inspector
 
 > [!info]
-> ⭐ 20,219 · Rust · 2026-12-05T18:08:25Z  
+> ⭐ 20,228 · Rust · 2026-12-06T11:02:38Z  
 > [GitHub](https://github.com/firecrawl/pdf-inspector) · [Website](https://firecrawl.github.io/pdf-inspector/)  
 > `#Intelligent Document Parsing` `#PDF Processing` `#Rust` `#markdown` `#nodejs` `#ocr-routing` `#pdf` `#pdf-classification` `#pdf-extraction` `#pdf-parser` `#python` `#rust` `#text-extraction` 
 > A high-performance Rust library by Firecrawl that intelligently classifies PDFs (text-based/scanned/mixed) to bypass OCR for ~54% of documents. Processes text extraction, multi-column layouts, and table detection in under 200ms, outputting structured Markdown. Pure Rust implementation delivers orders of magnitude faster performance than OCR-based solutions, ideal for large-scale PDF processing.
@@ -3164,7 +3175,7 @@
 ## wiltodelta/remove-ai-watermarks
 
 > [!info]
-> ⭐ 6,656 · Python · 2026-12-05T15:11:57Z  
+> ⭐ 6,657 · Python · 2026-12-06T08:00:15Z  
 > [GitHub](https://github.com/wiltodelta/remove-ai-watermarks) · [Website](https://raiw.cc)  
 > `#AI Large Models` `#Diffusion Models` `#Reverse Alpha Blending` `#Watermark Removal` `#agent-skill` `#ai-watermark` `#audio-watermarking` `#c2pa` `#cli` `#comfyui` `#content-credentials` `#exif` `#gemini` `#gemini-watermark-remover` `#generative-ai` `#image-processing` `#metadata` `#nano-banana` `#provenance` `#stable-diffusion` `#synthid` `#veo` `#video-processing` `#watermark-removal` 
 > This repository offers a comprehensive CLI and library solution for removing both visible and invisible AI watermarks from images generated by major models such as Google Gemini, OpenAI DALL-E, Stable Diffusion, Adobe Firefly, and Midjourney. It employs a novel reverse alpha blending algorithm to deterministically remove the Gemini/Nano Banana sparkle logo in under 0.05 seconds without GPU requirements, using a three-stage NCC detector for dynamic positioning. For invisible watermarks including SynthID, StableSignature, and TreeRing, it utilizes diffusion-based regeneration at native SDXL resolution (~1024px) with controlled noise addition and denoising. The tool comprehensively strips AI metadata (C2PA manifests, EXIF, XMP, PNG text chunks), removes "Made with AI" labels that trigger social media flags, and features Smart Face Protection to prevent AI distortion. Additional capabilities include Analog Humanizer adding film grain to bypass AI classifiers and efficient batch processing for directories.
@@ -3174,7 +3185,7 @@
 ## handbook-academy/engineering-handbook
 
 > [!info]
-> ⭐ 978 · JavaScript · 2026-12-05T11:00:34Z  
+> ⭐ 979 · JavaScript · 2026-12-05T21:07:02Z  
 > [GitHub](https://github.com/handbook-academy/engineering-handbook) · [Website](https://handbook.academy)  
 > `#Engineering Education` `#Interview Preparation` `#System Design & Algorithms` `#ai-agents` `#ai-engineering` `#algorithms` `#architecture` `#data-structures` `#hld` `#interview-preparation` `#llm` `#rag` `#system-design` 
 > The handbook-academy/engineering-handbook repository hosts two sibling open-source engineering handbooks under CC BY-SA 4.0. The HLD Handbook delivers 159 chapters on high-level system design, distributed systems, and modern infrastructure with 719 Mermaid diagrams and 3,100+ citations. The DSA Handbook covers 120 chapters of data structures and algorithms, including multi-language LeetCode solutions and interactive widgets. Together they provide massive, free curricula equivalent to thousands of pages for deep engineering learning and interview preparation.
@@ -3184,7 +3195,7 @@
 ## shiaho777/web-to-app
 
 > [!info]
-> ⭐ 7,448 · Kotlin · 2026-12-05T18:38:40Z  
+> ⭐ 7,451 · Kotlin · 2026-12-06T09:09:49Z  
 > [GitHub](https://github.com/shiaho777/web-to-app) · [Website](https://shiaho777.github.io/web-to-app/)  
 > `#APK Builder` `#Android` `#Mobile Development` `#android` `#app` `#web` 
 > WebToApp is a full-featured on-device Android APK builder that converts web projects into native apps directly on your phone. It supports server runtime execution, Google Play signing, MV3 browser extensions, and an anti-censorship network stack — no PC or remote server required.
@@ -3194,7 +3205,7 @@
 ## lynote-ai/humanize-text
 
 > [!info]
-> ⭐ 3,471 · Python · 2026-12-05T14:46:35Z  
+> ⭐ 3,471 · Python · 2026-12-06T08:30:24Z  
 > [GitHub](https://github.com/lynote-ai/humanize-text) · [Website](https://lynote.ai/ai-humanizer)  
 > `#AI Detection Bypass` `#AI Text Processing` `#DeepSeek LLM` `#Multi-engine Translation Chain` `#ai-humanizer` `#ai-humanizer-api` `#ai-rewriter` `#ai-text-humanizer` `#ai-tools` `#ai-writing` `#ai-writing-assistant` `#deepseek` `#humanize-ai-text` `#humanize-text` `#humanizer-api` `#llm` `#n8n` `#nlp` `#paraphrasing` `#python` `#text-humanizer` `#text-processing` `#text-rewriting` `#undetectable-ai-alternative` 
 > Open-source AI text humanization toolkit that defeats Turnitin, GPTZero and all major AI detectors via a production-grade 5-step Standard Pipeline. Leverages DeepSeek LLM's creative rewriting at temperature 1.3 combined with multi-engine translation hops (Google Translate + Niutrans) across linguistically distant languages (Chinese→Japanese→Finnish→English). Preserves original writing style while achieving 100% key information retention, optimized for academic and content creation workflows.
@@ -3204,7 +3215,7 @@
 ## humanlayer/12-factor-agents
 
 > [!info]
-> ⭐ 27,559 · TypeScript · 2026-12-05T18:56:35Z  
+> ⭐ 27,561 · TypeScript · 2026-12-06T10:18:32Z  
 > [GitHub](https://github.com/humanlayer/12-factor-agents)  
 > `#AI Agents` `#Production AI` `#Software Engineering` `#提示工程` `#12-factor` `#12-factor-agents` `#agents` `#ai` `#context-window` `#framework` `#llms` `#memory` `#orchestration` `#prompt-engineering` `#rag` 
 > 12-Factor Agents introduces 12 core principles for building production-ready LLM applications, inspired by the classic 12-factor app methodology. Addressing gaps in existing AI agent frameworks, it emphasizes applying software engineering best practices to LLM development rather than simplistic prompt-tool loops. Key highlights include owning your context window and designing small, focused agents. This guide provides systematic guidance for developing reliable, maintainable customer-facing AI applications that go beyond experimental prototypes to deliver real production value.
@@ -3234,7 +3245,7 @@
 ## jamiepine/voicebox
 
 > [!info]
-> ⭐ 61,848 · Python · 2026-12-05T19:22:26Z  
+> ⭐ 61,876 · Python · 2026-12-06T11:13:10Z  
 > [GitHub](https://github.com/jamiepine/voicebox) · [Website](https://voicebox.sh)  
 > `#AI 智能体` `#Desktop Application` `#Voice Cloning` `#ai` `#cuda` `#mlx` `#qwen3-tts` `#qwen3-tts-ui` `#voice-ai` `#voice-clone` `#whisper` 
 > Voicebox is an open-source, local-first AI voice studio that enables voice cloning from seconds of audio and speech generation in 23 languages across 7 TTS engines. It provides zero-shot voice cloning, expressive speech with paralinguistic tags, post-processing effects, and unlimited-length content creation. Key features include global dictation hotkeys, multi-track timeline editing for podcasts, and voice-enabled AI agent interaction via local LLM integration. Running entirely offline ensures complete privacy, making it a comprehensive free alternative to ElevenLabs and WisprFlow.
@@ -3254,7 +3265,7 @@
 ## Yaogui415/newsflow-oss
 
 > [!info]
-> ⭐ 104 · Python · 2026-11-16T12:21:38Z  
+> ⭐ 105 · Python · 2026-12-06T11:10:23Z  
 > [GitHub](https://github.com/Yaogui415/newsflow-oss)  
 > `#AI Agents` `#Human-in-the-Loop Review` `#Newsroom Workflow` `#ai-agents` `#approval-workflow` `#editorial-workflow` `#fact-checking` `#fastapi` `#human-in-the-loop` `#journalism` `#newsroom` `#react` `#typescript` `#workflow` 
 > NewsFlow is an AI-assisted newsroom workflow system focusing on the high-cost, high-responsibility intermediate processes of news production. It employs AI agents to handle lead clustering, evidence structuring, risk assessment, approval chains, and post-publication monitoring, establishing a comprehensive human-in-the-loop review mechanism. Built with FastAPI+React stack, it supports self-hosting and secondary development, providing news organizations with an auditable, traceable digital collaboration platform for editorial governance and fact-checking workflows.
@@ -3264,7 +3275,7 @@
 ## Renhuai123/ziwei-doushu
 
 > [!info]
-> ⭐ 20,843 · TypeScript · 2026-12-05T17:57:16Z  
+> ⭐ 20,874 · TypeScript · 2026-12-06T11:16:31Z  
 > [GitHub](https://github.com/Renhuai123/ziwei-doushu) · [Website](https://ouranic.cn/?from=gh-about)  
 > `#AI Training Data` `#Astrology Algorithm` `#Traditional Culture Digitization` `#知识图谱` `#bazi` `#chinese-astrology` `#divination` `#fortune-telling` `#nextjs` `#open-source` `#purple-star-astrology` `#typescript` `#zi-wei-dou-shu` `#ziwei-doushu` 
 > This open-source Ziwei Dou Shu astrology engine implements Ni Haixia's "Tian Ji" system, featuring complete charting algorithms, four transformations, 1100+ pattern knowledge base, and classical texts. It provides 518,000 chart samples (5.5GB) for AI model fine-tuning and RAG retrieval. Built with TypeScript and Next.js 14, it enables traditional metaphysics research, AI training data generation, and digital divination applications with modern web technologies, including mobile adaptation and theme switching.
@@ -3284,7 +3295,7 @@
 ## neilsonnn/image-blaster
 
 > [!info]
-> ⭐ 12,912 · TypeScript · 2026-12-05T19:23:16Z  
+> ⭐ 12,917 · TypeScript · 2026-12-06T09:21:57Z  
 > [GitHub](https://github.com/neilsonnn/image-blaster)  
 > `#AI 智能体` `#FAL` `#Image-to-3D` `#World Labs` 
 > image-blaster is a revolutionary Claude AI-powered image-to-world skillset that transforms any single image into a fully realized 3D environment in under 5 minutes. The system intelligently orchestrates World Labs Marble for explorable Gaussian splat environments, Hunyuan 3D via FAL for textured mesh generation, and ElevenLabs for immersive sound effects. Designed for seamless integration with Unity, Unreal, Godot, Blender, and Three.js, it dramatically accelerates workflows in game development, film location scouting, architectural visualization, and robotics simulation.
@@ -3304,7 +3315,7 @@
 ## bergside/awesome-design-skills
 
 > [!info]
-> ⭐ 3,910 · N/A · 2026-12-05T15:59:24Z  
+> ⭐ 3,919 · N/A · 2026-12-06T10:55:35Z  
 > [GitHub](https://github.com/bergside/awesome-design-skills) · [Website](https://www.typeui.sh/design-skills)  
 > `#AI 智能体` `#Automation Tool` `#提示工程` `#agent-skills` `#agentic-ai` `#agentic-workflow` `#agents` `#ai` `#ai-agents` `#ai-tools` `#awesome` `#awesome-list` `#awesome-readme` `#claude-design` `#codex` `#cursor` `#design` `#design-md` `#design-system` `#google-stitch` `#skills` 
 > A curated registry of 67 design system skill files specifically engineered for AI coding agents including Claude Code, Cursor, and Codex. Each skill delivers structured instructions via SKILL.md (machine-readable component rules, accessibility constraints, quality gates) and DESIGN.md (human-readable rationale and maintenance notes). The TypeUI CLI enables one-command integration directly into projects, ensuring AI-generated UIs automatically adhere to brand guidelines, design consistency, and WCAG 2.2 AA compliance. This fundamentally transforms AI-assisted development by embedding design system intelligence into agent workflows, enabling rapid prototyping at scale while maintaining human oversight and quality control.
@@ -3324,7 +3335,7 @@
 ## InsForge/InsForge
 
 > [!info]
-> ⭐ 13,384 · TypeScript · 2026-12-05T16:41:59Z  
+> ⭐ 13,384 · TypeScript · 2026-12-06T06:09:41Z  
 > [GitHub](https://github.com/InsForge/InsForge) · [Website](https://insforge.dev)  
 > `#AI Agent Development` `#AI Gateway` `#Full-stack Development` `#MCP Server` `#ai` `#ai-agents` `#coding` `#deno` `#embeddings` `#insforge` `#nextjs` `#oauth2` `#pgvector` `#postgresql` `#realtime` `#vectors` `#websockets` 
 > InsForge is an **open-source, all-in-one backend platform** purpose-built for agentic coding. It equips AI coding agents with comprehensive capabilities including database, authentication, storage, compute, hosting, and AI gateway. Through dual interfaces of **MCP Server** (self-hosted/cloud) and **CLI+Skills** (cloud-only), agents can operate backend resources like professional engineers, enabling **end-to-end automation** of full-stack application development, deployment, and debugging, dramatically improving AI coding efficiency and quality.
@@ -3344,7 +3355,7 @@
 ## ZSeven-W/openpencil
 
 > [!info]
-> ⭐ 7,444 · Rust · 2026-12-05T14:24:03Z  
+> ⭐ 7,447 · Rust · 2026-12-06T07:11:57Z  
 > [GitHub](https://github.com/ZSeven-W/openpencil) · [Website](https://op.zseven.tech)  
 > `#AI Design Tool` `#AI 智能体` `#Design-to-Code` `#MCP Server` `#agent` `#agent-team` `#ai` `#claude` `#claude-code` `#codex` `#dsh-plugin` `#fimga` `#flutter` `#mcp` `#opencode` `#openpencil` `#pencil` `#react` `#react-native` `#rust` `#skill` `#ui` `#vibecoding` `#vibedesign` 
 > The world's first open-source AI-native vector design tool featuring concurrent Agent Teams for parallel UI generation. Transforms natural language prompts into live canvas designs with streaming animation, offering Design-as-Code JSON format and MCP server integration for cross-platform AI-driven design-to-code workflows.
@@ -3354,7 +3365,7 @@
 ## nexu-io/openmotion
 
 > [!info]
-> ⭐ 18,866 · TypeScript · 2026-12-05T19:21:51Z  
+> ⭐ 18,924 · TypeScript · 2026-12-06T10:51:20Z  
 > [GitHub](https://github.com/nexu-io/openmotion) · [Website](https://open-design.ai/motion/)  
 > `#AI 智能体` `#Content Creation` `#HTML Coding` `#Video Generation` `#agent-skills` `#ai` `#ai-agents` `#animation` `#claude-code` `#codex` `#deepseek-harness` `#dsh` `#dsh-plugin` `#ffmpeg` `#generative-ai` `#html` `#javascript` `#local-first` `#mcp` `#motion-graphics` `#openmotion` `#typescript` `#video-editing` `#video-generation` 
 > OpenMotion is the first full-stack agentic video generator. Upload a reference video or paste a social link to recreate it with your own brand kit. Code video with HTML, edit timing in Studio, and render MP4. Features Motion.md format for shot order, timing, and transitions. Supports BYOA/BYOK with 22 local agents and built-in models for images, video, music, and voice.
@@ -3364,7 +3375,7 @@
 ## TencentCloud/TencentDB-Agent-Memory
 
 > [!info]
-> ⭐ 31,356 · TypeScript · 2026-12-05T18:44:16Z  
+> ⭐ 31,366 · TypeScript · 2026-12-06T11:01:53Z  
 > [GitHub](https://github.com/TencentCloud/TencentDB-Agent-Memory) · [Website](https://tencentdb-agent-memory.com/)  
 > `#AI Agents` `#Local Plugin` `#Memory Layering` `#Symbolic Memory` `#agent` `#ai-agent` `#embedding` `#llm` `#local-first` `#long-term-memory` `#memory` `#openclaw-plugin` `#vector-search` 
 > TencentDB Agent Memory delivers fully local long-term memory for AI Agents via a 4-tier progressive pipeline (L0 Conversation → L1 Atom → L2 Scenario → L3 Persona), combining symbolic short-term memory with layered long-term memory. It rejects flat vector storage, using Mermaid symbol graphs and heterogeneous storage (DB + Markdown) for progressive disclosure and full traceability. When integrated with OpenClaw/Hermes, it cuts token usage by up to 61.38%, boosts task success by up to 51.52% relatively, and raises PersonaMem accuracy from 48% to 76%. Ideal for long-horizon agent tasks and personalization, with zero external API dependencies.
@@ -3384,7 +3395,7 @@
 ## Anil-matcha/Open-Generative-AI
 
 > [!info]
-> ⭐ 37,787 · JavaScript · 2026-12-05T19:27:40Z  
+> ⭐ 37,901 · JavaScript · 2026-12-06T11:06:49Z  
 > [GitHub](https://github.com/Anil-matcha/Open-Generative-AI) · [Website](https://muapi.ai/open-generative-ai?utm_source=github&utm_medium=about&utm_campaign=open-generative-ai)  
 > `#AI Content Generation` `#Cross-Platform Desktop App` `#Media Generation Automation` `#Multi-Model Integration` `#ai-image-generation` `#ai-video-generation` `#fal-ai-alternative` `#generative-ai` `#image-to-video` `#invideo-alternative` `#kling-ai` `#lipsync` `#midjourney-alternative` `#open-source` `#openrouter-alternative` `#seedance-api` `#seedance2` `#sora-alternative` `#spicyapi` `#text-to-image` `#text-to-video` `#uncensored` `#uncensored-ai-image-video-generator` `#wan-video` 
 > Open-source AI media generation studio integrating 200+ state-of-the-art models (Flux, Sora, Kling) for unfiltered image/video creation. Features self-hosting, cross-platform desktop apps, and AI agent automation for end-to-end media pipeline orchestration. MIT-licensed alternative to commercial platforms.
@@ -3414,7 +3425,7 @@
 ## imthenachoman/How-To-Secure-A-Linux-Server
 
 > [!info]
-> ⭐ 32,133 · N/A · 2026-12-05T11:29:37Z  
+> ⭐ 32,136 · N/A · 2026-12-06T08:31:41Z  
 > [GitHub](https://github.com/imthenachoman/How-To-Secure-A-Linux-Server)  
 > `#Ansible` `#Linux Administration` `#SSH` `#Security Hardening` `#cc-by-sa` `#hardening` `#hardening-steps` `#linux` `#linux-server` `#security` `#security-hardening` `#server` 
 > This repository delivers a comprehensive, continuously updated guide for Linux server security hardening with actionable implementations. It systematically covers SSH hardening with key-based authentication and two-factor authentication, network security via UFW firewall and PSAD intrusion detection, application-layer protection using Fail2Ban and CrowdSec, and continuous monitoring through AIDE file integrity checks, Lynis auditing, and OSSEC HIDS. The guide emphasizes defense-in-depth strategies and provides production-ready Ansible Playbooks for automated deployment, making it an essential resource for system administrators, DevOps engineers, and security professionals seeking to implement robust server security from fundamentals to advanced threat detection.
@@ -3424,7 +3435,7 @@
 ## raiyanyahya/how-to-train-your-gpt
 
 > [!info]
-> ⭐ 4,249 · Jupyter Notebook · 2026-12-05T15:07:34Z  
+> ⭐ 4,250 · Jupyter Notebook · 2026-12-06T04:48:45Z  
 > [GitHub](https://github.com/raiyanyahya/how-to-train-your-gpt)  
 > `#AI 大模型` `#Educational` `#Transformer Architecture` `#深度学习` `#attention-mechanism` `#deep-learning` `#educational` `#from-scratch` `#gpt` `#language-model` `#llama` `#llm` `#machine-learning` `#natural-language-processing` `#python` `#pytorch` `#tokenisation` `#transformers` `#tutorial` 
 > An interactive textbook for building a modern LLM from scratch using LLaMA 3-style architecture. Features 12 chapters with 7,500+ fully commented lines, 18 standalone topic explainers, and child-friendly analogies for complex concepts like RoPE, attention, and SwiGLU. Requires only basic Python knowledge, no ML prerequisites. Includes narrative walkthroughs tracing sentences through the entire model, making it ideal for engineers who want deep understanding of Transformer internals rather than just API usage.
@@ -3434,7 +3445,7 @@
 ## gsd-build/get-shit-done
 
 > [!info]
-> ⭐ 64,079 · JavaScript · 2026-12-05T19:07:39Z  
+> ⭐ 64,082 · JavaScript · 2026-12-06T10:28:48Z  
 > [GitHub](https://github.com/gsd-build/get-shit-done)  
 > `#AI Agent Development` `#Claude Code Enhancement` `#Context Engineering` `#提示工程` `#claude-code` `#context-engineering` `#meta-prompting` `#spec-driven-development` 
 > GSD (Get Shit Done) is a lightweight meta-prompting and context engineering framework built exclusively for Claude Code, designed to maximize AI programming efficiency. It introduces structured prompt management and specification-driven development workflows that standardize complex prompt engineering tasks. The system optimizes LLM context window utilization through dynamic context orchestration and enables reusable development patterns with prompt versioning capabilities. By enforcing spec-based validation, it ensures consistent AI behavior and high-quality output. This powerful tool transforms chaotic AI-assisted development into a systematic, productive process, reducing prompt sprawl and context management overhead. Note: This repository is archived; active development continues at open-gsd/get-shit-done-redux.
@@ -3444,7 +3455,7 @@
 ## chenglou/pretext
 
 > [!info]
-> ⭐ 51,137 · TypeScript · 2026-12-05T18:11:19Z  
+> ⭐ 51,139 · TypeScript · 2026-12-06T11:15:59Z  
 > [GitHub](https://github.com/chenglou/pretext) · [Website](https://chenglou.me/pretext/)  
 > `#Cross-platform Rendering` `#Frontend Performance` `#Text Layout Engine` `#canvas` `#javascript` `#line-breaking` `#occlusion` `#text-layout` `#text-measurement` `#typescript` `#typography` `#virtualization` 
 > Pretext is a pure TypeScript text measurement and layout engine that eliminates expensive browser reflow by bypassing DOM measurements entirely. It precomputes text segmentation and character widths, then performs subsequent layout through pure arithmetic operations, supporting multilingual text, RTL languages, and emojis. Perfect for virtualization, custom masonry layouts, preventing layout shift, and AI-assisted development text overflow checks. Renders seamlessly to DOM, Canvas, SVG, and server-side environments.
@@ -3464,7 +3475,7 @@
 ## YILING0013/AI_NovelGenerator
 
 > [!info]
-> ⭐ 6,593 · Python · 2026-12-05T17:27:56Z  
+> ⭐ 6,595 · Python · 2026-12-06T06:41:50Z  
 > [GitHub](https://github.com/YILING0013/AI_NovelGenerator)  
 > `#AI Creative Writing` `#Large Language Models` `#Novel Generation` `#Vector Search` 
 > AI Novel Generator leverages large language models for multi-chapter long-form fiction creation, addressing context coherence and foreshadowing management in lengthy narratives. It features worldbuilding tools, character design, intelligent chapter generation with multi-stage processing, and vector-based semantic search for long-term consistency. The built-in proofreading system detects plot contradictions and logical conflicts. A visual workbench provides full GUI control, supporting local knowledge base integration. Built with Python, compatible with OpenAI/DeepSeek APIs and Ollama local deployment, ideal for web novel writing and creative scripting.
@@ -3474,7 +3485,7 @@
 ## jackwener/OpenCLI
 
 > [!info]
-> ⭐ 31,755 · JavaScript · 2026-12-05T19:34:19Z  
+> ⭐ 31,828 · JavaScript · 2026-12-06T11:04:10Z  
 > [GitHub](https://github.com/jackwener/OpenCLI) · [Website](https://opencli.info/)  
 > `#AI 智能体` `#Automation Tools` `#Node.js` `#浏览器插件` `#ai-agent` `#ai-agents` `#ai-tools` `#browser-automation` `#browser-use` `#cli` `#playwright` 
 > OpenCLI is an automation tool that converts any website into a command-line interface (CLI), enabling AI agents to operate websites via a logged-in browser for navigation, form filling, clicking, and data extraction. It provides built-in adapters for platforms like Bilibili and Zhihu, a browser extension with a local daemon, and allows custom command extensions. It also integrates local tools and Electron apps, serving as a versatile hub for human and AI-driven automation workflows.
@@ -3494,7 +3505,7 @@
 ## ATH-MaaS/Pixelle-Video
 
 > [!info]
-> ⭐ 30,727 · Python · 2026-12-05T16:27:05Z  
+> ⭐ 30,738 · Python · 2026-12-06T10:53:29Z  
 > [GitHub](https://github.com/ATH-MaaS/Pixelle-Video) · [Website](https://aidc-ai.github.io/Pixelle-Video/zh)  
 > `#AI Models` `#Automation Tools` `#Content Creation` `#Short Video Generation` `#aigc` `#comfyui` `#image-generation` `#tts` `#video-generation` 
 > Pixelle-Video is an AI fully automated short video engine. Simply input a theme, and it auto-generates scripts, AI visuals, voice narration, BGM, and the complete video. It integrates LLMs, TTS, image/video gen models via direct APIs or ComfyUI/RunningHub, with modules for digital humans, image-to-video, and action transfer. Modular design offers zero-threshold creation, perfect for content marketing and social media videos without any editing expertise. The web interface provides easy template and model selection for customized outputs.
@@ -3514,7 +3525,7 @@
 ## CloakHQ/CloakBrowser
 
 > [!info]
-> ⭐ 35,470 · Python · 2026-12-05T19:09:05Z  
+> ⭐ 35,504 · Python · 2026-12-06T10:57:28Z  
 > [GitHub](https://github.com/CloakHQ/CloakBrowser) · [Website](https://cloakbrowser.dev/)  
 > `#Anti-Detection` `#Chromium` `#Playwright` `#网页爬虫` `#ai-agents` `#anti-detect` `#antidetect-browser` `#bot-detection` `#browser-automation` `#captcha-bypass` `#chromium` `#cloudflare` `#cloudflare-bypass` `#fingerprint` `#headless-browser` `#playwright` `#puppeteer` `#python` `#recaptcha` `#selenium` `#stealth-browser` `#undetected` `#web-scraping` `#webscraping` 
 > CloakBrowser is a stealth Chromium browser with 58 source-level C++ patches that fundamentally eliminate automation fingerprints. It achieves a 0.9 reCAPTCHA v3 score and passes 30+ bot detection tests including Cloudflare Turnstile and FingerprintJS. Offering seamless Playwright/Puppeteer API compatibility with one-line code replacement, built-in human-like behavior simulation, and automatic binary updates, it delivers the ultimate anti-detection solution for web scraping, data collection, and automation tasks.
@@ -3524,7 +3535,7 @@
 ## earendil-works/pi
 
 > [!info]
-> ⭐ 125,751 · TypeScript · 2026-12-05T19:11:08Z  
+> ⭐ 125,830 · TypeScript · 2026-12-06T11:05:36Z  
 > [GitHub](https://github.com/earendil-works/pi)  
 > `#AI 智能体` `#Automated Coding` `#Unified LLM API` 
 > Pi is a self-extensible AI coding agent toolkit featuring a unified LLM API abstraction layer supporting multiple providers like OpenAI, Anthropic, and Google. It includes an interactive CLI, terminal UI library with differential rendering, web UI components, and Slack bot integration with robust tool calling and state management capabilities. Designed for developers, it enables production-grade AI automation programming and continuously improves through real-world open-source session data collection and sharing, with hardened supply-chain security for enterprise deployment.
@@ -3534,7 +3545,7 @@
 ## hcengineering/platform
 
 > [!info]
-> ⭐ 28,260 · TypeScript · 2026-12-05T14:29:29Z  
+> ⭐ 28,266 · TypeScript · 2026-12-06T07:47:17Z  
 > [GitHub](https://github.com/hcengineering/platform) · [Website](https://huly.io)  
 > `#Business Application Development` `#Containerized Deployment` `#Full-stack Framework` `#Project Management Platform` `#applicant-tracking-system` `#chat-application` `#crm` `#crm-platform` `#hrms` `#human-resources` `#issue-management` `#issue-tracker` `#jira-alternative` `#project-management` `#qms` `#support` `#team-management` `#team-platform` `#wiki` 
 > Huly Platform is an open-source all-in-one project management solution that replaces Jira, Linear, Slack, and Notion. It provides modular applications including Chat, CRM, HRM, and ATS with self-hosting capability. Built on a Node.js full-stack framework using Docker containerization, it accelerates enterprise business application development through API-driven integration and automated workflows for team collaboration.
@@ -3544,7 +3555,7 @@
 ## lsdefine/GenericAgent
 
 > [!info]
-> ⭐ 14,512 · Python · 2026-12-05T15:19:14Z  
+> ⭐ 14,513 · Python · 2026-12-06T03:49:33Z  
 > [GitHub](https://github.com/lsdefine/GenericAgent) · [Website](https://github.com/lsdefine/GenericAgent)  
 > `#AI 智能体` `#Atomic Tools` `#Automation Tool` `#Self-Evolving` `#ai-agent` `#automation` `#autonomous-agent` `#browser-automation` `#claude` `#computer-control` `#desktop-automation` `#gemini` `#lightweight` `#llm-agent` `#memory-system` `#python` `#self-evolving` `#skill-tree` `#task-automation` 
 > GenericAgent is a minimal self-evolving autonomous agent framework with only ~3K lines of core code. Through 9 atomic tools, it grants LLMs system-level control over browsers, terminals, filesystems, and more. It automatically crystallizes task execution paths into reusable skills, forming a personal skill tree. Supporting multiple models and cross-platform, it uses a <30K context window, reducing token consumption and hallucinations.
@@ -3554,7 +3565,7 @@
 ## op7418/guizang-ppt-skill
 
 > [!info]
-> ⭐ 30,920 · HTML · 2026-12-05T19:32:58Z  
+> ⭐ 30,939 · HTML · 2026-12-06T11:01:11Z  
 > [GitHub](https://github.com/op7418/guizang-ppt-skill)  
 > `#AI 智能体` `#Automated Presentation Generation` `#HTML/CSS` `#WebGL` `#ai-agent` `#claude-code` `#codex` `#html-deck` `#image-generation` `#ppt` `#presentation` `#skill` `#skills` `#swiss-design` `#web-ppt` 
 > An AI Agent skill for generating polished HTML slide decks with dual visual systems: editorial magazine and Swiss internationalist styles. Enables single-file horizontal presentations, multi-platform social covers, and Codex-integrated image generation. Solves visual quality control for AI-generated slides, ideal for personal talks, product launches, and methodology showcases with zero-build delivery.
@@ -3573,7 +3584,7 @@
 ## bytedance/UI-TARS-desktop
 
 > [!info]
-> ⭐ 39,606 · TypeScript · 2026-12-05T19:09:53Z  
+> ⭐ 39,611 · TypeScript · 2026-12-06T10:37:18Z  
 > [GitHub](https://github.com/bytedance/UI-TARS-desktop) · [Website](https://agent-tars.com)  
 > `#AI 智能体` `#GUI Automation` `#Multimodal LLM` `#桌面应用` `#agent` `#agent-tars` `#browser-use` `#computer-use` `#cowork` `#gui-agent` `#gui-operator` `#mcp` `#mcp-server` `#multimodal` `#tars` `#ui-tars` `#vision` `#vlm` 
 > UI-TARS-desktop is ByteDance's open-source multimodal AI agent desktop application powered by the UI-TARS vision model for GUI automation. It enables local and remote control of computers and browsers through natural language commands, seamlessly integrating with MCP tools for human-like task completion. Offering both CLI and Web UI interfaces, it features streaming responses, runtime performance statistics, Event Stream Viewer for debugging, and AIO Sandbox isolation. This enterprise-ready stack delivers a complete end-to-end solution for automating productivity workflows across desktop and web environments.
@@ -3583,7 +3594,7 @@
 ## CherryHQ/cherry-studio
 
 > [!info]
-> ⭐ 54,159 · TypeScript · 2026-12-05T19:24:17Z  
+> ⭐ 54,174 · TypeScript · 2026-12-06T10:52:42Z  
 > [GitHub](https://github.com/CherryHQ/cherry-studio) · [Website](https://cherryai.com)  
 > `#AI 大模型` `#AI 智能体` `#Productivity Tool` `#桌面应用` `#agent-skills` `#agent-workspace` `#agentic-workspace` `#ai-agents` `#ai-models` `#ai-productivity` `#ai-workspace` `#computer-use` `#llm` `#mcp` `#mcp-client` `#ollama` `#rag` 
 > Cherry Studio is a comprehensive AI productivity desktop application that seamlessly integrates intelligent chat interfaces with autonomous agent capabilities, featuring over 300 specialized assistants for various domains. The platform provides unified access to leading large language models including GPT-4 and Claude, supports multilingual interactions with advanced context awareness, enables intelligent automation across document processing, code generation, and research analysis scenarios, and offers a user-friendly interface for both technical and non-technical users, significantly enhancing workplace productivity and operational efficiency through streamlined workflows.
@@ -3603,7 +3614,7 @@
 ## Thysrael/Horizon
 
 > [!info]
-> ⭐ 15,727 · Python · 2026-12-05T19:12:20Z  
+> ⭐ 15,735 · Python · 2026-12-06T11:07:48Z  
 > [GitHub](https://github.com/Thysrael/Horizon) · [Website](https://www.horizon1123.top)  
 > `#AI 大模型` `#AI 智能体` `#Automation Tool` `#提示工程` `#aggregator` `#feishu-bot` `#llm` `#mcp` `#news` `#openclaw` `#python` `#webhook` 
 > Horizon is an AI-powered news radar that automatically aggregates content from Hacker News, Reddit, RSS, Telegram, Twitter/X, and GitHub releases. It uses Claude, GPT, Gemini, DeepSeek, or Ollama models to deduplicate, score (0-10), summarize, and enrich stories with background context and community discussions. The tool generates personalized bilingual daily briefings delivered via Feishu, email, or web, featuring customizable sources, thresholds, and human-in-the-loop curation to filter noise while preserving trusted content.
@@ -3613,7 +3624,7 @@
 ## hangwin/mcp-chrome
 
 > [!info]
-> ⭐ 12,573 · TypeScript · 2026-12-05T07:55:56Z  
+> ⭐ 12,573 · TypeScript · 2026-12-06T06:05:32Z  
 > [GitHub](https://github.com/hangwin/mcp-chrome)  
 > `#AI 智能体` `#Browser Automation` `#MCP Server` 
 > Chrome MCP Server is a Chrome extension-based Model Context Protocol server that transforms your existing Chrome browser into an AI-controlled automation tool. Unlike Playwright-based solutions, it directly leverages your daily browser with preserved login states and configurations, ensuring privacy through local execution. It offers 20+ tools for screenshots, network monitoring, bookmark management, and more, plus SIMD-accelerated vector search for semantic content discovery. Cross-tab context awareness enables complex browser automation and intelligent content analysis for any LLM or chatbot client.
@@ -3643,7 +3654,7 @@
 ## cytostack/openwolf
 
 > [!info]
-> ⭐ 2,411 · TypeScript · 2026-12-05T12:37:18Z  
+> ⭐ 2,410 · TypeScript · 2026-12-06T00:00:40Z  
 > [GitHub](https://github.com/cytostack/openwolf) · [Website](https://openwolf.com)  
 > `#AI 智能体` `#Claude` `#Token Optimization` `#agent-memory` `#anthropic` `#claude-ai` `#claude-code` `#cli` `#codex` `#context-engineering` `#developer-tools` `#middleware` `#observability` `#open-source` `#openai` `#opencode` `#token-optimization` 
 > OpenWolf is an open-source middleware that acts as a 'second brain' for Claude Code, delivering sharper context and dramatically reducing token usage. Through 6 invisible hook scripts, it builds project file indexes with token estimates, accumulates learning memory from corrections, and maintains a comprehensive token ledger. By providing file context before reads, blocking duplicate accesses within sessions, and auto-documenting preferences and mistakes, it achieves up to 80% token reduction (averaging 65.8% across 132+ real-world sessions) with zero workflow changes for developers.
@@ -3653,7 +3664,7 @@
 ## abus-aikorea/voice-pro
 
 > [!info]
-> ⭐ 13,507 · Python · 2026-12-05T15:22:23Z  
+> ⭐ 13,508 · Python · 2026-12-06T08:41:52Z  
 > [GitHub](https://github.com/abus-aikorea/voice-pro) · [Website](https://www.wctokyoseoul.com)  
 > `#AI Audio Processing` `#Multilingual Dubbing` `#Speech Recognition` `#Voice Cloning` `#audiobook` `#faster-whisper` `#gradio` `#karaoke` `#podcasts` `#speech-recognition` `#speech-synthesis` `#speech-to-text` `#subtitles` `#text-to-speech` `#transcription` `#translator` `#tts` `#voice-cloning` `#voice-conversion` `#webui` `#whisper` `#whisperx` `#yt-dlp` 
 > Voice-Pro is an all-in-one AI audio creation platform that seamlessly integrates YouTube video downloading, vocal isolation, speech recognition, multilingual translation and text-to-speech capabilities. Built on Gradio with cutting-edge models including Whisper, F5-TTS, E2-TTS and CosyVoice, it enables zero-shot voice cloning and professional-grade dubbing. The platform provides creators and developers with a comprehensive solution for multilingual content localization, significantly enhancing cross-lingual content production efficiency.
@@ -3663,7 +3674,7 @@
 ## nexu-io/open-design
 
 > [!info]
-> ⭐ 111,155 · TypeScript · 2026-12-05T19:15:27Z  
+> ⭐ 111,231 · TypeScript · 2026-12-06T11:16:24Z  
 > [GitHub](https://github.com/nexu-io/open-design) · [Website](https://open-design.ai)  
 > `#AI 智能体` `#Automation Tool` `#Cross-Platform` `#桌面应用` `#agent-skills` `#ai-design` `#byok` `#claude-code-for-design` `#claude-design` `#codex-design` `#cursor-design` `#deepseek` `#deepseek-harness` `#design-systems` `#desktop-app` `#desktop-apps` `#dsh` `#dsh-plugin` `#figma-alternative` `#hermes-agent` `#local-first` `#prototyping` `#ui-generator` `#vibe-coding` 
 > Open Design is an open-source, local-first alternative to Claude Design supporting 16+ AI coding agents (Claude Code, Cursor, Gemini, etc.). It offers 31 composable skills and 72 brand-grade design systems to generate web, desktop, and mobile prototypes, slides, images, and videos. Features include sandboxed preview, HTML/PDF/PPTX/MP4 export, and BYOK (Bring Your Own Key) model for data sovereignty. A viable open-source replacement for Figma with multi-agent flexibility.
@@ -3673,7 +3684,7 @@
 ## mattpocock/skills
 
 > [!info]
-> ⭐ 340,327 · Shell · 2026-12-05T19:35:43Z  
+> ⭐ 340,864 · Shell · 2026-12-06T11:17:46Z  
 > [GitHub](https://github.com/mattpocock/skills) · [Website](https://aihero.dev/skills)  
 > `#AI 智能体` `#Engineering Productivity` `#提示工程` 
 > A collection of composable AI agent skills for real engineering, solving misalignment, verbosity, and debugging inefficiencies. Works with any model, integrates with GitHub/Linear, and helps engineers collaborate effectively beyond vibe coding.
@@ -3683,7 +3694,7 @@
 ## AgriciDaniel/claude-ads
 
 > [!info]
-> ⭐ 11,560 · Python · 2026-12-05T18:57:06Z  
+> ⭐ 11,574 · Python · 2026-12-06T10:30:04Z  
 > [GitHub](https://github.com/AgriciDaniel/claude-ads) · [Website](skool.com/ai-marketing-hub-pro)  
 > `#AI 智能体` `#Automation Tool` `#Cross-platform` `#Digital Marketing` `#agent-skills` `#ai` `#ai-marketing` `#claude-code` `#claude-code-skill` `#google-ads` `#marketing-automation` `#meta-ads` `#open-source` `#paid-advertising` `#ppc` 
 > An AI skill for Claude Code that automates paid advertising audits across 8 platforms including Google and Meta. It performs 250+ checks in 10-15 minutes, replacing 4-6 hours of manual work. Features weighted scoring, parallel agents, prioritized action plans, and AI creative generation. Cross-platform compatible for PPC agencies, in-house marketers, and freelance consultants.
@@ -3693,7 +3704,7 @@
 ## HKUDS/Vibe-Trading
 
 > [!info]
-> ⭐ 39,704 · Python · 2026-12-05T18:49:06Z  
+> ⭐ 39,735 · Python · 2026-12-06T10:43:53Z  
 > [GitHub](https://github.com/HKUDS/Vibe-Trading) · [Website](https://vibetrading.wiki/)  
 > `#AI 智能体` `#FastAPI` `#MCP` `#Quantitative Trading` `#ai-agent` `#algorithmic-trading` `#backtesting` `#fintech` `#llm` `#mcp` `#multi-agent` `#python` `#quantitative-finance` `#trading` 
 > Vibe-Trading is HKU's open-source personal AI trading agent system that empowers agents with comprehensive trading capabilities through a single command. Built with Python 3.11+ and FastAPI backend, React 19 frontend, it supports MCP for model context interaction. Key features include Swarm cluster fault tolerance recovery, shadow account simulation, Rich interactive CLI, and automated operations. It provides API and MCP services, enabling real-time task coordination and state management for quantitative trading with out-of-the-box AI solutions.
@@ -3713,7 +3724,7 @@
 ## The-Swarm-Corporation/AutoHedge
 
 > [!info]
-> ⭐ 6,781 · Python · 2026-12-05T18:44:29Z  
+> ⭐ 6,782 · Python · 2026-12-06T07:12:28Z  
 > [GitHub](https://github.com/The-Swarm-Corporation/AutoHedge) · [Website](https://swarms.xyz/)  
 > `#AI Agents` `#Autonomous Trading` `#Quantitative Finance` `#Swarm Intelligence` `#ai` `#blackrock` `#finance` `#goldmansachs` `#hedgefund` `#jpmorgan` `#ml` `#quant` `#quantitative-finance` `#quantitative-trading` `#trading` 
 > AutoHedge is an enterprise-grade autonomous hedge fund platform powered by swarm intelligence and multi-agent AI systems. It orchestrates specialized agents for market analysis, strategy generation, risk management, and trade execution in a risk-first pipeline. Currently supporting full autonomous trading on Solana, it features structured JSON outputs, comprehensive logging, and modular architecture for institutional-grade quantitative trading with minimal human intervention.
@@ -3733,7 +3744,7 @@
 ## HKUDS/nanobot
 
 > [!info]
-> ⭐ 50,563 · Python · 2026-12-05T19:01:55Z  
+> ⭐ 50,580 · Python · 2026-12-06T11:00:38Z  
 > [GitHub](https://github.com/HKUDS/nanobot) · [Website](https://nanobot.wiki)  
 > `#AI 智能体` `#Automation Tool` `#MCP` `#agent-framework` `#ai-agent` `#ai-agents` `#chatbot` `#chatops` `#discord-bot` `#llm-agents` `#llms` `#local-llm` `#mcp` `#model-context-protocol` `#multi-agent` `#openai-compatible` `#openclaw` `#personal-ai-assistant` `#python` `#self-hosted` `#telegram-bot-ai-assistant` `#webui` `#workflow-automation` 
 > nanobot is an open-source, ultra-lightweight AI agent developed by HKUDS, featuring a minimalist and readable core design. It supports chat channels, memory management, and the MCP protocol for seamless tool and workflow integration. With a built-in WebUI, it offers cross-turn goal tracking and end-to-end image generation, along with multi-model fallback support. Designed for easy deployment from local setups to long-running personal agents, it is ideal for automation tasks and intelligent assistant applications.
@@ -3743,7 +3754,7 @@
 ## ciembor/agent-rules-books
 
 > [!info]
-> ⭐ 3,440 · N/A · 2026-12-05T19:33:54Z  
+> ⭐ 3,441 · N/A · 2026-12-06T05:55:39Z  
 > [GitHub](https://github.com/ciembor/agent-rules-books) · [Website](https://ciembor.github.io/agent-rules-books/)  
 > `#AI Agents` `#Coding Standards` `#Software Engineering` `#提示工程` `#agent-rules` `#agent-skills` `#agent-skills-manager` `#agents-md` `#agents-rules` `#agents-skills` `#agentsmd` `#ai-agent` `#ai-skills` `#claude-code` `#claude-code-skills` `#code-quality` `#codex` `#codex-skills` `#cursor-rules` `#cursor-skills` `#domain-driven-design` `#programming-books` `#refactoring` 
 > This repository distills classic software engineering books (Clean Code, DDD, DDIA) into executable rule sets for AI coding agents (Cursor, Claude Code, Codex). It provides three versions (full/mini/nano) to fit different context windows, injecting engineering mindset and architecture governance into AI-generated code. The tool-agnostic Markdown format enhances code quality and maintainability while supporting editor-specific configurations for optimal AI-assisted development.
@@ -3753,7 +3764,7 @@
 ## yaojingang/GEOFlow
 
 > [!info]
-> ⭐ 4,257 · PHP · 2026-12-05T15:30:30Z  
+> ⭐ 4,258 · PHP · 2026-12-06T00:26:11Z  
 > [GitHub](https://github.com/yaojingang/GEOFlow) · [Website](https://www.geoflow.me)  
 > `#GEO Content Engineering` `#Laravel + pgvector` `#Multi-site Distribution` `#ai` `#chrome-extension` `#cms` `#content-automation` `#generative-engine-optimization` `#geo` `#laravel` `#multi-site` `#openai-compatible` `#php` `#postgresql` `#pwa` `#rag` `#seo` 
 > GEOFlow is an open-source GEO content engineering and multi-site distribution system that orchestrates AI generation, RAG knowledge bases, material management, and task automation into a sustainable workflow. It enables teams to transform trusted resources into manageable, publishable, and trackable content assets across multiple channels. Key features include multi-model AI integration, intelligent review, SEO optimization, static page generation, and analytics. Built on Laravel with PostgreSQL and pgvector, it offers Docker Compose deployment for scalable content operations.
@@ -3763,7 +3774,7 @@
 ## sivan/heti
 
 > [!info]
-> ⭐ 6,764 · SCSS · 2026-12-05T04:12:48Z  
+> ⭐ 6,763 · SCSS · 2026-12-06T01:09:22Z  
 > [GitHub](https://github.com/sivan/heti) · [Website](https://sivan.github.io/heti/)  
 > `#CSS Library` `#Chinese Typography` `#Reading Experience` `#clreq` `#css` `#scss` `#typography` 
 > Heti is a specialized typography enhancement library designed for Chinese web content presentation, implemented with modern CSS and JavaScript. It delivers grid-aligned layout, automatic Chinese-Western text spacing, punctuation compression, pre-configured layouts for classical texts and poetry, vertical writing support, and seamless dark mode adaptation. The library supports both simplified and traditional Chinese while being fully responsive for mobile devices. With simple class name integration, it dramatically elevates Chinese reading experience and is compatible with popular CSS reset solutions.
@@ -3773,7 +3784,7 @@
 ## sparanoid/chinese-copywriting-guidelines
 
 > [!info]
-> ⭐ 15,872 · N/A · 2026-12-05T15:40:25Z  
+> ⭐ 15,873 · N/A · 2026-12-06T07:57:38Z  
 > [GitHub](https://github.com/sparanoid/chinese-copywriting-guidelines)  
 > `#Automation Tools` `#Copywriting Guidelines` `#Team Collaboration` `#chinese` `#chinese-simplified` `#chinese-traditional` `#copywriting` `#css` `#documentation` `#guideline` `#leancloud` `#markdown` 
 > This repository provides comprehensive Chinese copywriting and typesetting guidelines, standardizing spacing between Chinese/English characters and numbers, proper punctuation usage, and correct capitalization. It aims to reduce team communication costs and enhance content quality. Includes practical examples, controversial edge cases, and integrates automation tools like pangu.js for rule enforcement. Essential for developers, designers, and content creators working with Chinese language content across websites, documentation, and UI interfaces.
@@ -3785,8 +3796,8 @@
 > [!info]
 > ⭐ 2,084 · Rust · 2026-12-05T12:46:23Z  
 > [GitHub](https://github.com/zerx-lab/zap-warp)  
-> 
-> Generation failed
+> `#AI 智能体` `#DevOps Automation` `#Local-First` `#Terminal Tool` 
+> Zap is a local-first open-source terminal forked from Warp with first-class AI and agent support. It lets users plug in any OpenAI-compatible endpoint alongside native OpenAI, Anthropic, Gemini, DeepSeek and Ollama protocols, while integrating third-party CLI agents such as DeepSeek-TUI, Codex CLI, Claude Code and Google Antigravity. A built-in SSH host manager with tmux integration, editable minijinja system prompt templates, localized UI, and privacy-first defaults keep keys, history and agent state on the machine, suiting privacy-conscious developers and DevOps workflows.
 > <sub>Zap is an open, local-first terminal with first-class AI and agent support.</sub>
 
 ---
@@ -3803,7 +3814,7 @@
 ## OpenBMB/VoxCPM
 
 > [!info]
-> ⭐ 43,659 · Python · 2026-12-05T19:24:18Z  
+> ⭐ 43,675 · Python · 2026-12-06T09:38:43Z  
 > [GitHub](https://github.com/OpenBMB/VoxCPM) · [Website](https://voxcpm.com)  
 > `#AI Speech Synthesis` `#Creative Voice Design` `#Multilingual Voice Cloning` `#Tokenizer-Free` `#audio` `#deeplearning` `#minicpm` `#multilingual` `#python` `#pytorch` `#speech` `#speech-synthesis` `#text-to-speech` `#tts` `#tts-model` `#voice-cloning` `#voice-design` `#voxcpm` 
 > VoxCPM2 is an open-source tokenizer-free Text-to-Speech system built on a 2B-parameter diffusion autoregressive architecture trained on over 2 million hours of multilingual speech data. It enables 30-language synthesis, natural language-based voice design, controllable voice cloning, and ultimate cloning with 48kHz studio-quality output. The end-to-end model bypasses discrete tokenization for highly natural and expressive speech generation, supporting real-time streaming with RTF as low as 0.13 via vLLM acceleration, ideal for creative content production and personalized voice applications.
@@ -3813,7 +3824,7 @@
 ## jesseduffield/lazygit
 
 > [!info]
-> ⭐ 84,338 · Go · 2026-12-05T19:31:51Z  
+> ⭐ 84,357 · Go · 2026-12-06T10:48:48Z  
 > [GitHub](https://github.com/jesseduffield/lazygit)  
 > `#Development Tools` `#Git Client` `#Go` `#cli` `#git` `#terminal` 
 > lazygit is a lightweight terminal UI for Git commands, developed in Go language. It provides developers with an intuitive interactive interface to simplify complex Git workflows including committing, pushing, branch management, and conflict resolution. This cross-platform tool dramatically enhances version control efficiency by visualizing repository states and enabling keyboard-driven operations. Designed for developers seeking productivity in daily Git usage, lazygit reduces command memorization overhead and streamlines the development process.
@@ -3823,7 +3834,7 @@
 ## Armur-Ai/Pentest-Swarm-AI
 
 > [!info]
-> ⭐ 3,403 · Go · 2026-12-05T19:15:13Z  
+> ⭐ 3,423 · Go · 2026-12-06T10:31:00Z  
 > [GitHub](https://github.com/Armur-Ai/Pentest-Swarm-AI) · [Website](https://armur.ai/open-source)  
 > `#AI Agents` `#Automation Tool` `#Penetration Testing` `#Swarm Intelligence` `#agentic-ai` `#ai-agents` `#ai-pentesting` `#ai-security` `#api-security` `#appsec` `#autonomous-pentesting` `#bug-bounty` `#cybersecurity` `#golang` `#graphql-security` `#llm-agents` `#multi-agent-systems` `#offensive-security` `#ollama` `#owasp` `#penetration-testing` `#pentesting` `#red-team` `#vulnerability-scanner` 
 > Pentest Swarm AI is the first open-source penetration testing tool built on a real swarm architecture, orchestrating specialized AI agents for reconnaissance, classification, exploitation, and reporting. Supporting bug bounty programs, continuous monitoring, and CTF competitions, it integrates 7+ native security tools including nmap, sqlmap, Burp, and Metasploit. Built with Go and ReAct reasoning, it's compatible with Claude, Ollama, and other LLMs, enabling truly autonomous security testing through stigmergic multi-agent coordination.
@@ -3843,7 +3854,7 @@
 ## Skyvern-AI/skyvern
 
 > [!info]
-> ⭐ 23,617 · Python · 2026-12-05T15:40:15Z  
+> ⭐ 23,621 · Python · 2026-12-06T09:46:15Z  
 > [GitHub](https://github.com/Skyvern-AI/skyvern) · [Website](https://www.skyvern.com)  
 > `#Browser Automation` `#Large Language Models` `#Workflow Automation` `#计算机视觉` `#ai` `#api` `#automation` `#browser` `#browser-automation` `#computer` `#gpt` `#llm` `#playwright` `#powerautomate` `#puppeteer` `#python` `#rpa` `#selenium` `#vision` `#workflow` 
 > Skyvern automates browsers using LLMs and vision. Playwright SDK replaces XPath with visual understanding for resilient cross-site workflows.
@@ -3863,7 +3874,7 @@
 ## jo-inc/camofox-browser
 
 > [!info]
-> ⭐ 12,613 · JavaScript · 2026-12-05T18:11:12Z  
+> ⭐ 12,620 · JavaScript · 2026-12-06T09:10:03Z  
 > [GitHub](https://github.com/jo-inc/camofox-browser) · [Website](https://github.com/jo-inc/camofox-browser#readme)  
 > `#AI 智能体` `#Anti-Detection` `#网页爬虫` `#ai-agent` `#anti-bot` `#antidetect-browser` `#automation` `#bot-detection` `#browser-automation` `#cloudflare-bypass` `#headless-browser` `#javascript` `#nodejs` `#playwright` `#puppeteer` `#scraping` `#stealth-browser` `#web-scraping` 
 > camofox-browser is a stealth headless browser service for AI agents, built on Camoufox—a Firefox fork with C++-level fingerprint spoofing. It bypasses Cloudflare, bot detection, and anti-scraping by patching navigator.hardwareConcurrency, WebGL, AudioContext, screen geometry, and WebRTC before JavaScript execution. Offering a REST API with 90% smaller accessibility snapshots than HTML, stable element refs, session isolation, search macros, and ~40MB idle memory, it serves as a drop-in replacement for Playwright/Puppeteer in AI automation and web scraping workflows.
@@ -3873,7 +3884,7 @@
 ## codewhale-hq/Codewhale
 
 > [!info]
-> ⭐ 41,213 · Rust · 2026-12-05T16:51:53Z  
+> ⭐ 41,217 · Rust · 2026-12-06T09:14:35Z  
 > [GitHub](https://github.com/codewhale-hq/Codewhale) · [Website](https://codewhale.net/)  
 > `#AI 智能体` `#Cross-platform` `#Rust` `#自动化工具` `#agent-client-protocol` `#agent-orchestration` `#ai-agent` `#ai-coding` `#cli` `#coding-agent` `#deepseek` `#developer-tools` `#llm` `#local-llm` `#mcp` `#multi-agent` `#ollama` `#open-source` `#openai-compatible` `#rust` `#terminal` `#tui` 
 > Codewhale is an open-source terminal-based AI coding agent built in Rust, supporting any LLM provider (hosted or local). It autonomously reads projects, edits files, runs commands, and self-verifies results. Offers interactive TUI, headless CI mode, and PR review for developer productivity.
@@ -3893,17 +3904,17 @@
 ## tonyzedginidze/awesome-opensource-ai
 
 > [!info]
-> ⭐ 5,100 · Python · 2026-12-05T17:11:41Z  
+> ⭐ 5,103 · Python · 2026-12-06T06:29:14Z  
 > [GitHub](https://github.com/tonyzedginidze/awesome-opensource-ai) · [Website](https://awesomeosai.com)  
-> `#agents` `#ai` `#artificial-intelligence` `#awesome` `#awesome-list` `#generative-ai` `#llm` `#machine-learning` `#mlops` `#open-source` `#open-source-ai` `#rag` 
-> Generation failed
+> `#AI 大模型` `#Curated Resource List` `#Open Source AI` `#agents` `#ai` `#artificial-intelligence` `#awesome` `#awesome-list` `#generative-ai` `#llm` `#machine-learning` `#mlops` `#open-source` `#open-source-ai` `#rag` 
+> Awesome Open Source AI is a daily-updated curated list of truly open-source AI projects, spanning 14 categories including core frameworks, model codebases, inference engines, agentic systems, RAG, generative media, training and fine-tuning, MLOps, evaluation benchmarks, AI safety, and self-hosted platforms. Entries must meet eligibility requirements covering licensing, public availability, adoption, and usability, helping developers quickly discover models, libraries, tools, and infrastructure they can inspect, run, and build upon without wading through directory dumps.
 > <sub>Curated list of the best truly open-source AI projects, models, tools, and infrastructure. Daily updated.</sub>
 
 ---
 ## warpdotdev/warp
 
 > [!info]
-> ⭐ 66,215 · Rust · 2026-12-05T18:31:17Z  
+> ⭐ 66,221 · Rust · 2026-12-06T08:10:59Z  
 > [GitHub](https://github.com/warpdotdev/warp) · [Website](https://warp.dev)  
 > `#AI Agent IDE` `#Automated Coding` `#LLM-Powered` `#命令行工具` `#bash` `#linux` `#macos` `#rust` `#shell` `#terminal` `#wasm` `#zsh` 
 > Warp is an agentic development environment born from the terminal, deeply integrating AI coding assistants and supporting third-party CLI agents like Claude Code, Codex, and Gemini CLI. Its proprietary Oz system automates open-source project workflows including issue triage, PR reviews, spec writing, and community management. The platform provides real-time agent session tracking via build.warp.dev and comprehensive contributor dashboards. With OpenAI as founding sponsor and GPT-powered agentic workflows, Warp redefines developer-AI collaboration under AGPL open-source licensing while offering an MIT-licensed UI framework.
@@ -3913,7 +3924,7 @@
 ## google/langextract
 
 > [!info]
-> ⭐ 39,483 · Python · 2026-12-05T19:12:16Z  
+> ⭐ 39,492 · Python · 2026-12-06T10:08:26Z  
 > [GitHub](https://github.com/google/langextract) · [Website](https://pypi.org/project/langextract/)  
 > `#Information Extraction` `#LLM Models` `#Structured Data` `#提示工程` `#gemini` `#gemini-ai` `#gemini-api` `#gemini-flash` `#gemini-pro` `#information-extration` `#large-language-models` `#llm` `#nlp` `#python` `#structured-data` 
 > LangExtract is Google's open-source Python library for structured information extraction from unstructured text using LLMs. Key features: precise source grounding, long document optimization via parallel processing, interactive HTML visualization, flexible cloud/local model support, and domain adaptation through few-shot examples without fine-tuning.
@@ -3933,7 +3944,7 @@
 ## microsoft/playwright-mcp
 
 > [!info]
-> ⭐ 40,563 · TypeScript · 2026-12-05T18:43:02Z  
+> ⭐ 40,587 · TypeScript · 2026-12-06T11:15:14Z  
 > [GitHub](https://github.com/microsoft/playwright-mcp) · [Website](https://www.npmjs.com/package/@playwright/mcp)  
 > `#AI Agents` `#Browser Automation` `#MCP` `#Playwright` `#mcp` `#playwright` 
 > Playwright MCP is a Microsoft Model Context Protocol server that enables LLMs to automate browsers through Playwright's accessibility tree. It replaces screenshot-based approaches with structured snapshots for deterministic, vision-free interactions. Designed for exploratory automation, self-healing tests, and persistent autonomous workflows, it maintains continuous browser context at the cost of higher token usage. The server integrates seamlessly with MCP-compatible clients including VS Code, Cursor, Claude Desktop, and Windsurf, providing a lightweight yet powerful bridge between language models and web automation with rich introspection capabilities.
@@ -3943,7 +3954,7 @@
 ## Neet-Nestor/Telegram-Media-Downloader
 
 > [!info]
-> ⭐ 6,877 · JavaScript · 2026-12-05T18:23:51Z  
+> ⭐ 6,885 · JavaScript · 2026-12-06T09:37:25Z  
 > [GitHub](https://github.com/Neet-Nestor/Telegram-Media-Downloader) · [Website](https://greasyfork.org/scripts/446342-telegram-media-downloader)  
 > `#Media Downloader` `#User Script` `#Web Tools` `#greasyfork` `#greasymonkey` `#greasymonkey-userscript` `#javascript` `#telegram` `#userscript` 
 > This user script bypasses Telegram web's download restrictions to save images, videos, GIFs, and audios from chats, stories, and private channels. It injects into pages to unlock download buttons, compatible with major browsers via script managers like Tampermonkey. Lightweight and backend-free, it efficiently backs up restricted Telegram media content.
@@ -3953,7 +3964,7 @@
 ## shuaiplus/nodecrypt
 
 > [!info]
-> ⭐ 944 · JavaScript · 2026-12-05T17:08:09Z  
+> ⭐ 946 · JavaScript · 2026-12-06T09:32:24Z  
 > [GitHub](https://github.com/shuaiplus/nodecrypt) · [Website](https://nodecrypt.shuaiplus.workers.dev/)  
 > `#Cloudflare Workers` `#End-to-End Encryption` `#Secure Chat` `#cloudflare-workers` `#durable-objects` `#e2e` `#e2e-encryption` `#e2ee` `#e2ee-encryption` `#e2erepocreation` `#end-to-end-encryption` `#p2p-encryption` `#real-time-chat` `#secure-messaging` `#security` `#websocket` 
 > NodeCrypt is a true end-to-end encrypted web chat system implementing zero-knowledge architecture where servers cannot access plaintext messages. It employs a three-layer security model: RSA-2048 for server authentication, ECDH-P384 for key negotiation, and hybrid symmetric encryption (AES-256-CBC for control messages, ChaCha20 for chat content). Built on Cloudflare Workers with Durable Objects and WebSocket, the system requires no database storage, supports anonymous communication, and provides forward secrecy. All encryption occurs client-side using Web Cryptography API, with room passwords as key derivation factors. The open-source implementation is verifiable through browser developer tools and network traffic analysis.
@@ -3963,7 +3974,7 @@
 ## h4ckf0r0day/obscura
 
 > [!info]
-> ⭐ 38,995 · Rust · 2026-12-05T19:29:09Z  
+> ⭐ 39,060 · Rust · 2026-12-06T11:18:18Z  
 > [GitHub](https://github.com/h4ckf0r0day/obscura) · [Website](https://obscura.sh)  
 > `#AI Agents` `#Automation Tool` `#Rust` `#antidetect` `#antidetect-browser` `#browser` `#browser-automation` `#cdp` `#headless` `#playwright` `#puppeteer` `#rust` 
 > Obscura is a lightweight headless browser engine written in Rust, purpose-built for AI agents and large-scale web scraping applications. It executes real JavaScript through the V8 engine, fully supports Chrome DevTools Protocol, and serves as a drop-in replacement for both Puppeteer and Playwright. Compared to traditional headless Chrome, Obscura reduces memory usage by 85% to just 30MB, achieves instant startup, and features built-in anti-detection mechanisms. This combination of performance, compatibility, and stealth makes it ideal for scalable browser automation tasks.
@@ -3973,7 +3984,7 @@
 ## HQarroum/docker-android
 
 > [!info]
-> ⭐ 7,861 · Shell · 2026-12-05T15:13:32Z  
+> ⭐ 7,880 · Shell · 2026-12-06T11:15:29Z  
 > [GitHub](https://github.com/HQarroum/docker-android)  
 > `#Android Emulator` `#Automated Testing` `#容器化` `#运维自动化` `#android` `#android-emulator` `#ci-pipeline` `#docker` `#docker-android` 
 > Repository provides a minimal Alpine-based Docker image that runs Android emulator as a service. Features KVM hardware acceleration and GPU support (CUDA), customizable Android versions/device types, built-in ADB port forwarding, and scrcpy compatibility for remote screen control. Designed for headless CI/CD farms, the image can be compressed to 138MB (SDK-free variant). Ideal for automated testing and remote Android development with optimized performance and network accessibility.
@@ -3983,7 +3994,7 @@
 ## vercel-labs/skills
 
 > [!info]
-> ⭐ 42,466 · TypeScript · 2026-12-05T19:33:40Z  
+> ⭐ 42,526 · TypeScript · 2026-12-06T10:49:06Z  
 > [GitHub](https://github.com/vercel-labs/skills) · [Website](https://skills.sh)  
 > `#AI Agents` `#Automation Tool` `#提示工程` 
 > Vercel's CLI for AI agent skills. Installs prompts across 54+ coding assistants from GitHub/GitLab/local. Supports project/global scope & CI/CD.
@@ -3993,7 +4004,7 @@
 ## nashsu/llm_wiki
 
 > [!info]
-> ⭐ 22,098 · TypeScript · 2026-12-05T18:29:41Z  
+> ⭐ 22,111 · TypeScript · 2026-12-06T10:52:19Z  
 > [GitHub](https://github.com/nashsu/llm_wiki)  
 > `#AI 大模型` `#AI 智能体` `#Automation Tool` `#知识图谱` 
 > LLM Wiki is a cross-platform desktop app that incrementally builds a persistent, self-organizing knowledge base from documents—compiling knowledge once instead of re-deriving on every query like traditional RAG. Key features include two-step Chain-of-Thought ingestion, multimodal image understanding, 4-signal knowledge graph, Louvain community detection, and local API for AI agent integration. Automatically transforms documents into interconnected, explorable knowledge networks with source traceability.
@@ -4003,7 +4014,7 @@
 ## santinic/audiblez
 
 > [!info]
-> ⭐ 8,945 · Python · 2026-12-05T19:18:08Z  
+> ⭐ 8,951 · Python · 2026-12-06T08:56:53Z  
 > [GitHub](https://github.com/santinic/audiblez)  
 > `#Cross-platform` `#Digital Content Generation` `#E-book to Audiobook` `#Kokoro TTS` `#audiobooks` `#epub` `#kokoro` `#python` `#tts` 
 > Audiblez converts EPUB e-books to M4B audiobooks using Kokoro-82M TTS model. Supporting 9 languages including Chinese and English, it offers CLI/GUI interfaces with cross-platform compatibility. With GPU acceleration, it processes 160K characters in 5 minutes, ideal for creating accessible content.
@@ -4023,7 +4034,7 @@
 ## vava-nessa/free-coding-models
 
 > [!info]
-> ⭐ 2,972 · HTML · 2026-12-05T10:17:11Z  
+> ⭐ 2,971 · HTML · 2026-12-05T20:56:43Z  
 > [GitHub](https://github.com/vava-nessa/free-coding-models) · [Website](https://freecodingmodels.vercel.app)  
 > `#AI Coding Assistant` `#Benchmarking` `#CLI Tool` `#Model Management` `#ai` `#deepseek` `#free` `#free-ai` `#freeai` `#gpt` `#gptoss` `#kimi` `#nim` `#nvidia` `#nvidia-nim` `#nvidia-nim-api` `#nvidia-nims` `#openclaw` `#opencode` 
 > This powerful CLI tool solves developers' biggest pain point when using free AI coding models: uncertainty about which model is fastest and most stable at any given moment. It continuously benchmarks approximately 170 free or free-limited coding LLMs across 15 trusted providers in real-time, calculating a comprehensive Stability Score that evaluates p95 latency (30%), jitter/variance (30%), spike rate (20%), and uptime (20%). Once you select a model, it instantly configures your preferred AI coding environment—whether it's Continue, Cline, OpenHands, Aider, or dozens of others—getting you from question to coding in under 10 seconds.
@@ -4053,7 +4064,7 @@
 ## QLHazyCoder/FlowPilot
 
 > [!info]
-> ⭐ 5,183 · JavaScript · 2026-12-05T16:58:35Z  
+> ⭐ 5,183 · JavaScript · 2026-12-06T03:33:46Z  
 > [GitHub](https://github.com/QLHazyCoder/FlowPilot) · [Website](https://flowpilot.qlhazycoder.top)  
 > `#AI Account Operations` `#ChatGPT Batch Management` `#浏览器插件` 
 > FlowPilot is a specialized Chrome extension for automated lifecycle management of ChatGPT accounts. It orchestrates complete workflows from registration, CAPTCHA handling, Plus payment processing to platform integration. The tool supports multiple email providers, payment gateways, and verification services, featuring intelligent retry mechanisms and batch execution capabilities. Designed for large-scale AI account operations, it enables efficient management of hundreds of accounts with high success rates and comprehensive record tracking.
@@ -4063,7 +4074,7 @@
 ## addyosmani/agent-skills
 
 > [!info]
-> ⭐ 122,850 · JavaScript · 2026-12-05T19:35:48Z  
+> ⭐ 122,959 · JavaScript · 2026-12-06T11:18:34Z  
 > [GitHub](https://github.com/addyosmani/agent-skills) · [Website](https://skills.addy.ie)  
 > `#AI Agents` `#Automation Tools` `#Cross-Platform` `#提示工程` `#agent-skills` `#antigravity` `#claude-code` `#codex` `#cursor` `#skills` 
 > Agent Skills is a production-grade engineering skill pack for AI coding agents that codifies senior engineers' development workflows, quality gates, and best practices into standardized processes. It provides 7 lifecycle slash commands (/spec, /plan, /build, /test, /review, /code-simplify, /ship) and 23 structured skills covering the entire development lifecycle from design to production. Built on Markdown-based prompt engineering, it enables automated enforcement of code quality standards across platforms including Claude Code, Cursor, Gemini, and GitHub Copilot.
@@ -4073,7 +4084,7 @@
 ## BasedHardware/omi
 
 > [!info]
-> ⭐ 14,107 · Python · 2026-12-05T11:58:25Z  
+> ⭐ 14,111 · Python · 2026-12-06T10:10:37Z  
 > [GitHub](https://github.com/BasedHardware/omi) · [Website](https://omi.me)  
 > `#AI 智能体` `#Automation Tool` `#Real-time Speech Recognition` `#Screen Capture` `#ai` `#app` `#bci` `#c` `#flutter` `#friend` `#mobile` `#necklace` `#nextjs` `#omi` `#personas` `#python` `#smartglasses` `#summary` `#transcription` `#wearable` 
 > Omi is an open-source AI second brain that captures screen content and conversations in real-time, automatically generating transcripts, summaries, and action items. Built with Swift/Rust/Flutter for cross-platform support across desktop, mobile, and wearables, it integrates Deepgram speech recognition and LLMs to create a memory-capable AI assistant. The system processes audio via GPU-accelerated VAD and diarization, storing data in Firestore with Redis caching. Trusted by 300,000+ professionals, it offers a chat interface that remembers all user interactions.
@@ -4112,7 +4123,7 @@
 ## browser-use/browser-harness
 
 > [!info]
-> ⭐ 19,390 · Python · 2026-12-05T19:20:46Z  
+> ⭐ 19,392 · Python · 2026-12-06T09:10:16Z  
 > [GitHub](https://github.com/browser-use/browser-harness) · [Website](https://browser-harness.com)  
 > `#AI 智能体` `#Automation Tool` `#Browser Automation` `#ai-agent` `#browser-agent` `#browser-automation` `#browser-use` `#browser-use-box` `#browser-use-cloud` `#cdp` `#chrome` `#chrome-devtools-protocol` `#claude-code` `#cloud-browser` `#codex` `#cursor` `#llm` `#mcp` `#persistent-browser` `#real-browser` `#telegram-agent` `#vps-agent` `#web-automation` 
 > Browser Harness is a self-healing browser automation framework that connects LLMs directly to real browsers via Chrome DevTools Protocol. Its core innovation lies in dynamically generating missing helper code during execution and continuously learning from each run. The framework features a reusable domain skills system for complex tasks like LinkedIn outreach and e-commerce ordering. With a minimal architecture of ~1k lines, it enables autonomous web task completion without predefined scripts, representing a new paradigm in LLM-driven browser automation.
@@ -4122,7 +4133,7 @@
 ## tw93/Kami
 
 > [!info]
-> ⭐ 12,726 · HTML · 2026-12-05T18:44:21Z  
+> ⭐ 12,738 · HTML · 2026-12-06T10:41:55Z  
 > [GitHub](https://github.com/tw93/Kami) · [Website](https://kami.tw93.fun)  
 > `#AI 智能体` `#Design System` `#Document Generation` `#agent-skills` `#ai-agents` `#claude-code` `#codex` `#document-design` `#pdf` `#pptx` `#typesetting` 
 > Kami is a design constraint system for AI-generated documents, addressing inconsistent layouts and generic designs in AI outputs. It provides 10 professional templates (equity reports, resumes, slides, portfolios, landing pages) with unified constraints for visual consistency. Built for AI agents like Claude Code, it offers first-class English/Chinese support and best-effort Japanese/CJK. The lightweight system integrates seamlessly, enabling agents to produce production-ready, polished documents directly.
@@ -4152,7 +4163,7 @@
 ## alchaincyf/huashu-design
 
 > [!info]
-> ⭐ 31,699 · HTML · 2026-12-05T17:57:06Z  
+> ⭐ 31,724 · HTML · 2026-12-06T11:03:35Z  
 > [GitHub](https://github.com/alchaincyf/huashu-design) · [Website](https://www.huasheng.ai/skills/huashu-design/)  
 > `#AI 智能体` `#Design Automation` `#HTML-Native` `#提示工程` `#agent-skills` `#ai-design` `#animation` `#claude-code` `#claude-code-skills` `#claude-skills` `#codex` `#cursor` `#deepseek-harness` `#design` `#dsh-plugin` `#html` `#huashu-skills` `#infographic` `#pptx` `#presentation` `#prototype` `#skills` `#slides` `#ui-design` 
 > Huashu Design is an HTML-native AI design skill that transforms text prompts into production-ready deliverables within 3-30 minutes. Compatible with Claude Code and other AI agents, it generates clickable App prototypes, presentation slides, motion graphics, and infographics. Key features include: 20 built-in design philosophies with 5-dimension expert review system; Motion Design engine supporting timeline animation and MP4/GIF export; HTML slides convertible to editable PPTX; Tweaks panel for parametric adjustments. No Figma plugins needed—pure text interface delivers print-quality layouts and cross-platform HTML output.
@@ -4162,7 +4173,7 @@
 ## thunderbird/thunderbolt
 
 > [!info]
-> ⭐ 4,839 · TypeScript · 2026-12-05T19:15:50Z  
+> ⭐ 4,840 · TypeScript · 2026-12-06T01:16:44Z  
 > [GitHub](https://github.com/thunderbird/thunderbolt) · [Website](https://thunderbolt.io)  
 > `#Cross-platform` `#Enterprise AI` `#Local LLM` `#私有化部署` `#ai` `#ai-agents` `#llms` `#on-device-ai` 
 > Thunderbolt is Mozilla's open-source, cross-platform AI client championing 'AI You Control' with full vendor lock-in elimination. It supports local deployment, integrates with Ollama, llama.cpp and OpenAI-compatible APIs, ensuring data ownership. Available across desktop and mobile platforms, it targets enterprise on-premise deployment with enhanced security and privacy, currently undergoing security audit for production readiness.
@@ -4172,7 +4183,7 @@
 ## Quorinex/Freebuff2API
 
 > [!info]
-> ⭐ 766 · Go · 2026-12-05T00:50:13Z  
+> ⭐ 768 · Go · 2026-12-05T23:57:43Z  
 > [GitHub](https://github.com/Quorinex/Freebuff2API)  
 > `#AI Models` `#OpenAI Compatible` `#Token Rotation` 
 > Freebuff2API is an OpenAI-compatible proxy server that transforms Freebuff's free AI models into standard OpenAI API endpoints. It features automatic multi-token rotation for higher throughput, dynamic client fingerprinting to mimic official SDK behavior, and Docker deployment. Enables developers to use Freebuff's AI services with any OpenAI-compatible client without code changes.
@@ -4182,7 +4193,7 @@
 ## mnfst/llm-gateway
 
 > [!info]
-> ⭐ 7,677 · TypeScript · 2026-12-05T04:47:28Z  
+> ⭐ 7,677 · TypeScript · 2026-12-06T09:41:18Z  
 > [GitHub](https://github.com/mnfst/llm-gateway) · [Website](https://manifest.build)  
 > `#AI Agents` `#Cost Tracking` `#LLM Gateway` `#Model Routing` `#ai` `#ai-` `#ai-sdk` `#anthropic` `#byok` `#cost-tracking` `#gateway` `#hermes-agent` `#llm-observability` `#llm-router` `#open-source` `#openai-api` `#openclaw` `#subscription` `#token-tracking` 
 > Manifest is an open-source LLM gateway for AI agents and apps. It unifies API keys, subscriptions, and local models behind one OpenAI-compatible endpoint, intelligently routing requests to the optimal model across 300+ models and 35+ providers. Key features include automatic fallbacks with self-healing, full request logging, real-time cost tracking, and usage limits—eliminating vendor lock-in while boosting agent reliability and cutting costs.
@@ -4202,7 +4213,7 @@
 ## msitarzewski/agency-agents
 
 > [!info]
-> ⭐ 173,246 · Shell · 2026-12-05T19:29:02Z  
+> ⭐ 173,320 · Shell · 2026-12-06T11:07:22Z  
 > [GitHub](https://github.com/msitarzewski/agency-agents)  
 > `#AI Agents` `#Automation Tools` `#Multi-Tool Integration` `#提示工程` 
 > This repository delivers a production-ready AI agent team covering frontend, backend, mobile development, and more. Each agent features unique personality, specialized workflows, and measurable deliverables, compatible with Claude Code, GitHub Copilot, and other mainstream tools. By standardizing prompt engineering with automation scripts, it transforms generic AI assistants into domain-specialized virtual employees, enabling intelligent upgrades across the entire software development lifecycle.
@@ -4222,7 +4233,7 @@
 ## NawfalMotii79/PLFM_RADAR
 
 > [!info]
-> ⭐ 27,599 · PLSQL · 2026-12-05T17:24:04Z  
+> ⭐ 27,604 · PLSQL · 2026-12-06T08:46:09Z  
 > [GitHub](https://github.com/NawfalMotii79/PLFM_RADAR)  
 > `#FPGA Signal Processing` `#Phased Array Technology` `#Radar Systems` `#Target Detection and Tracking` 
 > AERIS-10 is an open-source, low-cost 10.5 GHz phased array radar system with 3km and 20km range variants. It features Pulse Linear Frequency Modulation (PLFM) and ±45° electronic beam steering. The FPGA handles advanced signal processing including pulse compression, Doppler FFT, MTI, and CFAR. Its modular architecture comprises power management, frequency synthesis, and RF main boards, complemented by a Python GUI with map integration and GPS/IMU support. Designed for drone developers, researchers, and radar enthusiasts, it provides complete schematics and software to democratize phased array radar technology.
@@ -4242,7 +4253,7 @@
 ## multica-ai/andrej-karpathy-skills
 
 > [!info]
-> ⭐ 238,741 · N/A · 2026-12-05T19:34:04Z  
+> ⭐ 238,866 · N/A · 2026-12-06T11:16:34Z  
 > [GitHub](https://github.com/multica-ai/andrej-karpathy-skills)  
 > `#AI 智能体` `#Code Optimization` `#提示工程` 
 > This repo provides a CLAUDE.md config file to optimize Claude Code's AI coding behavior. Distilled from Andrej Karpathy's observations on LLM coding pitfalls, it implements four core principles: Think Before Coding, Simplicity First, Surgical Changes, and Goal-Driven Execution to address wrong assumptions, overcomplication, and unintended edits, enhancing code accuracy and conciseness.
@@ -4252,7 +4263,7 @@
 ## Cocoon-AI/architecture-diagram-generator
 
 > [!info]
-> ⭐ 7,691 · HTML · 2026-12-05T16:51:27Z  
+> ⭐ 7,694 · HTML · 2026-12-06T08:44:41Z  
 > [GitHub](https://github.com/Cocoon-AI/architecture-diagram-generator)  
 > `#AI 智能体` `#Architecture Visualization` `#Claude AI` 
 > The Architecture Diagram Generator is a Claude AI skill that automatically converts natural language descriptions into professional, dark-themed system architecture diagrams. It outputs self-contained HTML files that can be opened in any browser without specialized software. Users can easily iterate on designs through conversational prompts, adding components or adjusting layouts instantly. This tool is ideal for system design reviews, technical documentation, and architecture presentations, dramatically improving communication efficiency and team collaboration while eliminating the need for manual diagramming tools and design expertise.
@@ -4272,7 +4283,7 @@
 ## webadderallorg/Recordly
 
 > [!info]
-> ⭐ 37,985 · TypeScript · 2026-12-05T18:39:46Z  
+> ⭐ 38,031 · TypeScript · 2026-12-06T11:01:54Z  
 > [GitHub](https://github.com/webadderallorg/Recordly) · [Website](https://recordly.dev)  
 > `#Automated Editing` `#Cross-platform` `#Screen Recording` `#Video Production Tools` `#electron` `#free` `#linux` `#macos` `#open-source` `#screen-recorder` `#screen-studio` `#windows` 
 > Recordly is an open-source, cross-platform screen recorder and editor designed for product demos, tutorials, and walkthroughs. It automates post-production with AI-powered zoom suggestions, cursor polish, dynamic webcam overlays, and styled frames—eliminating manual editing. Built on native capture backends (ScreenCaptureKit/WGC) for performance, it features an extensible plugin system and seamless record-to-edit workflow.
@@ -4282,7 +4293,7 @@
 ## VoltAgent/awesome-design-md
 
 > [!info]
-> ⭐ 134,549 · N/A · 2026-12-05T19:33:55Z  
+> ⭐ 135,363 · N/A · 2026-12-06T11:17:32Z  
 > [GitHub](https://github.com/VoltAgent/awesome-design-md) · [Website](https://getdesign.md/design-md-pro)  
 > `#AI-Powered Development` `#Design Systems` `#UI Code Generation` `#提示工程` `#awesome-list` `#design-md` `#design-system` `#design-tokens` `#figma` `#landing-page` `#vibe-coding` `#vibe-design` `#vibecoding` 
 > A curated collection of 55+ DESIGN.md files from popular websites, capturing complete design systems in plain text. Enables AI coding agents to generate pixel-perfect UIs by defining visual themes, colors, typography, components, and responsive behavior. Eliminates Figma exports or JSON schemas, streamlining AI-powered frontend development with LLM-friendly markdown format.
@@ -4302,7 +4313,7 @@
 ## AnalyseDeCircuit/oxideterm
 
 > [!info]
-> ⭐ 2,134 · Rust · 2026-12-05T19:06:05Z  
+> ⭐ 2,139 · Rust · 2026-12-06T10:56:31Z  
 > [GitHub](https://github.com/AnalyseDeCircuit/oxideterm) · [Website](https://oxideterm.app)  
 > `#AI 智能体` `#DevOps Automation` `#Rust` `#Tauri 框架` `#agent` `#ai-terminal` `#bring-your-own-key` `#devtools` `#filemanager` `#gpui` `#local-first` `#mcp` `#native-apps` `#port-forwarding` `#rag` `#rdp` `#russh` `#rust` `#sftp` `#ssh-client` `#terminal` `#terminal-emulator` `#tool-calling` 
 > OxideTerm is an all-in-one terminal workspace built with Tauri 2 and pure Rust SSH, integrating local shells, SSH, SFTP, remote IDE, and AI agent into a single native binary. Key technical highlights include smart reconnection, connection multiplexing, MCP protocol with RAG-based AI integration, and a lightweight architecture without Electron or OpenSSL, delivering efficient and stable cross-platform remote development experience for developers and operations teams.
@@ -4322,7 +4333,7 @@
 ## Windy3f3f3f3f/how-claude-code-works
 
 > [!info]
-> ⭐ 3,865 · N/A · 2026-12-05T18:21:51Z  
+> ⭐ 3,865 · N/A · 2026-12-06T06:24:09Z  
 > [GitHub](https://github.com/Windy3f3f3f3f/how-claude-code-works) · [Website](https://windy3f3f3f3f.github.io/how-claude-code-works/#/)  
 > `#AI 智能体` `#Automation Tools` `#提示工程` `#ai` `#ai-agent` `#anthropic` `#architecture` `#claude` `#claude-code` `#coding-agent` `#deep-dive` `#llm` `#source-code-analysis` 
 > This project provides a comprehensive analysis of Claude Code's 500,000-line TypeScript source codebase, revealing the engineering architecture powering this leading AI programming agent. It dissects critical production-grade designs: 4-level progressive context compression managing token constraints, 5-layer security system preventing dangerous operations, tool pre-execution with full streaming pipeline for perceived performance, and silent recovery mechanisms with 7 retry strategies. The 12-chapter documentation covers agent loops, context engineering, and tool orchestration, serving as a valuable resource for developers building production AI agents.
@@ -4332,7 +4343,7 @@
 ## spacering-net/codeg
 
 > [!info]
-> ⭐ 4,861 · Rust · 2026-12-05T17:12:21Z  
+> ⭐ 4,866 · Rust · 2026-12-06T11:08:05Z  
 > [GitHub](https://github.com/spacering-net/codeg) · [Website](https://docs.codeg.app)  
 > `#AI Agents` `#Coding Workspace` `#Cross-Platform` `#Multi-Agent Collaboration` `#acp` `#ade` `#agent` `#agy` `#antigravity-cli` `#claude-code` `#codex` `#deepseek-harness` `#grok-build` `#gui` `#multi-agent` `#opencode` `#personal-agent` `#pi` `#vibe-coding` `#worktrees` 
 > Codeg is a collaborative multi-agent AI coding workspace that unifies 15+ AI coding agents—Claude Code, Codex, Grok Build, OpenCode, and more—into a single structured conversation interface with live diffs and project file browsing. It supports cross-agent session import, search, and transfer, plus @-delegation for inter-agent task collaboration in isolated worktrees. Deployable as a desktop app, self-hosted server, Docker container, or mobile apps for iOS and Android, with integrations for Telegram, Lark, and WeChat for remote access.
@@ -4352,7 +4363,7 @@
 ## datalab-to/chandra
 
 > [!info]
-> ⭐ 12,799 · Python · 2026-12-05T19:35:05Z  
+> ⭐ 12,807 · Python · 2026-12-06T10:42:06Z  
 > [GitHub](https://github.com/datalab-to/chandra) · [Website](https://www.datalab.to)  
 > `#AI 大模型` `#Document Intelligence` `#Multimodal OCR` `#Structured Extraction` `#ai` `#document-ai` `#document-parsing` `#form-extraction` `#handwriting-recognition` `#layout-analysis` `#math-ocr` `#multilingual-ocr` `#ocr` `#pdf-to-markdown` `#python` `#table-extraction` `#vision-language-model` `#vllm` 
 > Chandra OCR 2 is a state-of-the-art document intelligence model excelling at complex tables, handwriting, and mathematical formulas. Supporting 90+ languages, it preserves full layout fidelity while outputting structured HTML/Markdown/JSON. With dual inference modes (local HuggingFace and remote vLLM), it delivers exceptional performance for forms, technical documents, and multilingual content, serving as a core engine for enterprise document automation.
@@ -4362,7 +4373,7 @@
 ## microsoft/VibeVoice
 
 > [!info]
-> ⭐ 57,695 · Python · 2026-12-05T16:13:05Z  
+> ⭐ 57,705 · Python · 2026-12-06T10:41:20Z  
 > [GitHub](https://github.com/microsoft/VibeVoice) · [Website](https://microsoft.github.io/VibeVoice/)  
 > `#ASR` `#Real-time Speech Generation` `#TTS` `#Voice AI` 
 > Microsoft's open-source frontier voice AI framework delivers two breakthrough models. VibeVoice-ASR handles 60-minute long-form audio in a single pass, generating structured transcriptions with speaker identification, timestamps, and content across 50+ languages, featuring vLLM acceleration and Hugging Face integration. VibeVoice-Realtime-0.5B provides streaming text-to-speech with experimental multilingual voices. The framework enables voice-powered input methods, automated transcription, and real-time speech generation applications.
@@ -4372,7 +4383,7 @@
 ## hasanharman/isomiddleearth
 
 > [!info]
-> ⭐ 836 · TypeScript · 2026-11-21T22:19:50Z  
+> ⭐ 838 · TypeScript · 2026-12-05T22:40:37Z  
 > [GitHub](https://github.com/hasanharman/isomiddleearth) · [Website](https://isomiddleearth.com/)  
 > `#Game Development Tools` `#Isometric Map Builder` `#Next.js` `#TypeScript` `#earth` `#middle` `#tolkien` 
 > An isometric map builder set in Tolkien's Middle-earth featuring 7 distinct realms and mixed-mode support. Built with Next.js 16, React 19, and TypeScript 5, it offers grid-based editing (3x3 to 20x20), 6 tile categories, character overlays, and click/drag painting. Key features include PNG/JSON import/export, undo support, Zustand-powered localStorage persistence, and community collections. Ideal for game prototyping, fan creations, and geographic visualization, with deep-link loading and automatic tile fallback mechanisms.
@@ -4382,7 +4393,7 @@
 ## mvanhorn/last30days-skill
 
 > [!info]
-> ⭐ 81,011 · Python · 2026-12-05T19:33:59Z  
+> ⭐ 81,229 · Python · 2026-12-06T11:18:11Z  
 > [GitHub](https://github.com/mvanhorn/last30days-skill)  
 > `#AI 智能体` `#Automation Tool` `#提示工程` `#agent-skills` `#artificial-intelligence` `#automation` `#bot` `#command-line` `#data-science` `#dsh` `#dsh-plugin` `#golang` `#instagram` `#llms` `#nlp` `#osint` `#polymarket` `#python3` `#reddit` `#terminal` `#tiktok` `#twitter` `#youtube` 
 > A Claude Code plugin that automatically researches topics across 8 social platforms including Reddit, X, YouTube, Bluesky, TikTok, Instagram, Hacker News, and Polymarket from the last 30 days. It employs multi-signal quality-ranked relevance scoring, cross-platform convergence detection, and composite ranking algorithms to synthesize grounded narratives with real citations. Features include comparative mode for side-by-side analysis, automatic saving of research briefings, smart subreddit discovery, and per-project configuration. Helps developers stay current with AI trends and community discussions.
@@ -4392,7 +4403,7 @@
 ## BerriAI/litellm
 
 > [!info]
-> ⭐ 64,541 · Python · 2026-12-05T19:31:29Z  
+> ⭐ 64,581 · Python · 2026-12-06T11:04:52Z  
 > [GitHub](https://github.com/BerriAI/litellm) · [Website](https://docs.litellm.ai/docs/)  
 > `#AI Gateway` `#Cost Tracking` `#Load Balancing` `#Python SDK` `#ai-gateway` `#anthropic` `#azure-openai` `#bedrock` `#gateway` `#langchain` `#litellm` `#llm` `#llm-gateway` `#llmops` `#mcp-gateway` `#openai` `#openai-proxy` `#rust` `#rust-ai` `#vertex-ai` 
 > LiteLLM is a unified LLM gateway and Python SDK that standardizes 100+ model APIs into OpenAI format. It offers proxy server mode with enterprise features including cost tracking, load balancing, guardrails, and logging. Supporting major platforms like Bedrock, Azure, and Anthropic, it simplifies multi-model management and switching for production deployments requiring unified AI interfaces and cost control.
@@ -4402,10 +4413,10 @@
 ## HenryNdubuaku/intelligent-systems-compendium
 
 > [!info]
-> ⭐ 7,829 · Cuda · 2026-12-05T17:23:38Z  
+> ⭐ 7,830 · Cuda · 2026-12-06T09:29:30Z  
 > [GitHub](https://github.com/HenryNdubuaku/intelligent-systems-compendium) · [Website](https://henryndubuaku.github.io/intelligent-systems-compendium/)  
-> `#ai-textbook` `#algorithms` `#artificial-intelligence` `#computer-science` `#computer-vision` `#deep-learning` `#jax` `#linear-algebra` `#machine-learning` `#machine-learning-algorithms` `#math` `#mathematics` `#multimodal-learning` `#nlp` `#probability` `#python` `#reinforcement-learning` `#speech-processing` `#statistics` 
-> Generation failed
+> `#Artificial Intelligence` `#Knowledge System` `#Open-source Tutorial` `#机器学习` `#ai-textbook` `#algorithms` `#artificial-intelligence` `#computer-science` `#computer-vision` `#deep-learning` `#jax` `#linear-algebra` `#machine-learning` `#machine-learning-algorithms` `#math` `#mathematics` `#multimodal-learning` `#nlp` `#probability` `#python` `#reinforcement-learning` `#speech-processing` `#statistics` 
+> An open, unconventional textbook systematically covering 26 subjects across mathematics, computing, cognition, machine learning and neuroscience. Ranging from vectors, matrices and calculus to CUDA programming, AI inference, quantum ML and neuromorphic computing, it prioritises intuition and real-world context over dense notation. Written for curious practitioners seeking deep understanding rather than exam survival, the notes have helped readers land roles at DeepMind, OpenAI and Nvidia, making it ideal for systematic study and AI/ML interview preparation.
 > <sub>Become a cracked researcher/engineer with this unconventional textbook covering maths, computing, cognition, ML and Neuro.</sub>
 
 ---
@@ -4422,7 +4433,7 @@
 ## tiajinsha/JKVideo
 
 > [!info]
-> ⭐ 5,008 · TypeScript · 2026-12-05T13:44:24Z  
+> ⭐ 5,009 · TypeScript · 2026-12-05T23:46:36Z  
 > [GitHub](https://github.com/tiajinsha/JKVideo)  
 > `#Cross-platform` `#Expo` `#React Native` `#Video Applications` `#android` `#danmaku` `#dash` `#expo` `#react-native` `#typescript` `#video-player` `#zustand` 
 > JKVideo is a high-quality third-party Bilibili client built with React Native and Expo, supporting Android, iOS, and Web platforms. Key features include complete DASH video playback (4K HDR), real-time danmaku synchronization, pure TypeScript WBI signing algorithm, and Zustand state management. It offers QR code login, download management, and LAN sharing capabilities, serving as an excellent example of cross-platform video application development.
@@ -4441,7 +4452,7 @@
 ## pascalorg/editor
 
 > [!info]
-> ⭐ 26,013 · TypeScript · 2026-12-05T18:20:04Z  
+> ⭐ 26,021 · TypeScript · 2026-12-06T11:06:37Z  
 > [GitHub](https://github.com/pascalorg/editor) · [Website](https://editor.pascal.app)  
 > `#3D Building Editor` `#BIM Tool` `#React Three Fiber` `#WebGPU` `#3d` `#3d-scanning` `#aec` `#agent-skills` `#ai-agents` `#bim` `#building-design` `#cad` `#cli` `#floor-plan` `#ifc` `#interior-design` `#local-first` `#mcp` `#mcp-server` `#openbim` `#point-cloud` `#scan-to-bim` `#threejs` `#webgpu` 
 > A web-based 3D building editor delivering professional BIM capabilities in-browser. Built on React Three Fiber + WebGPU for high-performance rendering, Turborepo monorepo architecture separates core logic from rendering, with layered Zustand state management, IndexedDB persistence, and Zundo undo/redo. Enables node-based building data management and real-time spatial queries.
@@ -4451,7 +4462,7 @@
 ## oomol-lab/pdf-craft
 
 > [!info]
-> ⭐ 6,858 · Python · 2026-12-05T15:45:33Z  
+> ⭐ 6,861 · Python · 2026-12-06T03:34:09Z  
 > [GitHub](https://github.com/oomol-lab/pdf-craft) · [Website](https://pdfcraft.ai)  
 > `#Automation Tool` `#DeepSeek OCR` `#PDF Processing` `#book-digitization` `#deepseek-ocr` `#deepseek-ocr-2` `#document` `#document-processing` `#ebook` `#epub` `#epub-translation` `#markdown` `#ocr` `#pdf` `#pdf-converter` `#pdf-parser` `#pdf-to-epub` `#pdf-to-markdown` `#pdf-translation` `#python` `#scanned-pdf` `#text-extraction` `#translation` 
 > PDF Craft is a high-performance local PDF conversion tool built on DeepSeek OCR technology, specifically designed for digitizing scanned books and documents. The tool leverages GPU acceleration to efficiently convert PDF files into structured Markdown or EPUB formats while preserving document integrity. Key features include automatic document structure recognition, intelligent extraction of main text content, removal of interfering elements like headers and footers, and proper handling of complex elements such as tables, mathematical formulas, and footnotes. Starting from version 1.0.0, PDF Craft operates entirely offline without network dependencies, eliminating previous limitations of LLM-based text correction while delivering substantially improved conversion speed and reliability for academic and technical documents.
@@ -4461,7 +4472,7 @@
 ## deusyu/translate-book
 
 > [!info]
-> ⭐ 2,531 · Python · 2026-12-05T14:48:20Z  
+> ⭐ 2,535 · Python · 2026-12-06T08:15:08Z  
 > [GitHub](https://github.com/deusyu/translate-book) · [Website](https://translate.dyu.sh/en/)  
 > `#AI-Agent` `#AITranslation` `#EbookProcessing` `#agent-skills` `#ai-translation` `#book-translation` `#claude-code` `#codex` `#cursor` `#ebook` `#epub` `#llm` `#openclaw` `#translation` 
 > This project is a Claude Code-based ebook translation tool that uses parallel subagents for efficient whole-book translation. It supports PDF/DOCX/EPUB input, automatically chunking, parallel translating, validating, and merging into multiple formats. Key features include 8 concurrent subagents, SHA-256 manifest validation, and resumable runs to solve long-text context overflow.
@@ -4481,7 +4492,7 @@
 ## yousifamanuel/terraink
 
 > [!info]
-> ⭐ 4,321 · TypeScript · 2026-12-04T22:33:56Z  
+> ⭐ 4,322 · TypeScript · 2026-12-06T08:14:54Z  
 > [GitHub](https://github.com/yousifamanuel/terraink) · [Website](https://terraink.app)  
 > `#Automation Tool` `#React+MapLibre` `#数据可视化` `#maps` `#openstreetmap` `#poster` `#reactjs` `#terraink` `#wallpaper` `#webapp` 
 > TerraInk is a cartographic poster engine that generates unique, customizable map posters using real OpenStreetMap data. The platform offers smart geocoding for global locations, a rich theme system with dozens of curated color palettes, detailed map layer controls for roads, water, parks and buildings, and flexible typography options with Google Fonts integration. Built on a modern Bun+React+TypeScript stack with MapLibre for vector tile rendering, it enables users to export print-ready high-resolution PNG posters at any dimension, serving as an accessible creative tool for designers, geography enthusiasts, and anyone seeking personalized map art.
@@ -4511,7 +4522,7 @@
 ## Egonex-AI/Understand-Anything
 
 > [!info]
-> ⭐ 95,541 · TypeScript · 2026-12-05T19:14:59Z  
+> ⭐ 95,591 · TypeScript · 2026-12-06T11:16:27Z  
 > [GitHub](https://github.com/Egonex-AI/Understand-Anything) · [Website](https://understand-anything.com/)  
 > `#AI Development` `#Codebase Analysis` `#Knowledge Graphs` `#Multi-Agent Systems` `#antigravity-skills` `#business-knowledge` `#claude-code` `#claude-skills` `#codebase-analysis` `#codex` `#codex-skills` `#developer-tools-ai-agent` `#gemini-cli-skills` `#karpathy-llm-wiki` `#knowledge-base` `#knowledge-graph` `#memory` `#opencode-skills` `#pi-agent` `#understandcode` `#vibe-coding` 
 > Understand Anything uses a multi-agent pipeline combining tree-sitter parsing and LLMs to turn any codebase into an interactive knowledge graph of files, functions, classes, and dependencies. It offers structural and business domain views, semantic search, guided tours, and impact analysis. Compatible with Claude Code, Cursor, Copilot, and more, it helps developers quickly understand complex projects, aiding onboarding and AI-assisted coding.
@@ -4521,7 +4532,7 @@
 ## Donchitos/Claude-Code-Game-Studios
 
 > [!info]
-> ⭐ 42,183 · Shell · 2026-12-05T19:18:02Z  
+> ⭐ 42,258 · Shell · 2026-12-06T11:18:24Z  
 > [GitHub](https://github.com/Donchitos/Claude-Code-Game-Studios)  
 > `#AI Agents` `#Claude Code` `#Game Development` `#Studio Hierarchy` `#ai-agents` `#ai-assisted-development` `#anthropic` `#claude` `#claude-code` `#game-design` `#game-development` `#gamedev` `#godot` `#indie-game-dev` `#unity` `#unreal-engine` 
 > This project transforms Claude Code into a complete game development studio with 48 specialized AI agents, 37 workflow commands, and 8 automation hooks. It mirrors real studio hierarchy across three tiers (Directors, Department Leads, Specialists) using Anthropic's Opus/Sonnet/Haiku models. The system provides structured team collaboration for solo developers, featuring quality gates, design reviews, and enforced coding standards. It maintains human decision-making while adding automated validation, sprint planning, and documentation generation throughout the development lifecycle from brainstorming to launch.
@@ -4531,7 +4542,7 @@
 ## 2025Emma/vibe-coding-cn
 
 > [!info]
-> ⭐ 23,246 · Python · 2026-12-05T15:15:18Z  
+> ⭐ 23,247 · Python · 2026-12-06T05:26:39Z  
 > [GitHub](https://github.com/2025Emma/vibe-coding-cn)  
 > `#AI Programming` `#Development Guide` `#Pair Programming` `#Vibe Coding` 
 > Vibe Coding Guide is a practical handbook for AI pair programming, enabling developers to focus on creativity through natural language interaction. It offers a complete workflow with multilingual support, covering end-to-end best practices from ideation to deployment for building AI-driven development paradigms.
@@ -4569,7 +4580,7 @@
 ## google-labs-code/stitch-skills
 
 > [!info]
-> ⭐ 16,691 · TypeScript · 2026-12-05T19:32:36Z  
+> ⭐ 16,855 · TypeScript · 2026-12-06T10:47:41Z  
 > [GitHub](https://github.com/google-labs-code/stitch-skills) · [Website](https://stitch.withgoogle.com/docs/mcp/setup)  
 > `#AI Agents` `#Design Automation` `#Model Context Protocol` `#提示工程` 
 > A standardized Agent Skills library for AI coding assistants, deeply integrated with Stitch design tool via MCP protocol. Provides core capabilities including design system documentation generation, prompt enhancement, and design-to-React conversion. Compatible with mainstream AI coding tools like Claude Code and Cursor. Features unified skill structure (SKILL.md + scripts + resources + examples) to automate design-to-code workflows and boost AI programming efficiency.
@@ -4599,7 +4610,7 @@
 ## OrchestratorInc/agent-orchestrator
 
 > [!info]
-> ⭐ 15,487 · TypeScript · 2026-12-05T19:33:46Z  
+> ⭐ 15,510 · TypeScript · 2026-12-06T11:13:06Z  
 > [GitHub](https://github.com/OrchestratorInc/agent-orchestrator) · [Website](https://orchestrator.inc)  
 > `#AI 智能体` `#Automated Collaboration` `#Multi-Agent Orchestration` `#桌面应用` `#agent-fleet` `#agent-ide` `#agent-orchestration` `#agent-swarm` `#agentic-coding` `#ai-agents` `#ai-coding` `#claude-code` `#codex` `#codex-cli` `#coding-agents` `#developer-tools` `#git-worktrees` `#mobile` `#multi-agent` `#orchestration` `#orchestrator` `#parallel-agents` `#parallel-coding` `#skills` 
 > Agent Orchestrator is a cross-platform desktop workspace for orchestrating and supervising teams of coding AI agents from planning to merge. It supports 25+ agent harnesses including Claude Code and Codex. Each task gets its own agent, isolated workspace, and dedicated Git branch. A live Kanban board tracks workers, pull requests, CI runs, and code reviews in real time. A local daemon monitors agent activity and source-control state, providing a unified project view instead of disconnected terminals and branches. It enables efficient parallel development across multiple coding agents.
@@ -4609,7 +4620,7 @@
 ## codecrafters-io/build-your-own-x
 
 > [!info]
-> ⭐ 567,591 · Markdown · 2026-12-05T19:27:31Z  
+> ⭐ 567,669 · Markdown · 2026-12-06T11:04:56Z  
 > [GitHub](https://github.com/codecrafters-io/build-your-own-x) · [Website](https://codecrafters.io)  
 > `#Developer Education` `#Hands-on Learning` `#System Architecture` `#awesome-list` `#free` `#programming` `#tutorial-code` `#tutorial-exercises` `#tutorials` 
 > This repository offers comprehensive step-by-step guides for building various technologies from scratch, covering 20+ domains including operating systems, databases, neural networks, 3D renderers, blockchain, and augmented reality. It enables developers to deeply understand computer fundamentals and system design through hands-on implementation and practical coding exercises. The tutorials support multiple programming languages like C++, Python, Java, and JavaScript, accommodating different skill sets. Embodying Richard Feynman's philosophy 'What I cannot create, I do not understand', it serves as an exceptional educational resource for advancing programming expertise by recreating core technologies from first principles, making it ideal for intermediate to advanced developers seeking true mastery of computing systems.
@@ -4619,7 +4630,7 @@
 ## BigBodyCobain/Shadowbroker
 
 > [!info]
-> ⭐ 11,894 · Python · 2026-12-05T16:00:48Z  
+> ⭐ 11,901 · Python · 2026-12-06T10:00:32Z  
 > [GitHub](https://github.com/BigBodyCobain/Shadowbroker) · [Website](https://shadowbroker.dev)  
 > `#Geospatial Intelligence` `#OSINT Platform` `#Real-time Threat Monitoring` `#ads-b` `#adsb` `#aircraft` `#aircraft-tracking` `#asdb` `#cctv` `#cctv-cameras` `#cctv-surveillance` `#earthquake-visualization` `#elonjet` `#gis` `#osint` `#osint-resources` `#plane` `#satellite-tracking` `#sattelite` `#sattelite-imagery` `#sdr` `#surveillance` `#tracking` 
 > ShadowBroker is a real-time OSINT platform aggregating 60+ public data sources including aircraft ADS-B, maritime AIS, satellite telemetry and seismic events. Built with Next.js and MapLibre GL, it provides 35+ interactive data layers and geospatial analysis tools. Self-hosted deployment ensures privacy for analysts tracking global threats and conducting open-source intelligence research.
@@ -4629,7 +4640,7 @@
 ## aiming-lab/AutoResearchClaw
 
 > [!info]
-> ⭐ 15,041 · Python · 2026-12-05T16:14:38Z  
+> ⭐ 15,045 · Python · 2026-12-06T11:01:01Z  
 > [GitHub](https://github.com/aiming-lab/AutoResearchClaw)  
 > `#AI 智能体` `#Multi-Agent System` `#Paper Generation` `#autonomous-research` `#citation-verification` `#llm-agents` `#metaclaw` `#multi-agent-debate` `#openclaw` `#paper-generation` `#scientific-discovery` `#self-evolving` 
 > AutoResearchClaw is a fully autonomous 23-stage research pipeline that transforms a single idea into a conference-ready academic paper. It integrates real literature search from arXiv and Semantic Scholar, hardware-aware sandboxed experiments with automatic GPU/MPS/CPU detection, multi-agent peer review (CodeAgent, BenchmarkAgent, FigureAgent), and generates LaTeX papers using NeurIPS/ICML/ICLR templates. The system ensures academic rigor through 4-layer citation integrity verification and AI-slop detection, delivering complete papers with verified BibTeX references without human intervention.
@@ -4639,7 +4650,7 @@
 ## waooAI/waoowaoo
 
 > [!info]
-> ⭐ 15,051 · TypeScript · 2026-12-05T17:16:50Z  
+> ⭐ 15,054 · TypeScript · 2026-12-06T10:14:10Z  
 > [GitHub](https://github.com/waooAI/waoowaoo)  
 > `#AI Film Production` `#AI 智能体` `#Automated Video Generation` `#Next.js` `#ai-agent` `#ai-agents` `#automation` `#film-production` `#generative-ai` `#short-drama` `#storyboard` `#video-generation` 
 > waoowaoo is the industry-first professional AI Agent platform for controllable film and video production. It automates the entire workflow from novel text to finished videos, featuring AI script analysis, character/scene generation, storyboard production, and multi-voice synthesis following Hollywood-standard pipelines. Built on Next.js 15 full-stack framework with Docker containerization, MySQL database, and Redis queue system, it delivers an industrial-grade solution for short drama and manga video creation, enabling scalable, efficient, and consistent content generation for professional creators.
@@ -4649,7 +4660,7 @@
 ## lightpanda-io/browser
 
 > [!info]
-> ⭐ 42,907 · Zig · 2026-12-05T17:06:45Z  
+> ⭐ 42,919 · Zig · 2026-12-06T11:06:08Z  
 > [GitHub](https://github.com/lightpanda-io/browser) · [Website](https://lightpanda.io)  
 > `#AI Agents` `#Automation Tools` `#Headless Browser` `#browser` `#browser-automation` `#cdp` `#headless` `#lightpanda` `#playwright` `#puppeteer` `#zig` 
 > Lightpanda is an open-source headless browser designed specifically for AI and automation tasks. It dramatically reduces memory usage by 9x compared to Chrome while delivering 11x faster execution speeds. The browser supports JavaScript execution and Web APIs, and maintains compatibility with popular automation frameworks like Playwright, Puppeteer, and chromedp through the Chrome DevTools Protocol, making it ideal for web scraping, AI agent training, and automated testing.
@@ -4679,7 +4690,7 @@
 ## volcengine/OpenViking
 
 > [!info]
-> ⭐ 43,237 · Python · 2026-12-05T19:14:09Z  
+> ⭐ 43,256 · Python · 2026-12-06T10:55:55Z  
 > [GitHub](https://github.com/volcengine/OpenViking) · [Website](https://openviking.ai)  
 > `#AI 智能体` `#Context Management` `#Filesystem Paradigm` `#Observability` `#agent-context` `#agent-memory` `#agent-plugins` `#agentic-rag` `#context-database` `#dsh-plugin` `#knowledge-base` `#memory` `#memory-management` `#self-evolving` `#vector-database` 
 > OpenViking is an open-source context database designed for AI Agents. It unifies memory, resources, and skills via a filesystem paradigm. Key features include tiered loading (L0/L1/L2) to reduce token consumption, directory-recursive retrieval for improved precision, visualized retrieval trajectories for full observability, and automatic session management enabling self-evolving, adaptive context.
@@ -4689,7 +4700,7 @@
 ## Tencent/WeKnora
 
 > [!info]
-> ⭐ 38,916 · Go · 2026-12-05T17:27:02Z  
+> ⭐ 38,945 · Go · 2026-12-06T10:33:56Z  
 > [GitHub](https://github.com/Tencent/WeKnora) · [Website](https://weknora.weixin.qq.com)  
 > `#AI 智能体` `#Knowledge Base Q&A` `#Multimodal Document Understanding` `#RAG 检索增强` `#agent` `#agentic` `#ai` `#chatbot` `#dsh-plugin` `#embeddings` `#evaluation` `#generative-ai` `#golang` `#knowledge-base` `#llm` `#multi-tenant` `#ollama` `#openai` `#question-answering` `#rag` `#reranking` `#semantic-search` `#vector-search` `#wiki` 
 > WeKnora, Tencent's open-source LLM-powered framework, enables deep document understanding and semantic retrieval via RAG paradigm. Its modular architecture supports multimodal preprocessing, hierarchical parent-child chunking, intelligent retrieval, and reranking for complex heterogeneous documents. Integrated with Milvus vector database, it delivers context-aware answers for enterprise knowledge bases and intelligent customer service.
@@ -4699,7 +4710,7 @@
 ## pbakaus/impeccable
 
 > [!info]
-> ⭐ 122,444 · Rust · 2026-12-05T19:35:25Z  
+> ⭐ 122,738 · Rust · 2026-12-06T11:17:50Z  
 > [GitHub](https://github.com/pbakaus/impeccable) · [Website](https://impeccable.style)  
 > `#AI 智能体` `#Design System` `#Frontend Development` `#提示工程` `#agent-skills` `#ai` `#anti-slop` `#design` `#slop` 
 > Impeccable is a UI design enhancement system for AI coding assistants that addresses generic, low-quality LLM-generated interfaces. It provides 7 domain-specific design knowledge bases (typography, color, motion, etc.), 17 steering commands (/audit, /polish, /animate), and curated anti-patterns to significantly improve AI design output. Integrated with IDEs like Cursor, it offers end-to-end design guidance from technical auditing to visual optimization, transforming AI into a design-savvy frontend collaborator.
@@ -4709,7 +4720,7 @@
 ## nolly-studio/cult-ui
 
 > [!info]
-> ⭐ 7,874 · TypeScript · 2026-12-05T18:53:40Z  
+> ⭐ 7,879 · TypeScript · 2026-12-06T08:07:17Z  
 > [GitHub](https://github.com/nolly-studio/cult-ui) · [Website](https://www.cult-ui.com)  
 > `#AI Agents` `#Shadcn UI` `#Tailwind CSS` `#UI Component Library` `#components` `#design-engineering` `#framer-motion` `#nextjs` `#react` `#shadcn-ui` `#tailwindcss` `#typescript` 
 > UI component library for Design Engineers featuring 92+ copy-paste AI Agent patterns and 4 full-stack templates. Built with Tailwind CSS, fully Shadcn-compatible. Integrate via copy-paste, Next.js export, or v0 import for accessible, customizable interfaces.
@@ -4729,7 +4740,7 @@
 ## HKUDS/CLI-Anything
 
 > [!info]
-> ⭐ 71,235 · Python · 2026-12-05T19:31:30Z  
+> ⭐ 71,365 · Python · 2026-12-06T11:10:30Z  
 > [GitHub](https://github.com/HKUDS/CLI-Anything) · [Website](https://clianything.cc/)  
 > `#AI Agents` `#Agent-Native Software` `#Auto CLI Generation` 
 > CLI-Anything revolutionizes software interaction by auto-generating command-line interfaces that make any application instantly accessible to AI agents. Built on Python's Click framework, it analyzes source code and GUI structures to create composable CLIs with structured JSON output, undo/redo capabilities, and REPL modes. Seamlessly integrating with Claude Code, Cursor, and other AI coding assistants, it bridges the critical gap between AI agents and legacy software, enabling deterministic, reliable agent-native workflows across diverse tools.
@@ -4739,7 +4750,7 @@
 ## microsoft/BitNet
 
 > [!info]
-> ⭐ 42,695 · C++ · 2026-12-05T18:51:37Z  
+> ⭐ 42,709 · C++ · 2026-12-06T10:09:44Z  
 > [GitHub](https://github.com/microsoft/BitNet)  
 > `#1-bit Inference` `#AI Large Models` `#Edge Deployment` 
 > Microsoft's official inference framework for 1-bit LLMs, optimized for 1.58-bit ternary models. Built on llama.cpp, it delivers lossless fast inference on CPU/GPU with up to 6.17x speedup and 82% energy reduction. Enables running 100B-parameter models on a single CPU at human reading speed (5-7 tokens/sec). Features optimized kernels using lookup table methodologies and parallel implementations with configurable tiling and embedding quantization. Empowers efficient edge deployment of large models, advancing local AI applications.
@@ -4749,7 +4760,7 @@
 ## alibaba/page-agent
 
 > [!info]
-> ⭐ 29,789 · TypeScript · 2026-12-05T14:43:47Z  
+> ⭐ 29,791 · TypeScript · 2026-12-06T02:21:36Z  
 > [GitHub](https://github.com/alibaba/page-agent) · [Website](https://alibaba.github.io/page-agent/)  
 > `#AI 智能体` `#DOM Manipulation` `#Natural Language Control` `#Web Automation` `#agent` `#ai` `#ai-agents` `#browser-automation` `#javascript` `#mcp` `#typescript` `#web` 
 > Alibaba Page Agent is an innovative in-page JavaScript GUI agent framework that controls web interfaces via natural language. Its key advantages include pure frontend implementation without browser extensions or backend services, direct DOM manipulation avoiding screenshots and OCR. It supports integration with any LLM, offers human-in-the-loop UI, and is ideal for SaaS AI copilots, smart form filling in ERP/CRM systems, accessibility enhancements, and cross-page automation.
@@ -4759,7 +4770,7 @@
 ## langflow-ai/openrag
 
 > [!info]
-> ⭐ 4,708 · Python · 2026-12-05T14:32:35Z  
+> ⭐ 4,709 · Python · 2026-12-06T10:17:40Z  
 > [GitHub](https://github.com/langflow-ai/openrag) · [Website](https://www.openr.ag)  
 > `#AI 智能体` `#Enterprise Search` `#Langflow` `#OpenSearch` 
 > OpenRAG is a production-ready RAG platform integrating Langflow, Docling, and OpenSearch for intelligent document search and AI conversations. It features visual workflow orchestration, multi-agent coordination, and enterprise-grade semantic retrieval, enabling rapid deployment on messy real-world data.
@@ -4769,17 +4780,17 @@
 ## jackwener/twitter-cli
 
 > [!info]
-> ⭐ 3,044 · Python · 2026-12-05T12:11:44Z  
+> ⭐ 3,045 · Python · 2026-12-05T23:31:32Z  
 > [GitHub](https://github.com/jackwener/twitter-cli)  
-> 
-> Generation failed
+> `#AI 智能体` `#Automation Tools` `#CLI Tool` `#Python` 
+> twitter-cli is a terminal-first CLI for Twitter/X that lets users read timelines, bookmarks, user profiles, search results, and tweet details without API keys, relying on browser cookie authentication extracted from major browsers. It also supports write operations such as posting, quoting, liking, retweeting, and bookmarking tweets. Powered by curl_cffi TLS fingerprint impersonation for robust anti-detection, it outputs structured YAML/JSON data ideal for scripting and AI agent integration, while exposing a reusable Python library API for programmatic access.
 > <sub>A CLI for Twitter/X — feed, bookmarks, and user timeline in terminal</sub>
 
 ---
 ## penpot/penpot
 
 > [!info]
-> ⭐ 63,194 · Clojure · 2026-12-05T19:34:17Z  
+> ⭐ 63,211 · Clojure · 2026-12-06T10:45:46Z  
 > [GitHub](https://github.com/penpot/penpot) · [Website](https://penpot.app)  
 > `#Design Systems` `#Design-Development Collaboration` `#Open Source Design Tool` `#Open Standards` `#clojure` `#clojurescript` `#design` `#prototyping` `#ui` `#ux-design` `#ux-experience` 
 > Penpot is an open-source design collaboration tool enabling designers to create interactive prototypes and design systems while providing developers with production-ready code. Built on open standards like SVG and CSS, it bridges design and development seamlessly. The 2.0 release introduces CSS Grid layout, native design tokens, and a new components system, significantly enhancing cross-functional team collaboration. Available as a web app or self-hosted solution for end-to-end product design workflows.
@@ -4799,7 +4810,7 @@
 ## ripienaar/free-for-dev
 
 > [!info]
-> ⭐ 144,864 · HTML · 2026-12-05T19:34:34Z  
+> ⭐ 144,904 · HTML · 2026-12-06T11:03:11Z  
 > [GitHub](https://github.com/ripienaar/free-for-dev) · [Website](https://free-for.dev/)  
 > `#Cloud Services` `#Free Tier` `#运维自动化` `#awesome-list` `#free-for-developers` 
 > free-for-dev is a curated list of free-tier SaaS, PaaS, and IaaS offerings specifically for DevOps and infrastructure developers. It aggregates permanently free services across 20+ categories including major cloud providers, CI/CD, monitoring, databases, and generative AI. Maintained by 1,600+ contributors, it provides immediate technical stack references, helps avoid free-trial traps, and enables building cost-effective architectures with confidence.
@@ -4809,7 +4820,7 @@
 ## arhamkhnz/next-shadcn-admin-dashboard
 
 > [!info]
-> ⭐ 3,369 · TypeScript · 2026-12-05T16:26:20Z  
+> ⭐ 3,370 · TypeScript · 2026-12-06T05:44:09Z  
 > [GitHub](https://github.com/arhamkhnz/next-shadcn-admin-dashboard) · [Website](https://studio-admin.arhamkhnz.com)  
 > `#Admin Dashboard` `#Next.js` `#Shadcn UI` `#项目模板` `#admin-dashboard` `#admin-dashboard-ui` `#admin-panel` `#admin-ui` `#dashboard` `#nextjs-admin` `#nextjs-starter` `#nextjs-template` `#shadcn` `#shadcn-admin` 
 > Modern admin dashboard template built with Next.js 16, TypeScript and Shadcn UI, featuring multiple pre-built dashboards for CRM, finance and other business scenarios. Supports light/dark theme switching with multiple color presets, responsive layouts, and colocation-based file system architecture for better code organization. Integrated with Tailwind CSS v4, Zustand for lightweight state management, and TanStack Table for advanced data handling. Includes authentication flows and role-based access control (planned). Enables rapid development of scalable enterprise applications with customizable themes and flexible layouts.
@@ -4819,7 +4830,7 @@
 ## Developer-Y/math-science-video-lectures
 
 > [!info]
-> ⭐ 4,263 · N/A · 2026-12-04T15:49:24Z  
+> ⭐ 4,264 · N/A · 2026-12-06T02:30:12Z  
 > [GitHub](https://github.com/Developer-Y/math-science-video-lectures)  
 > `#Open Courseware` `#Science Education` `#Video Resources` `#math` `#physics` `#science` 
 > This repository curates a comprehensive collection of free video lectures from prestigious institutions including MIT, Stanford, and Yale, spanning mathematics, physics, quantum mechanics, string theory, and cosmology. It offers systematically organized, high-quality educational resources for self-paced learning and academic reference. The key technical value lies in its meticulous categorization and direct access to otherwise hard-to-find advanced course materials from world-renowned professors.
@@ -4829,7 +4840,7 @@
 ## Martian-Engineering/lossless-claw
 
 > [!info]
-> ⭐ 4,928 · TypeScript · 2026-12-05T10:43:33Z  
+> ⭐ 4,929 · TypeScript · 2026-12-06T07:51:37Z  
 > [GitHub](https://github.com/Martian-Engineering/lossless-claw)  
 > `#AI 智能体` `#DAG Summarization` `#Lossless Context Management` `#SQLite Persistence` 
 > Lossless Claw is a Lossless Context Management (LCM) plugin for OpenClaw that solves AI agents' context window limitations through innovative DAG-based summarization. Instead of truncating old messages, it persists every message in SQLite and creates hierarchical LLM-generated summaries, forming a directed acyclic graph that preserves all original details. The system dynamically assembles context by combining recent messages with relevant summaries, ensuring no information is ever lost. With built-in tools like lcm_grep and lcm_expand, agents can instantly search and retrieve any historical detail, delivering a seamless never-forget conversational experience while staying within model token constraints.
@@ -4839,7 +4850,7 @@
 ## dstours/fluffy-barnacle
 
 > [!info]
-> ⭐ 130 · Python · 2026-11-03T11:36:47Z  
+> ⭐ 131 · Python · 2026-12-06T07:39:31Z  
 > [GitHub](https://github.com/dstours/fluffy-barnacle) · [Website](https://dstours.github.io/fluffy-barnacle/)  
 > `#Cyber Security` `#GitHub Codespaces` `#Penetration Testing` `#WireGuard` `#bugbounty` `#codespaces` `#ephemeral` `#github` `#infrastructure` `#red-team` 
 > Fluffy-Barnacle transforms GitHub Codespaces into ephemeral network infrastructure, deploying SOCKS5 proxies, HTTPS file hosting, and WireGuard tunnels in seconds. Designed for penetration testing, it features multi-region deployment, auto-reconnection, and Burp Suite integration. Each Codespace rotation provides fresh egress IPs, enabling efficient, policy-compliant security research and network operations.
@@ -4859,7 +4870,7 @@
 ## affaan-m/ECC
 
 > [!info]
-> ⭐ 317,015 · JavaScript · 2026-12-05T19:34:29Z  
+> ⭐ 317,347 · JavaScript · 2026-12-06T11:16:34Z  
 > [GitHub](https://github.com/affaan-m/ECC) · [Website](https://ecc.tools)  
 > `#AI Agents` `#Performance Optimization` `#Python` `#TypeScript` `#ai-agents` `#anthropic` `#claude` `#claude-code` `#developer-tools` `#llm` `#mcp` `#productivity` 
 > ECC is a production-ready AI agent harness performance optimization system designed for Claude Code, Cursor, GitHub Copilot and other AI coding assistants. It provides comprehensive capabilities including skills management, instincts, memory optimization, continuous learning, security scanning, and research-first development framework. Winner of Anthropic hackathon, battle-tested over 10+ months across 12+ language ecosystems with cross-harness architecture, dramatically improving AI coding efficiency and code quality.
@@ -4869,7 +4880,7 @@
 ## paperclipai/paperclip
 
 > [!info]
-> ⭐ 119,693 · TypeScript · 2026-12-05T19:32:11Z  
+> ⭐ 119,845 · TypeScript · 2026-12-06T11:06:51Z  
 > [GitHub](https://github.com/paperclipai/paperclip) · [Website](https://paperclip.ing)  
 > `#AI Agent Orchestration` `#Automation Tool` `#Node.js` `#React` `#acpx` `#agent-orchestration` `#agent-skills` `#agentic-ai` `#ai-agents` `#ai-engineering` `#ai-governance` `#ai-tools` `#autonomous-agents` `#claude` `#claude-code` `#claude-skills` `#codex` `#hermes` `#llm` `#mcp` `#multi-agent` `#openclaw` `#project-management` `#workflow-automation` 
 > Paperclip is an open-source orchestration platform for building "zero-human companies." It coordinates teams of AI agents through a Node.js backend and React dashboard, enabling autonomous business operations. The platform provides organizational charts, budget governance, goal alignment, and cost tracking across multiple agents like Claude Code and Cursor. Supporting any agent that can receive heartbeats, it functions as a task manager for AI teams, allowing 24/7 autonomous execution with human oversight. Users can define business goals, assign AI roles, and monitor progress from a unified interface, with pre-built company templates coming soon.
@@ -4879,7 +4890,7 @@
 ## songguoxs/seedance-prompt-skill
 
 > [!info]
-> ⭐ 3,049 · N/A · 2026-12-05T04:46:19Z  
+> ⭐ 3,050 · N/A · 2026-12-06T10:56:18Z  
 > [GitHub](https://github.com/songguoxs/seedance-prompt-skill) · [Website](http://opennana.com/)  
 > `#AI Video Generation` `#Video Prompt Generation` `#提示工程` 
 > A custom Claude Code skill designed for ByteDance's Seedance 2.0 video generation platform. It transforms natural language ideas into structured, production-ready prompts with ten core capabilities including consistency control, camera motion replication, sound design, and beat sync. Features multi-modal reference system, timestamp storyboarding, and scenario-specific strategies for e-commerce, short dramas, xianxia animation, and more, dramatically improving AI video creation efficiency.
@@ -4909,7 +4920,7 @@
 ## microsoft/qlib
 
 > [!info]
-> ⭐ 50,871 · Python · 2026-12-05T19:24:14Z  
+> ⭐ 50,882 · Python · 2026-12-06T10:55:40Z  
 > [GitHub](https://github.com/microsoft/qlib) · [Website](https://qlib.readthedocs.io/en/latest/)  
 > `#AI 智能体` `#Automation Tool` `#Quantitative Investment` `#机器学习` `#algorithmic-trading` `#auto-quant` `#deep-learning` `#finance` `#fintech` `#investment` `#machine-learning` `#paper` `#platform` `#python` `#quant` `#quant-dataset` `#quant-models` `#quantitative-finance` `#quantitative-trading` `#research` `#research-paper` `#stock-data` 
 > Qlib is Microsoft's open-source AI-powered quantitative investment platform designed to empower the entire quant research workflow with AI technology. The platform supports diverse ML paradigms including supervised learning, market dynamics modeling, and reinforcement learning. It integrates RD-Agent, an LLM-based autonomous framework that automates factor mining and model optimization. Suitable for scenarios ranging from strategy ideation to production deployment, Qlib offers cross-platform support and accelerates intelligent transformation in quantitative investing.
@@ -4929,7 +4940,7 @@
 ## 0xsline/short-drama
 
 > [!info]
-> ⭐ 1,719 · N/A · 2026-12-05T02:47:59Z  
+> ⭐ 1,722 · N/A · 2026-12-06T06:09:08Z  
 > [GitHub](https://github.com/0xsline/short-drama)  
 > `#AI 智能体` `#Automation Tool` `#Short Drama Creation` `#提示工程` 
 > This is a professional short drama screenplay creation skill package for AI programming assistants. It covers the complete workflow from topic selection to episode writing, quality review, compliance check, and overseas expansion. The tool provides 13 genre templates, a four-tier villain system, five hook types, and a rhythm curve system with paid content optimization. It supports both domestic and international formats with bilingual capabilities, featuring automated quality scoring and compliance review. Built on structured prompt engineering, it streamlines script creation, dramatically enhancing production efficiency while ensuring professional quality.
@@ -4959,7 +4970,7 @@
 ## openai/symphony
 
 > [!info]
-> ⭐ 28,299 · Elixir · 2026-12-05T18:40:59Z  
+> ⭐ 28,302 · Elixir · 2026-12-06T08:27:00Z  
 > [GitHub](https://github.com/openai/symphony) · [Website](https://openai.com/index/open-source-codex-orchestration-symphony/)  
 > `#AI Large Model` `#AI 智能体` `#Automation Tool` `#提示工程` 
 > Symphony is an AI-powered automation framework from OpenAI that transforms project work into isolated, autonomous implementation runs. The system monitors project management tools like Linear, automatically spawning AI agents to handle coding, testing, code review, and PR merging. It provides proof of work including CI status, complexity analysis, and walkthrough videos. The core value proposition enables engineers to manage work at a higher level rather than supervising coding agents directly, targeting teams that have adopted harness engineering practices. This engineering preview is designed for testing in trusted environments.
@@ -4998,17 +5009,17 @@
 ## ACE-Music/ACE-Step-1.5
 
 > [!info]
-> ⭐ 15,531 · Python · 2026-12-05T18:44:43Z  
+> ⭐ 15,554 · Python · 2026-12-06T10:59:11Z  
 > [GitHub](https://github.com/ACE-Music/ACE-Step-1.5) · [Website](https://acemusic.ai/)  
-> `#text2music` 
-> Generation failed
+> `#AI Foundation Model` `#Diffusion Transformer` `#Local Deployment` `#Music Generation` `#text2music` 
+> ACE-Step 1.5 is an open-source music generation foundation model that pairs a Language Model planner with a Diffusion Transformer (DiT) for audio synthesis, achieving prompt alignment across 50+ languages via intrinsic reinforcement learning without external reward models. It runs locally under 4GB VRAM, generating 10-second to 10-minute songs in under 2 seconds on an A100, and supports batch generation, cover generation, repainting, vocal-to-BGM conversion, and lightweight LoRA personalization, delivering commercial-grade quality on Mac, AMD, Intel, and CUDA consumer hardware.
 > <sub>The most powerful local music generation model that outperforms almost all commercial alternatives, supporting Mac, AMD, Intel, and CUDA devices.</sub>
 
 ---
 ## bytedance/deer-flow
 
 > [!info]
-> ⭐ 86,164 · Python · 2026-12-05T18:11:26Z  
+> ⭐ 86,177 · Python · 2026-12-06T10:34:18Z  
 > [GitHub](https://github.com/bytedance/deer-flow) · [Website](https://deerflow.tech)  
 > `#SuperAgent Framework` `#Multi-Agent Orchestration` `#Sandbox Environment` `#Long-term Memory` `#agent` `#agentic` `#agentic-framework` `#agentic-workflow` `#ai` `#ai-agents` `#deep-research` `#harness` `#langchain` `#langgraph` `#langmanus` `#llm` `#multi-agent` `#nodejs` `#podcast` `#python` `#superagent` `#typescript` 
 > DeerFlow is an open-source SuperAgent harness by Bytedance that orchestrates sub-agents, memory, and sandboxes to handle complex research, coding, and creative tasks spanning minutes to hours. Featuring extensible skills, context engineering, and long-term memory persistence, it provides production-grade infrastructure for building autonomous agent applications.
@@ -5018,7 +5029,7 @@
 ## agentscope-ai/QwenPaw
 
 > [!info]
-> ⭐ 38,515 · Python · 2026-12-05T17:45:06Z  
+> ⭐ 38,527 · Python · 2026-12-06T09:54:48Z  
 > [GitHub](https://github.com/agentscope-ai/QwenPaw) · [Website](http://qwenpaw.agentscope.io/)  
 > `#AI 智能体` `#Cross-platform` `#Multi-agent Collaboration` `#Personal Assistant` `#agent` `#agent-harness` `#agentscope` `#ai-agent` `#ai-agents` `#chatbot` `#harness-engineering` `#llm-tools` `#llms` `#loop-engineering` `#mcp` `#personal-ai-assistant` `#self-hosted` `#skills` `#super-agent` `#webui` 
 > QwenPaw is a personal AI assistant under your control, deployable locally or in the cloud to ensure data privacy. It features built-in skills including scheduling, PDF/Office document processing, and news digests, with support for custom extensions. Enables multi-agent collaboration by creating independent agents for different tasks. Connects across multiple chat platforms with extensible capabilities and no vendor lock-in.
@@ -5028,7 +5039,7 @@
 ## datawhalechina/happy-llm
 
 > [!info]
-> ⭐ 35,215 · Jupyter Notebook · 2026-12-05T19:32:40Z  
+> ⭐ 35,218 · Jupyter Notebook · 2026-12-06T11:16:55Z  
 > [GitHub](https://github.com/datawhalechina/happy-llm) · [Website](https://datawhalechina.github.io/happy-llm/)  
 > `#Large Language Models` `#Transformer Architecture` `#LLM Tutorial` `#From Scratch` `#agent` `#llm` `#rag` 
 > Happy-LLM by Datawhale is a comprehensive tutorial that demystifies large language models from the ground up. Starting with NLP fundamentals and Transformer architecture, it provides hands-on guidance to implement LLaMA2 and execute the complete training workflow—from pre-training to fine-tuning with LoRA/QLoRA. The project bridges theory and practice, covering cutting-edge applications including RAG and Agent development, equipping learners with essential skills to build and deploy LLMs independently.
@@ -5058,7 +5069,7 @@
 ## D4Vinci/Scrapling
 
 > [!info]
-> ⭐ 108,164 · Python · 2026-12-05T19:17:33Z  
+> ⭐ 108,234 · Python · 2026-12-06T11:16:39Z  
 > [GitHub](https://github.com/D4Vinci/Scrapling) · [Website](https://scrapling.readthedocs.io/en/latest/)  
 > `#Adaptive Scraping Framework` `#Anti-bot Bypass` `#Auto Element Relocation` `#Large-scale Data Collection` `#ai` `#ai-scraping` `#automation` `#crawler` `#crawling` `#crawling-python` `#data` `#data-extraction` `#mcp` `#mcp-server` `#playwright` `#python` `#scraping` `#selectors` `#stealth` `#web-scraper` `#web-scraping` `#web-scraping-python` `#webscraping` `#xpath` 
 > Scrapling is an adaptive web scraping framework designed to handle everything from simple single requests to complex large-scale crawling operations. Its standout feature is an intelligent parser that learns from website changes and automatically relocates elements when pages update. The framework includes built-in anti-bot bypass capabilities that defeat systems like Cloudflare Turnstile out of the box. It enables concurrent multi-session crawling with automatic proxy rotation, pause/resume functionality, and real-time streaming statistics. With integrated CLI tools and an MCP server, Scrapling offers a powerful yet straightforward solution for modern web data extraction at any scale.
@@ -5068,7 +5079,7 @@
 ## ruvnet/RuView
 
 > [!info]
-> ⭐ 106,199 · Rust · 2026-12-05T19:27:44Z  
+> ⭐ 106,269 · Rust · 2026-12-06T10:52:14Z  
 > [GitHub](https://github.com/ruvnet/RuView) · [Website](https://cognitum.one)  
 > `#WiFi CSI Sensing` `#Human Pose Estimation` `#Vital Sign Monitoring` `#Through-wall Sensing` `#claude` `#claude-code` `#esp32` `#firmware` `#home-assistant` `#home-automation` `#iot` `#mcp` `#monitoring` `#networking` `#pose-estimation` `#react` `#rf` `#self-learning` `#spatial-intelligence` `#typescript` `#webassembly` `#wifi` `#wifi-security` 
 > RuView transforms commodity WiFi CSI signals into real-time human perception through physics-based signal processing and ML. It delivers 54K fps pose estimation, vital sign monitoring (breathing/heartbeat), and <1ms presence detection without cameras or wearables. Built in Rust with 1100+ tests, it supports ESP32-S3 and research NICs for through-wall sensing up to 5m. Ideal for privacy-preserving smart home, healthcare, security, and disaster response applications.
@@ -5088,7 +5099,7 @@
 ## tiagozip/cap
 
 > [!info]
-> ⭐ 8,627 · JavaScript · 2026-12-05T16:36:48Z  
+> ⭐ 8,629 · JavaScript · 2026-12-06T09:09:56Z  
 > [GitHub](https://github.com/tiagozip/cap) · [Website](https://trycap.dev)  
 > `#Privacy-First CAPTCHA` `#Proof-of-Work` `#Self-Hosted Security` `#anti-abuse` `#anti-bot` `#anti-scraper` `#antispam` `#captcha` `#defense` `#javascript` `#proof-of-work` 
 > Cap is a privacy-first, self-hosted CAPTCHA alternative that replaces visual puzzles with SHA-256 proof-of-work challenges. At just 20KB with zero dependencies, it loads in milliseconds and supports standalone Docker deployment. Featuring invisible validation, M2M API protection, and CSS variable customization, it provides efficient, private bot mitigation for modern web applications.
@@ -5098,7 +5109,7 @@
 ## op7418/Humanizer-zh
 
 > [!info]
-> ⭐ 24,405 · Python · 2026-12-05T19:18:21Z  
+> ⭐ 24,439 · Python · 2026-12-06T11:05:39Z  
 > [GitHub](https://github.com/op7418/Humanizer-zh)  
 > `#AI writing humanizer` `#Claude Code skill` `#Chinese localization` `#content humanization` 
 > Humanizer-zh is a Chinese localization of the Humanizer tool, designed as a Claude Code Skill to detect and eliminate AI-generated traces from text. Based on Wikipedia's AI writing patterns guide, it identifies 24 distinct AI writing patterns across content, language, style, and communication categories. The tool rewrites mechanical AI output into natural, human-like Chinese text, making it ideal for marketing copy, academic abstracts, and blog posts. It specifically addresses Chinese linguistic nuances while preserving core meaning and appropriate tone, significantly enhancing the authenticity of AI-generated content.
@@ -5108,7 +5119,7 @@
 ## microsoft/markitdown
 
 > [!info]
-> ⭐ 199,916 · Python · 2026-12-05T19:32:45Z  
+> ⭐ 200,001 · Python · 2026-12-06T11:10:26Z  
 > [GitHub](https://github.com/microsoft/markitdown)  
 > `#Document-to-Markdown` `#LLM Preprocessing` `#MCP Server` `#Multimodal Parsing` `#autogen` `#autogen-extension` `#langchain` `#markdown` `#microsoft-office` `#openai` `#pdf` 
 > Microsoft's open-source Python utility converts 30+ file formats (Office documents, PDF, images, audio, HTML, etc.) to Markdown for LLM and text analysis pipelines. Preserves document structure—headings, lists, tables, links—with token-efficient output. Integrates OCR, speech transcription, YouTube processing, and MCP server for Claude/LLM integration. Stream-based processing eliminates temporary files; plugin architecture enables custom converters.
@@ -5138,7 +5149,7 @@
 ## VrianCao/Uptimer
 
 > [!info]
-> ⭐ 494 · TypeScript · 2026-12-05T02:04:27Z  
+> ⭐ 495 · TypeScript · 2026-12-06T09:51:28Z  
 > [GitHub](https://github.com/VrianCao/Uptimer) · [Website](https://status.vrian.de)  
 > `#Cloudflare Workers` `#Status Page` `#Uptime Monitoring` `#无服务器` `#cloudflare` `#cloudflare-d1` `#cloudflare-pages` `#cloudflare-workers` `#uptime-monitor` `#uptime-monitoring` `#uptimer` 
 > Uptimer is a serverless uptime monitoring and status page running on Cloudflare's edge network. It offers HTTP/TCP probes, incident management, maintenance windows, webhook alerts (Discord/Slack/etc.), and an admin dashboard, all deployed zero-ops via Workers + Pages + D1 for real-time status and notifications.
@@ -5148,7 +5159,7 @@
 ## vercel-labs/agent-browser
 
 > [!info]
-> ⭐ 55,626 · Rust · 2026-12-05T19:35:10Z  
+> ⭐ 55,710 · Rust · 2026-12-06T11:17:54Z  
 > [GitHub](https://github.com/vercel-labs/agent-browser) · [Website](https://agent-browser.dev)  
 > `#Rust CLI` `#AI Agent Automation` `#Accessibility Tree References` 
 > Rust CLI for AI browser automation with sub-millisecond speed. Features accessibility tree references (@e1) for AI-friendly element interaction, including clicks, form fills, and screenshots.
@@ -5158,7 +5169,7 @@
 ## x1xhlol/system-prompts-and-models-of-ai-tools
 
 > [!info]
-> ⭐ 145,031 · N/A · 2026-12-05T17:27:54Z  
+> ⭐ 145,036 · N/A · 2026-12-06T10:53:32Z  
 > [GitHub](https://github.com/x1xhlol/system-prompts-and-models-of-ai-tools)  
 > `#System Prompts` `#AI Coding Agents` `#Reverse Engineering` `#Internal Mechanisms` `#ai` `#bolt` `#cluely` `#copilot` `#cursor` `#cursorai` `#devin` `#github-copilot` `#lovable` `#open-source` `#perplexity` `#replit` `#system-prompts` `#trae` `#trae-ai` `#trae-ide` `#v0` `#vscode` `#windsurf` `#windsurf-ai` 
 > This repository reverse-engineers and aggregates system prompts and internal mechanisms from 30+ mainstream AI coding tools including Cursor, Claude Code, Devin AI, and Windsurf. With over 30,000 lines of actual configurations, it offers unprecedented insights into AI agent architectures for prompt engineering optimization, competitive analysis, and AI security research.
@@ -5168,7 +5179,7 @@
 ## huggingface/skills
 
 > [!info]
-> ⭐ 11,475 · Python · 2026-12-05T17:36:26Z  
+> ⭐ 11,475 · Python · 2026-12-06T05:46:44Z  
 > [GitHub](https://github.com/huggingface/skills) · [Website](https://huggingface.co)  
 > `#AI Agent Skills` `#ML Pipelines` `#Standardized Protocol` 
 > Hugging Face Skills provides standardized agent skill definitions for AI/ML tasks including dataset creation, model training, and evaluation. It offers multi-platform compatibility with Codex, Claude, Gemini, and Cursor, packaging instructions and scripts in self-contained folders for seamless AI coding agent integration.
@@ -5178,7 +5189,7 @@
 ## fastfetch-cli/fastfetch
 
 > [!info]
-> ⭐ 25,563 · C · 2026-12-05T18:44:33Z  
+> ⭐ 25,568 · C · 2026-12-06T07:32:10Z  
 > [GitHub](https://github.com/fastfetch-cli/fastfetch)  
 > `#C` `#System Information` `#Cross-platform` `#Neofetch Alternative` `#bsdfetch` `#command-line` `#fastfetch` `#fetch` `#flashfetch` `#hacktoberfest` `#macfetch` `#neofetch` `#terminal` `#winfetch` 
 > Fastfetch is a high-performance system information tool written in C, designed as a modern, maintained alternative to neofetch with emphasis on performance and customizability. It supports over 10 operating systems including Linux, macOS, Windows, Android, and various BSD variants, delivering visually appealing output with extensive configuration options. Ideal for developers and sysadmins to display system details in terminals, it offers easy installation via major package managers and maintains active community development with regular updates.
@@ -5198,7 +5209,7 @@
 ## abhigyanpatwari/GitNexus
 
 > [!info]
-> ⭐ 49,063 · TypeScript · 2026-12-05T18:15:13Z  
+> ⭐ 49,072 · TypeScript · 2026-12-06T09:44:48Z  
 > [GitHub](https://github.com/abhigyanpatwari/GitNexus) · [Website](https://gitnexus.vercel.app)  
 > `#Code Knowledge Graph` `#Graph RAG` `#MCP` `#Zero-Server` 
 > GitNexus is a zero-server, client-side code intelligence engine that builds knowledge graphs directly in the browser. It analyzes dependencies, call chains, and execution flows to provide AI agents with deep architectural visibility, preventing missed code and broken dependencies. The CLI+MCP mode integrates with editors like Cursor and Claude Code for daily development, while the Web UI enables visual exploration. Built on KuzuDB and Tree-sitter, it features a Graph RAG Agent that gives smaller models architectural clarity comparable to large models, ideal for code review and AI-assisted development.
@@ -5208,7 +5219,7 @@
 ## shuaiplus/nodewarden
 
 > [!info]
-> ⭐ 4,439 · TypeScript · 2026-12-05T17:21:49Z  
+> ⭐ 4,446 · TypeScript · 2026-12-06T10:05:50Z  
 > [GitHub](https://github.com/shuaiplus/nodewarden) · [Website](https://nodewarden.app)  
 > `#Bitwarden Compatible` `#Cloudflare Workers` `#Password Management` `#Self-hosting` `#bitwarden` `#cloudflare` `#cloudflare-d1` `#cloudflare-r2` `#cloudflare-workers` `#end-to-end-encryption` `#nodewarden` `#password` `#password-manager` `#preact` `#self-hosted` `#serverless` `#typescript` `#vaultwarden` `#web-vault` `#workers` `#zero-knowledge` 
 > NodeWarden is a third-party Bitwarden-compatible server deployed on Cloudflare Workers, enabling zero-cost self-hosted password management. It supports multi-user access, attachments, TOTP, and Passkey features while maintaining full compatibility with official clients across platforms. Leveraging R2/KV storage for data security, it's ideal for individuals and small teams seeking private deployment without enterprise subscription fees.
@@ -5218,7 +5229,7 @@
 ## linshenkx/prompt-optimizer
 
 > [!info]
-> ⭐ 43,193 · TypeScript · 2026-12-05T17:55:28Z  
+> ⭐ 43,222 · TypeScript · 2026-12-06T11:00:38Z  
 > [GitHub](https://github.com/linshenkx/prompt-optimizer) · [Website](https://prompt.always200.com)  
 > `#Prompt Engineering` `#MCP Protocol` `#Multi-model Integration` `#AI Application Tool` `#ai-prompts` `#ai-tools` `#llm` `#prompt` `#prompt-engineering` `#prompt-optimization` `#prompt-optimizer` `#prompt-testing` `#prompt-toolkit` `#prompt-tuning` 
 > Prompt Optimizer is a powerful AI application tool dedicated to prompt engineering optimization, supporting multi-model integration and MCP protocol compatibility. It significantly improves LLM output quality and stability through intelligent prompt refinement, real-time A/B testing, and advanced debugging features including context variables and function calling. The tool offers versatile deployment options—Web, desktop, Chrome extension, and Docker—with a pure frontend architecture that ensures data security by processing everything client-side. Perfect for scenarios like roleplay simulation, knowledge graph extraction, and creative writing collaboration.
@@ -5228,7 +5239,7 @@
 ## mithun50/openclaw-termux
 
 > [!info]
-> ⭐ 1,767 · Dart · 2026-12-04T11:23:05Z  
+> ⭐ 1,769 · Dart · 2026-12-06T09:54:24Z  
 > [GitHub](https://github.com/mithun50/openclaw-termux) · [Website](https://github.com/mithun50/openclawd-termux#readme)  
 > `#Android AI Gateway` `#Flutter Development` `#OpenClaw` `#ai` `#android` `#claude` `#gateway` `#gemini` `#openai` `#openclaw` `#termux` 
 > OpenClaw brings the OpenClaw AI Gateway to Android via a standalone Flutter app and Termux CLI package. It uses proot to automatically set up an Ubuntu environment with Node.js 22 and OpenClaw, requiring no root access. The app features a built-in terminal emulator, embedded web dashboard, real-time log viewer, and gateway controls. It supports one-tap deployment, API key configuration, background foreground service, and optional installation of Go and Homebrew tools, turning Android devices into portable AI gateway nodes.
@@ -5248,7 +5259,7 @@
 ## farion1231/cc-switch
 
 > [!info]
-> ⭐ 159,315 · Rust · 2026-12-05T19:11:57Z  
+> ⭐ 159,424 · Rust · 2026-12-06T11:14:24Z  
 > [GitHub](https://github.com/farion1231/cc-switch) · [Website](https://ccswitch.io)  
 > `#AI Coding Assistant Manager` `#Tauri Desktop` `#Multi-model Switcher` `#ai-tools` `#claude-code` `#codex` `#deepseek-harness` `#desktop-app` `#grok` `#grokbuild` `#hermes` `#kimi-code` `#mcp` `#open-source` `#opencode` `#pi` `#provider-management` `#rust` `#skills` `#skills-management` `#tauri` `#wsl-support` 
 > CC Switch is a cross-platform desktop application built with Tauri 2 that unifies management of AI coding assistants including Claude Code, Codex, and Gemini CLI. It eliminates workflow fragmentation by centralizing API relay configurations and model switching in a single interface. The lightweight, secure app runs on Windows, macOS, and Linux, streamlining AI-powered development and boosting developer productivity through consolidated tool management.
@@ -5258,7 +5269,7 @@
 ## alibaba/zvec
 
 > [!info]
-> ⭐ 16,318 · C++ · 2026-12-05T14:18:53Z  
+> ⭐ 16,320 · C++ · 2026-12-06T08:30:54Z  
 > [GitHub](https://github.com/alibaba/zvec) · [Website](https://zvec.org)  
 > `#Vector Database` `#In-Process` `#Hybrid Search` `#Similarity Search` `#agent-skills` `#db` `#embedded` `#faiss` `#fts` `#fulltext-search` `#hnsw` `#llm-memory` `#local` `#rag` `#search-engine` `#semantic-search` `#similarity-search` `#vector-database` `#vector-db` 
 > Zvec is a lightweight, open-source in-process vector database developed by Alibaba, powered by the battle-tested Proxima search engine. It provides millisecond-level similarity search for billions of vectors, natively supporting dense and sparse embeddings with hybrid search combining semantic and structured filters. As an embeddable library, it requires no standalone server and runs directly within applications. Ideal for recommendation systems, semantic search, and edge AI scenarios, Zvec delivers production-grade performance, low latency, and effortless deployment across platforms from cloud servers to edge devices.
@@ -5268,7 +5279,7 @@
 ## netease-youdao/LobsterAI
 
 > [!info]
-> ⭐ 6,246 · TypeScript · 2026-12-05T10:25:20Z  
+> ⭐ 6,249 · TypeScript · 2026-12-06T09:19:52Z  
 > [GitHub](https://github.com/netease-youdao/LobsterAI) · [Website](https://lobsterai.youdao.com)  
 > `#AI Office Assistant` `#Electron Desktop` `#Sandbox Execution` `#Task Automation` `#ai-agents` `#ai-assistants` `#automations` `#autonomous-agents-` `#browser-automation` `#computer-use` `#deepseek-harness` `#desktop-apps` `#dsh` `#llms` `#local-first` `#model-context-protocol` `#multi-agent` `#typescript` 
 > LobsterAI by NetEase Youdao is a 24/7 all-scenario AI personal assistant built on Electron+React. Its core Cowork mode executes tasks in local or Alpine sandbox environments, featuring built-in skills like Office document generation, Playwright automation, and Remotion video creation. It enables remote control via IM platforms (Telegram/Discord/DingTalk/Feishu), persistent memory, permission gating, and covers productivity scenarios including data analysis, presentation creation, and email management.
@@ -5278,7 +5289,7 @@
 ## bin456789/reinstall
 
 > [!info]
-> ⭐ 14,382 · Shell · 2026-12-05T17:44:09Z  
+> ⭐ 14,387 · Shell · 2026-12-06T07:12:08Z  
 > [GitHub](https://github.com/bin456789/reinstall)  
 > `#VPS Reinstallation` `#One-click Deployment` `#Official ISO` `#alpine` `#alpine-linux` `#boot` `#distro` `#linux` `#linux-distribution` `#liveos` `#netboot` `#netinst` `#netinstall` `#operating-systems` `#os` `#reinstall` `#shell-script` `#vps` `#windows` 
 > This script provides a one-click OS reinstall solution for VPS, supporting 19 Linux distributions and Windows official ISO cross-installation between Linux and Windows systems. It uses partition table ID to identify disks ensuring operation safety, intelligently configures static/dynamic networking for special environments like /32, pure IPv6, and IPv4/IPv6 on different NICs. Optimized for low-resource VPS with minimal memory footprint, it supports BIOS/EFI and ARM architectures, sourcing all resources directly from official mirrors in real-time without custom packages.
@@ -5337,7 +5348,7 @@
 ## TQZHR/grok2api
 
 > [!info]
-> ⭐ 704 · Python · 2026-12-04T14:36:38Z  
+> ⭐ 705 · Python · 2026-12-06T03:30:21Z  
 > [GitHub](https://github.com/TQZHR/grok2api)  
 > `#Grok AI Proxy` `#FastAPI` `#Cloudflare Workers` `#Account Pool Load Balancing` 
 > FastAPI-based proxy API for Grok AI, fully adapted to the latest web calling format. Supports streaming/non-streaming conversations, image generation/editing, and deep thinking with built-in account pool concurrency and auto load balancing. Offers Cloudflare Workers serverless deployment with D1 database and KV storage integration. Features visual admin panel, auto-registration with Turnstile solver, intelligent token status detection, and consistent behavior across local, Docker, and serverless deployments.
@@ -5347,7 +5358,7 @@
 ## Lordog/dive-into-llms
 
 > [!info]
-> ⭐ 62,031 · Jupyter Notebook · 2026-12-05T19:34:20Z  
+> ⭐ 62,076 · Jupyter Notebook · 2026-12-06T10:16:11Z  
 > [GitHub](https://github.com/Lordog/dive-into-llms)  
 > `#LLMs Hands-on Tutorial` `#AI Security & Attacks` `#Fine-tuning & Deployment` `#Knowledge Editing & Watermarking` 
 > This hands-on tutorial series, derived from Shanghai Jiao Tong University courses, offers comprehensive LLMs practical guidance. Covering fine-tuning, prompting, knowledge editing, math reasoning, model watermarking, and jailbreak attacks. Each chapter includes Jupyter notebooks and slides, supporting Huawei Ascend platform. Ideal for academic teaching, research, and industrial practice in LLM development and security.
@@ -5357,7 +5368,7 @@
 ## VectifyAI/PageIndex
 
 > [!info]
-> ⭐ 40,882 · Python · 2026-12-05T16:50:34Z  
+> ⭐ 40,885 · Python · 2026-12-06T08:37:28Z  
 > [GitHub](https://github.com/VectifyAI/PageIndex) · [Website](https://pageindex.ai)  
 > `#Reasoning-based RAG` `#Vectorless Retrieval` `#Tree Index` `#Vision Document AI` `#agentic-ai` `#agents` `#ai` `#ai-agents` `#context-engineering` `#information-retrieval` `#llm` `#rag` `#reasoning` `#retrieval` `#retrieval-augmented-generation` `#vector-database` 
 > PageIndex is a vectorless, reasoning-based RAG framework designed for professional long documents. It replaces traditional vector databases and chunking with a hierarchical tree index, enabling LLMs to perform agentic, human-like retrieval through tree search reasoning. By prioritizing relevance over similarity, it supports OCR-free vision-based workflows and MCP integration, delivering superior accuracy for domain-intensive document analysis.
@@ -5387,7 +5398,7 @@
 ## beancount/beancount
 
 > [!info]
-> ⭐ 6,285 · Python · 2026-12-05T13:35:57Z  
+> ⭐ 6,287 · Python · 2026-12-06T10:22:16Z  
 > [GitHub](https://github.com/beancount/beancount) · [Website](http://beancount.github.io/)  
 > `#Double-entry Accounting` `#Text-based Accounting` `#Domain-Specific Language` `#Programmable Finance` `#beancount` 
 > Beancount is a text-based domain-specific language for double-entry bookkeeping that codifies accounting logic into plain text files. It enables automated report generation and provides a web interface for visualization. Designed for personal finance and small business accounting, Beancount emphasizes minimalism, durability, and programmability. The current stable v3 version offers developers a flexible, scriptable financial management tool that treats accounting as code, ensuring long-term data portability and extensibility.
@@ -5397,7 +5408,7 @@
 ## chaterm/Chaterm
 
 > [!info]
-> ⭐ 3,120 · TypeScript · 2026-12-05T11:14:23Z  
+> ⭐ 3,121 · TypeScript · 2026-12-06T06:36:25Z  
 > [GitHub](https://github.com/chaterm/Chaterm) · [Website](https://chaterm.ai)  
 > `#AI Terminal Agent` `#Cloud-native Operations` `#Agent Automation` `#Natural Language CLI` `#aiagent` `#bastion` `#codex-cli` `#cursor` `#cyberark` `#devops` `#pam` `#putty` `#security` `#sre` `#ssh` `#terminal` `#vibe-coding` `#vibecoding` `#windsurf` 
 > Chaterm is an AI-native intelligent terminal agent designed as a DevOps co-pilot. It revolutionizes the command-line experience through natural language interaction, featuring a built-in expert knowledge base and autonomous agent engine capable of planning and executing complex workflows from log analysis to service rollback. It manages EC2 instances, databases, and Kubernetes clusters while offering intelligent contextual completion and real-time voice interaction on mobile devices, empowering developers with SRE-level operational capabilities.
@@ -5417,7 +5428,7 @@
 ## zhanymkanov/fastapi-best-practices
 
 > [!info]
-> ⭐ 18,378 · N/A · 2026-12-05T16:31:47Z  
+> ⭐ 18,380 · N/A · 2026-12-06T10:23:30Z  
 > [GitHub](https://github.com/zhanymkanov/fastapi-best-practices)  
 > `#FastAPI Architecture` `#Domain-Driven Design` `#Pydantic Best Practices` `#Production Standards` `#best-practices` `#fastapi` 
 > Production-tested FastAPI development conventions from a startup, offering domain-driven project structure, in-depth Pydantic usage strategies, async dependency injection optimization, and practical guidelines for database conventions and testing. Designed for medium-to-large monolithic applications, it helps teams build consistent, scalable API systems while avoiding architectural pitfalls.
@@ -5427,7 +5438,7 @@
 ## nextlevelbuilder/ui-ux-pro-max-skill
 
 > [!info]
-> ⭐ 159,311 · Python · 2026-12-05T19:35:52Z  
+> ⭐ 159,664 · Python · 2026-12-06T11:11:16Z  
 > [GitHub](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) · [Website](https://www.uupm.cc/)  
 > `#AI Design System Generation` `#Design Reasoning Engine` `#Cross-platform UI/UX` `#ai-skills` `#antigravity` `#claude` `#claude-code` `#codex` `#command-line` `#copilot` `#cursor-ai` `#html5` `#kiro` `#landing-page` `#mobile-ui` `#qoder` `#react` `#tailwindcss` `#trae` `#ui-design` `#uikit` `#windsurf-ai` 
 > UI UX Pro Max Skill is an AI-powered design intelligence tool that automatically generates professional design systems using 100 reasoning rules and 67 UI style libraries. Featuring a Python-based CLI, it analyzes project requirements and outputs customized UI/UX solutions—from hero-centric conversion patterns to soft UI evolution styles—enabling rapid creation of cohesive, production-ready design systems across web and mobile platforms while dramatically improving design efficiency, ensuring brand consistency, and reducing development iteration cycles.
@@ -5437,7 +5448,7 @@
 ## qkqpttgf/OneManager-php
 
 > [!info]
-> ⭐ 3,771 · HTML · 2026-12-04T12:45:36Z  
+> ⭐ 3,770 · HTML · 2026-12-06T07:28:29Z  
 > [GitHub](https://github.com/qkqpttgf/OneManager-php)  
 > `#Serverless Architecture` `#OneDrive Management` `#Direct Link` `#Multi-cloud Deployment` `#aliyun-fc` `#baidu-cfc` `#cfc` `#fc` `#fg` `#heroku` `#huaweicloud-fg` `#onedrive` `#onemanager` `#scf` `#serverless` `#sharepoint` `#tencent-scf` `#vercel` 
 > A serverless-based OneDrive index and manager that enables seamless deployment across Vercel, Heroku, and major Chinese cloud function platforms including Tencent SCF, Huawei FG, Alibaba FC, and Baidu CFC. The system generates direct URLs allowing end-users to upload and download files directly through Microsoft's infrastructure, minimizing server bandwidth consumption to near zero. With an intuitive web interface supporting multi-user access and directory management, it transforms OneDrive into a fully functional cloud storage portal suitable for personal file sharing, team collaboration, and static website hosting. Its PHP implementation ensures broad compatibility with various hosting environments while maintaining low operational costs.
@@ -5447,7 +5458,7 @@
 ## wusimpl/AntigravityQuotaWatcher
 
 > [!info]
-> ⭐ 2,272 · TypeScript · 2026-12-04T15:18:14Z  
+> ⭐ 2,271 · TypeScript · 2026-12-06T01:06:04Z  
 > [GitHub](https://github.com/wusimpl/AntigravityQuotaWatcher)  
 > `#VS Code Extension` `#AI Quota Monitoring` `#Antigravity AI` 
 > AntigravityQuotaWatcher is a VS Code extension that provides real-time quota monitoring for Antigravity AI platform users. It automatically detects service ports and authentication credentials, displays remaining quotas for various AI models in the status bar, and offers smart alerts when quotas are low. The built-in Dashboard panel provides quota overview, connection status, and weekly limit testing features, helping developers effectively manage AI resources and prevent development interruptions.
@@ -5457,7 +5468,7 @@
 ## adryfish/fingerprint-chromium
 
 > [!info]
-> ⭐ 3,352 · N/A · 2026-12-05T05:52:32Z  
+> ⭐ 3,354 · N/A · 2026-12-06T08:59:46Z  
 > [GitHub](https://github.com/adryfish/fingerprint-chromium)  
 > `#Anti-fingerprint Browser` `#Ungoogled Chromium` `#Browser Fingerprinting` `#Privacy Browsing` `#anti-bot` `#anti-detection` `#browser` `#chrome` `#chromium` `#fingerprint` `#privacy` `#scraping` 
 > This is an open-source privacy browser based on Ungoogled Chromium, specifically engineered to resist browser fingerprinting. The project offers pre-compiled binaries for Chromium versions 138 through 144, supporting Windows, Linux, and macOS. By deeply removing Google services and enhancing anti-fingerprinting protections, it effectively prevents fingerprint collection while maintaining Chromium's core functionality. Perfect for anonymous browsing and multi-account management requiring strong privacy controls.
@@ -5467,7 +5478,7 @@
 ## HKUDS/LightRAG
 
 > [!info]
-> ⭐ 41,038 · Python · 2026-12-05T18:19:55Z  
+> ⭐ 41,044 · Python · 2026-12-06T08:30:32Z  
 > [GitHub](https://github.com/HKUDS/LightRAG) · [Website](https://arxiv.org/abs/2410.05779)  
 > `#Retrieval-Augmented Generation` `#Knowledge Graph` `#High Performance` `#Large-Scale Data Processing` `#docling` `#genai` `#gpt` `#graphrag` `#knowledge-graph` `#large-language-models` `#llm` `#mineru` `#rag` `#ragas` `#retrieval-augmented-generation` 
 > LightRAG is a retrieval-augmented generation framework from HKUST, emphasizing simplicity and speed. It simplifies RAG implementation while significantly improving retrieval and generation performance through innovative architecture. Recent updates integrate RAGAS for evaluation and Langfuse for tracing, support efficient large-scale dataset processing, and enhance knowledge graph extraction capabilities. Designed for AI applications requiring rapid deployment of high-quality RAG systems with production-ready observability and scalability.
@@ -5477,7 +5488,7 @@
 ## datawhalechina/hello-agents
 
 > [!info]
-> ⭐ 88,776 · Python · 2026-12-05T17:20:02Z  
+> ⭐ 88,820 · Python · 2026-12-06T11:18:24Z  
 > [GitHub](https://github.com/datawhalechina/hello-agents) · [Website](https://hello-agents.datawhale.cc)  
 > `#AI Native Agents` `#Multi-Agent Systems` `#Agent Framework Development` `#LLM Training` `#agent` `#llm` `#rag` `#tutorial` 
 > Datawhale's 'Hello-Agents' delivers a comprehensive, hands-on tutorial for building AI Native Agents from first principles, filling the gap in systematic Agent development resources. The curriculum spans core architectures, classic paradigms (ReAct, Plan-and-Solve, Reflection), low-code platforms (Coze/Dify), mainstream frameworks (AutoGen/LangGraph), self-developed HelloAgents framework, model training (SFT/GRPO), and production-ready projects like intelligent travel assistants. Designed to transform LLM users into proficient Agent system architects through practical implementation.
@@ -5487,7 +5498,7 @@
 ## Anionex/banana-slides
 
 > [!info]
-> ⭐ 16,149 · Python · 2026-12-05T15:59:16Z  
+> ⭐ 16,150 · Python · 2026-12-06T09:27:59Z  
 > [GitHub](https://github.com/Anionex/banana-slides) · [Website](https://bananaslides.online)  
 > `#AI PPT Generation` `#nano banana pro` `#Vibe PPT` `#Natural Language Interaction` `#ai-ppt-maker` `#ai-slide-builder` `#ai-slides` `#editable-pptx` `#llm` `#nanobananapro` `#ppt` `#ppt-generator` `#slides` `#text2image` 
 > An AI-native PPT generator built on nano banana pro, pioneering the 'Vibe PPT' concept. It enables creation via natural language prompts, outlines, or page descriptions, with intelligent material parsing and custom template support. Features vocal modification, one-click editable PPTX/PDF export, breaking traditional tools' homogeneity. Ideal for business proposals, educational content, and student projects, democratizing professional presentation design.
@@ -5507,7 +5518,7 @@
 ## Lake1059/FFmpegFreeUI
 
 > [!info]
-> ⭐ 8,594 · Visual Basic .NET · 2026-12-05T15:49:45Z  
+> ⭐ 8,594 · Visual Basic .NET · 2026-12-06T10:20:18Z  
 > [GitHub](https://github.com/Lake1059/FFmpegFreeUI) · [Website](https://ffmpegfreeui.top)  
 > `#.NET WinForm` `#FFmpeg GUI` `#Batch Encoding` `#Transparent Parameters` `#audio` `#audio-processing` `#ffmpeg` `#ffmpeg-gui` `#ffmpeg-windows` `#media-converter` `#video` `#video-processing` 
 > 3FUI is a professional interactive shell for FFmpeg on Windows, developed with .NET 10 and WinForm. It integrates 40+ video encoders (including hardware acceleration), 20+ audio and 10+ image encoders, supporting deep custom parameters and unlimited batch processing. Designed for professionals seeking transparent control and high-quality output, it features a clean dark-mode interface, is ad-free and completely free. Users must provide their own FFmpeg binary for optimal performance.
@@ -5536,7 +5547,7 @@
 ## danielmiessler/LifeOS
 
 > [!info]
-> ⭐ 20,776 · TypeScript · 2026-12-05T18:19:39Z  
+> ⭐ 20,792 · TypeScript · 2026-12-06T11:14:58Z  
 > [GitHub](https://github.com/danielmiessler/LifeOS) · [Website](https://ourlifeos.ai)  
 > `#AI Agents` `#Claude` `#Life Operating System` `#ai` `#ai-harness` `#augmentation` `#coding` `#humans` `#intent-engineering` `#lifeos` `#personal-ai` `#productivity` 
 > danielmiessler/LifeOS (Personal_AI_Infrastructure/PAI) is an open-source agentic AI infrastructure functioning as a Life Operating System. It builds a personalized Digital Assistant powered by Claude that deeply captures user Telos, goals, knowledge, and preferences. Key features include text/Markdown filesystem as context (no RAG), a custom 7-phase Algorithm for current-to-ideal state progression, Pulse dashboard, skills system, and self-improvement loops. Built with TypeScript and Bun on Claude Code, it prioritizes humans and context scaffolding for personal productivity, goal achievement, and holistic life optimization.
@@ -5546,7 +5557,7 @@
 ## MiroMindAI/MiroFlow
 
 > [!info]
-> ⭐ 3,163 · Python · 2026-12-05T06:30:45Z  
+> ⭐ 3,164 · Python · 2026-12-06T10:45:07Z  
 > [GitHub](https://github.com/MiroMindAI/MiroFlow) · [Website](https://miromindai.github.io/MiroFlow/)  
 > `#AI Large Model` `#AI 智能体` `#Automation Tool` `#agent-framework` `#agents` `#browsecomp` `#claude` `#deep-research` `#futurex` `#gaia` `#gpt-5` `#hle` `#research-agent` `#xbench` 
 > MiroFlow is a performance-first open-source AI agent framework that enhances any LLM's capabilities across 9+ benchmarks. It enables one-line model switching between GPT-5, Claude, Kimi, and others via YAML config, optimizing performance through smart rollback, iterative reasoning, and tool orchestration. Features include a FastAPI+React Web UI, code-free skill system, and multi-agent graph workflows, ideal for model evaluation, agent development, and production deployment with fully reproducible results.
@@ -5556,7 +5567,7 @@
 ## firecrawl/open-lovable
 
 > [!info]
-> ⭐ 29,005 · TypeScript · 2026-12-05T18:39:47Z  
+> ⭐ 29,006 · TypeScript · 2026-12-06T08:09:48Z  
 > [GitHub](https://github.com/firecrawl/open-lovable)  
 > `#AI coding` `#React app generation` `#website cloning` `#LLM integration` 
 > Open Lovable is an open-source AI-powered React app generator by the Firecrawl team. It enables instant cloning and modernization of any website into React applications through conversational AI interaction. The project integrates Firecrawl for web scraping, multiple LLM providers (OpenAI/Anthropic/Gemini/Groq), and sandbox environments (Vercel/E2B) to transform URLs into runnable code within seconds, supporting rapid prototyping and website migration with real-time preview capabilities.
@@ -5566,7 +5577,7 @@
 ## microsoft/Web-Dev-For-Beginners
 
 > [!info]
-> ⭐ 97,234 · JavaScript · 2026-12-05T16:21:16Z  
+> ⭐ 97,242 · JavaScript · 2026-12-06T10:01:12Z  
 > [GitHub](https://github.com/microsoft/Web-Dev-For-Beginners)  
 > `#Frontend Development` `#Project-Based Learning` `#Microsoft Open Source` `#css` `#curriculum` `#education` `#html` `#javascript` `#learning` `#microsoft-for-beginners` `#tutorials` 
 > Microsoft's official 12-week web development curriculum designed for absolute beginners, featuring 24 comprehensive lessons covering HTML, CSS, and JavaScript fundamentals. Employs project-based learning methodology through practical projects including terrariums, browser extensions, and space games. Features automated multi-language translation support for 40+ languages via GitHub Actions. Open-source and community-driven with quizzes, discussions, and assignments. Perfect for aspiring developers, educators, and self-learners seeking structured, hands-on web development training.
@@ -5586,7 +5597,7 @@
 ## usestrix/strix
 
 > [!info]
-> ⭐ 79,240 · Python · 2026-12-05T19:31:53Z  
+> ⭐ 79,307 · Python · 2026-12-06T11:17:32Z  
 > [GitHub](https://github.com/usestrix/strix) · [Website](https://strix.ai)  
 > `#AI Security Agent` `#Dynamic Vulnerability Scanning` `#Autofix` `#DevSecOps` `#agents` `#ai-hacking` `#ai-penetration-testing` `#ai-pentesting` `#ai-security` `#artificial-intelligence` `#bug-bounty` `#code-quality` `#ctf-tools` `#cybersecurity` `#cybersecurity-tools` `#ethical-hacking` `#hacking` `#llm-security` `#offensive-security` `#penetration-testing` `#pentesting-tools` `#red-teaming` `#security` `#security-automation` 
 > Strix is an open-source AI-powered security agent that simulates real hackers to dynamically discover and validate application vulnerabilities. Key features include: collaborative agent teams for efficient scanning, real PoC generation eliminating false positives, one-click autofix capabilities, and seamless CI/CD integration. Ideal for rapid penetration testing, bug bounty automation, and application security testing, dramatically accelerating security remediation.
@@ -5616,7 +5627,7 @@
 ## KonghaYao/cn-font-split
 
 > [!info]
-> ⭐ 1,272 · Rust · 2026-12-05T15:03:19Z  
+> ⭐ 1,273 · Rust · 2026-12-06T01:06:00Z  
 > [GitHub](https://github.com/KonghaYao/cn-font-split) · [Website](https://chinese-font.netlify.app/)  
 > `#Rust Font Processing` `#Web Font Optimization` `#Font Subsetting` `#Frontend Build Tool` `#browser` `#bun` `#cjk` `#cjk-font` `#converter` `#deno` `#font` `#font-subset` `#font-subsetter` `#multithreading` `#nodejs` `#opentype-fonts` `#otf` `#performance` `#ttf` `#wasm` `#webworker` `#woff2` 
 > cn-font-split is a revolutionary font subsetting engine designed for web font optimization, particularly for massive CJK character sets. Built with Rust and WebAssembly, it enables fine-grained character-level splitting with multi-threaded processing, achieving 50ms latency for 2MB fonts. Supporting OTF/TTF/WOFF2 formats, variable fonts, and complex glyph rendering via Harfbuzz integration, it delivers consistent outputs across browsers, Node.js, Deno, Bun, and native platforms. The tool integrates seamlessly with Vite, Webpack, and other frontend toolchains, eliminating render-blocking font loading while reducing bundle sizes by up to 90% and supporting 95+ OpenType features.
@@ -5626,7 +5637,7 @@
 ## AutoHotkey/AutoHotkey
 
 > [!info]
-> ⭐ 13,601 · C++ · 2026-12-05T17:18:26Z  
+> ⭐ 13,603 · C++ · 2026-12-06T07:46:45Z  
 > [GitHub](https://github.com/AutoHotkey/AutoHotkey) · [Website](https://autohotkey.com/)  
 > `#Scripting Language` `#Windows Automation` `#Hotkey Macros` `#autohotkey` `#automation` `#c-plus-plus` `#hotkeys` `#scripting` `#scripting-language` `#windows` 
 > AutoHotkey is a powerful open-source automation scripting tool for Windows, specializing in macro creation and repetitive task automation. It features a custom scripting language with robust hotkey definition capabilities, enabling keyboard shortcut remapping, automated operations, and GUI scripting. Developed in C++, it supports compilation via Visual Studio and VS Code, with Unicode/ANSI compatibility. The actively maintained v2 branch coexists with community-supported v1, supporting Windows XP through 11. It's an essential utility for enhancing productivity through automation.
@@ -5636,7 +5647,7 @@
 ## microsoft/agent-lightning
 
 > [!info]
-> ⭐ 19,031 · Python · 2026-12-05T15:32:38Z  
+> ⭐ 19,033 · Python · 2026-12-06T08:57:34Z  
 > [GitHub](https://github.com/microsoft/agent-lightning) · [Website](https://microsoft.github.io/agent-lightning/)  
 > `#AI Agent Training` `#Reinforcement Learning` `#Zero-Code Optimization` `#Multi-Agent Systems` `#agent` `#agentic-ai` `#llm` `#mlops` `#reinforcement-learning` 
 > Agent Lightning is Microsoft's open-source AI agent training framework that optimizes agents with minimal code changes. It supports any agent framework including LangChain, AutoGen, CrewAI, or even raw Python OpenAI code. The framework employs reinforcement learning, automatic prompt optimization, and supervised fine-tuning to selectively enhance individual or multiple agents within multi-agent systems. Its key innovation lies in framework-agnostic compatibility and zero-code optimization, enabling developers to rapidly improve agent performance without rebuilding existing implementations.
@@ -5656,7 +5667,7 @@
 ## MewPurPur/GodSVG
 
 > [!info]
-> ⭐ 2,821 · GDScript · 2026-12-05T02:47:06Z  
+> ⭐ 2,820 · GDScript · 2026-12-06T01:27:43Z  
 > [GitHub](https://github.com/MewPurPur/GodSVG) · [Website](https://godsvg.com)  
 > `#SVG Editor` `#Structured Editing` `#Code-Driven` `#Vector Graphics Optimization` `#blue-fox` `#gdscript` `#godot` `#godot-engine` `#godotengine` `#multi-platform` `#open-source` `#svg` `#svg-editor` `#svg-parser` `#thorvg` `#vector-graphics` 
 > GodSVG is a structured SVG editor that fundamentally differs from traditional tools by directly manipulating SVG source code without metadata overhead. It enables real-time bidirectional sync between visual editing and code view, producing clean, precise, and highly optimized vector files. Designed for designers and developers requiring pixel-perfect control, it runs on desktop and web platforms in late alpha stage.
@@ -5686,7 +5697,7 @@
 ## lintsinghua/DeepAudit
 
 > [!info]
-> ⭐ 7,400 · Python · 2026-12-05T16:15:13Z  
+> ⭐ 7,402 · Python · 2026-12-06T03:23:41Z  
 > [GitHub](https://github.com/lintsinghua/DeepAudit)  
 > `#Multi-Agent Auditing` `#AI Vulnerability Discovery` `#Automated PoC Validation` `#Code Security` `#ai` `#bug-detection` `#code-audit` `#code-quality` `#code-review` `#developer-tools` `#devsecops` `#google-gemini` `#llm` `#react` `#sast` `#security-scanner` `#supabase` `#typescript` `#vite` `#vulnerability-scanner` `#xai` 
 > DeepAudit is China's first open-source AI multi-agent code auditing system that democratizes vulnerability discovery through autonomous collaborative auditing and automated sandbox PoC validation. Supporting Ollama private deployment with one-click operation and visual reporting, it has discovered 49 CVEs in production. Ideal for enterprise security self-checks, open-source project auditing, and security research.
@@ -5696,7 +5707,7 @@
 ## chrisvel/tududi
 
 > [!info]
-> ⭐ 3,603 · JavaScript · 2026-12-05T11:26:02Z  
+> ⭐ 3,603 · JavaScript · 2026-12-06T09:03:12Z  
 > [GitHub](https://github.com/chrisvel/tududi) · [Website](https://tududi.com/)  
 > `#Self-hosted task management` `#Smart recurring tasks` `#Telegram integration` `#expressjs` `#get-things-done` `#gtd` `#gtd-applications` `#gtd-management` `#nodejs` `#project-management` `#react` `#reactjs` `#task-management` `#todo` 
 > tududi is a self-hosted task management tool that merges personal simplicity with professional project organization. Its core features include an intelligent recurring task system with multiple patterns and completion-based triggers, seamless Telegram integration, and a hierarchical structure (Areas > Projects > Tasks > Subtasks). Designed for privacy-conscious individuals and teams, it offers 24-language support, OpenAPI documentation, and responsive design for full data control and productivity across devices.
@@ -5706,7 +5717,7 @@
 ## m1k1o/neko
 
 > [!info]
-> ⭐ 22,764 · Go · 2026-12-05T14:44:47Z  
+> ⭐ 22,769 · Go · 2026-12-06T06:15:29Z  
 > [GitHub](https://github.com/m1k1o/neko) · [Website](https://neko.m1k1o.net/)  
 > `#WebRTC` `#Docker` `#Virtual Browser` `#Self-hosted` `#docker` `#golang` `#media-streaming` `#remote-control` `#remote-desktop` `#self-hosted` `#virtual-browser` `#vue` `#webrtc` 
 > Neko is a self-hosted virtual browser running in Docker, streaming desktop via WebRTC. It offers a secure, isolated browsing environment with multi-user access, ideal for privacy protection, team collaboration, and social entertainment (e.g., watch parties). Designed to overcome instability of traditional sharing tools like Discord, it provides a stable, low-latency solution for remote interaction.
@@ -5726,7 +5737,7 @@
 ## mountain-loop/yaak
 
 > [!info]
-> ⭐ 19,596 · Rust · 2026-12-05T16:47:33Z  
+> ⭐ 19,599 · Rust · 2026-12-06T10:12:46Z  
 > [GitHub](https://github.com/mountain-loop/yaak) · [Website](https://yaak.app)  
 > `#API Client` `#Tauri` `#Multi-protocol` `#Privacy-first` `#bruno-alternative` `#graphql` `#grpc` `#http` `#http-client` `#insomnia-alternative` `#postman-alternative` `#sse` `#tauri` `#websocket` 
 > Yaak is a privacy-first cross-platform desktop API client supporting REST, GraphQL, WebSocket, SSE, and gRPC protocols. Built on Tauri framework with Rust backend and React frontend, it delivers high-performance API debugging experience. Community-funded through license purchases, it offers intuitive interface for developers to organize, test, and manage APIs efficiently.
@@ -5746,7 +5757,7 @@
 ## google-gemini/computer-use-preview
 
 > [!info]
-> ⭐ 3,318 · Python · 2026-12-05T18:58:44Z  
+> ⭐ 3,322 · Python · 2026-12-06T08:43:39Z  
 > [GitHub](https://github.com/google-gemini/computer-use-preview)  
 > `#Gemini 2.5` `#Browser Automation` `#Playwright` `#Natural Language Control` 
 > The Google Gemini Computer Use Preview is a browser automation agent powered by the Gemini 2.5 model. It translates natural language instructions into executable browser actions like searching and form filling. The tool leverages Playwright for local browser control and supports cloud deployment via Vertex AI and Browserbase. Accessed through a Python CLI, it demonstrates Gemini's 'computer use' capability, enabling developers to automate web interactions, testing, and intelligent browsing tasks through simple text commands.
@@ -5755,7 +5766,7 @@
 ## OpenCut-app/OpenCut
 
 > [!info]
-> ⭐ 99,919 · TypeScript · 2026-12-05T19:30:49Z  
+> ⭐ 99,950 · TypeScript · 2026-12-06T09:09:57Z  
 > [GitHub](https://github.com/OpenCut-app/OpenCut) · [Website](https://opencut.app)  
 > `#Open-source video editing` `#Web video editor` `#Next.js` `#Privacy-first` `#editor` `#oss` `#videoeditor` 
 > OpenCut is a free, open-source alternative to CapCut that provides comprehensive video editing capabilities for web, desktop, and mobile platforms. Built on Next.js and React with Zustand state management, it delivers timeline-based multi-track editing with real-time preview. The project emphasizes privacy by processing videos entirely on-device, eliminating subscriptions and watermarks. Leveraging TypeScript, Bun, and Docker, OpenCut offers a streamlined development experience and a robust, privacy-first substitute for commercial video editing solutions.
@@ -5775,7 +5786,7 @@
 ## PDFMathTranslate/PDFMathTranslate
 
 > [!info]
-> ⭐ 38,866 · Python · 2026-12-05T19:14:45Z  
+> ⭐ 38,866 · Python · 2026-12-06T03:09:11Z  
 > [GitHub](https://github.com/PDFMathTranslate/PDFMathTranslate) · [Website](https://pdf2zh.com)  
 > `#Scientific PDF Translation` `#Layout Preservation` `#Multi-engine Integration` `#chinese` `#document` `#edit` `#english` `#japanese` `#korean` `#latex` `#math` `#mcp` `#modify` `#obsidian` `#openai` `#pdf` `#pdf2zh` `#python` `#russian` `#translate` `#translation` `#zotero` 
 > PDFMathTranslate is a specialized PDF translation tool for scientific documents that preserves original layouts with high fidelity. It accurately handles complex elements including formulas, charts, tables of contents, and annotations. The tool integrates multiple translation backends such as Google, DeepL, Ollama, and OpenAI, offering flexible deployment via CLI, GUI, Docker, and Zotero plugins. Designed for academic research and paper reading, it supports multilingual translation while maintaining the professional quality and readability of scholarly documents.
@@ -5785,7 +5796,7 @@
 ## ebertti/awesome-telegram
 
 > [!info]
-> ⭐ 6,315 · N/A · 2026-12-05T14:12:34Z  
+> ⭐ 6,317 · N/A · 2026-12-06T08:55:32Z  
 > [GitHub](https://github.com/ebertti/awesome-telegram) · [Website](https://telegram.me/awesometelegram)  
 > `#Telegram Bots` `#Telegram Development` `#Telegram Community Management` `#awesome-list` `#telegram` 
 > A curated repository aggregating premium Telegram resources including bots, groups, channels, and development libraries. Features diverse applications spanning news delivery, community moderation, financial tracking, speech translation, and PDF processing. Provides a comprehensive ecosystem index for both end-users seeking utility services and developers exploring bot development opportunities on the Telegram platform, serving as a central discovery hub.
@@ -5795,7 +5806,7 @@
 ## hiyouga/LlamaFactory
 
 > [!info]
-> ⭐ 76,413 · Python · 2026-12-05T18:21:35Z  
+> ⭐ 76,417 · Python · 2026-12-06T09:40:48Z  
 > [GitHub](https://github.com/hiyouga/LlamaFactory) · [Website](https://llamafactory.readthedocs.io)  
 > `#LLM/VLM Fine-tuning` `#Zero-code AI Training` `#Parameter-Efficient Fine-tuning` `#agent` `#ai` `#deepseek` `#fine-tuning` `#gemma` `#gpt` `#instruction-tuning` `#large-language-models` `#llama` `#llama3` `#llm` `#lora` `#moe` `#nlp` `#peft` `#qlora` `#quantization` `#qwen` `#rlhf` `#transformers` 
 > LlamaFactory is a unified framework for efficient fine-tuning of 100+ large language and vision-language models. It offers zero-code CLI and Gradio-powered Web UI, dramatically lowering the barrier to model customization. Published at ACL 2024 and adopted by industry leaders including Amazon, NVIDIA, and Aliyun, it supports both cloud deployment and local training. The framework integrates advanced parameter-efficient techniques like LoRA and QLoRA, making it a widely-used solution for streamlined model adaptation in academic and industrial settings.
@@ -5805,7 +5816,7 @@
 ## dataease/SQLBot
 
 > [!info]
-> ⭐ 7,272 · JavaScript · 2026-12-05T18:47:32Z  
+> ⭐ 7,286 · JavaScript · 2026-12-06T11:14:14Z  
 > [GitHub](https://github.com/dataease/SQLBot) · [Website](https://sqlbot.org/)  
 > `#LLM` `#RAG` `#Text-to-SQL` `#ChatBI` `#chatbi` `#deepseek` `#llm` `#nl2sql` `#rag` `#sqlbot` `#text-to-sql` `#text2sql` 
 > SQLBot is an LLM-powered intelligent data query system leveraging RAG for accurate Text-to-SQL conversion. It enables conversational data analysis (ChatBI) with out-of-the-box deployment, featuring workspace isolation and fine-grained access control. The system continuously improves through custom terminology and SQL examples, offering flexible integration via Web embedding and MCP calls to rapidly empower business applications with natural language query capabilities.
@@ -5815,7 +5826,7 @@
 ## exa-labs/exa-mcp-server
 
 > [!info]
-> ⭐ 5,300 · TypeScript · 2026-12-05T19:21:19Z  
+> ⭐ 5,302 · TypeScript · 2026-12-06T11:18:29Z  
 > [GitHub](https://github.com/exa-labs/exa-mcp-server) · [Website](https://exa.ai/docs/reference/exa-mcp)  
 > `#MCP Server` `#Web Search` `#AI Integration` `#code-search` `#codesearch` `#crawling` `#mcp` `#mcp-server` `#model-context-protocol` `#web-search` `#websearch` 
 > The Exa MCP Server is a Model Context Protocol service by Exa Labs that equips AI assistants with advanced web search, code retrieval, and company research capabilities. It seamlessly integrates Exa's intelligent search technology into popular development environments like Cursor, VS Code, and Claude through standardized interfaces. Developers can easily connect via API key to enable AI assistants with real-time web information access and deep content crawling, dramatically enhancing context awareness and data retrieval for intelligent coding assistants.
@@ -5825,7 +5836,7 @@
 ## dmester/jdenticon
 
 > [!info]
-> ⭐ 1,758 · JavaScript · 2026-12-04T16:55:20Z  
+> ⭐ 1,759 · JavaScript · 2026-12-06T07:29:26Z  
 > [GitHub](https://github.com/dmester/jdenticon) · [Website](https://jdenticon.com)  
 > `#JavaScript` `#Identicon` `#SVG` `#Avatar Generation` `#avatar` `#identicon` `#identicons` `#javascript` `#jdenticon` 
 > Jdenticon is a lightweight JavaScript library for generating highly recognizable identicon avatars. Supporting both SVG and Canvas rendering, it runs in browsers and Node.js. Using deterministic hash algorithms, identical inputs always produce consistent visual icons, making it perfect for user avatar placeholders. With minimal bundle size, zero dependencies, and official integrations for React, Angular, and other frameworks, it's an ideal solution for user identification systems.
@@ -5845,7 +5856,7 @@
 ## NEKOparapa/AiNiee
 
 > [!info]
-> ⭐ 6,578 · Python · 2026-12-05T15:42:01Z  
+> ⭐ 6,582 · Python · 2026-12-06T11:15:31Z  
 > [GitHub](https://github.com/NEKOparapa/AiNiee)  
 > `#AI Translation` `#Game Localization` `#Long-text Processing` `#Multi-format Support` `#ai-translator` `#audio-transcription` `#document-translation` `#epub-translator` `#game-translation` `#image-translation` `#manga-translator` `#novel-translator` `#pdf-translator` `#subtitle-translator` `#video-translations` 
 > AiNiee is an AI-powered translation tool specialized in complex long-text translation across games, ebooks, documents, and subtitles. It employs chain-of-thought translation, contextual association, and AI glossary to overcome long-text limitations. With deep integration of game extraction tools like Mtool and Renpy, it offers terminology extraction and AI polishing features for efficient, high-quality multilingual translation.
@@ -5855,7 +5866,7 @@
 ## PicoTrex/Awesome-Nano-Banana-images
 
 > [!info]
-> ⭐ 24,173 · N/A · 2026-12-05T15:49:08Z  
+> ⭐ 24,176 · N/A · 2026-12-06T10:39:21Z  
 > [GitHub](https://github.com/PicoTrex/Awesome-Nano-Banana-images) · [Website](https://picotrex.github.io/Awesome-Nano-Banana-images/)  
 > `#Nano Banana Model` `#Identity Consistency Dataset` `#Multimodal Image Generation` `#Prompt Engineering Examples` `#awesome` `#gemini-2-5-flash-image` `#nano-banana` 
 > This repository showcases Nano Banana model's creative image generation capabilities, powered by Gemini-2.5-flash-image. It curates 30+ cross-domain applications from artistic creation to design workflows. The key contribution is the open-sourced Nano-consistent-150K dataset, which enforces character identity consistency through 35+ editing variations per subject, enabling interleaved data construction for image generation and unified model development.
@@ -5865,7 +5876,7 @@
 ## Termix-SSH/Termix
 
 > [!info]
-> ⭐ 16,196 · TypeScript · 2026-12-05T19:35:35Z  
+> ⭐ 16,200 · TypeScript · 2026-12-06T08:46:07Z  
 > [GitHub](https://github.com/Termix-SSH/Termix) · [Website](https://termix.site/)  
 > `#Web SSH Terminal` `#Self-hosted Platform` `#DevOps` `#docker` `#homelab` `#plugins` `#rdp` `#remote-desktop` `#self-hosted` `#server-management` `#sftp` `#ssh` `#terminal` `#termix` `#vnc` 
 > Termix is an open-source, self-hosted web platform for comprehensive server infrastructure management. It provides a full-featured SSH terminal with split-screen and tab support, automated SSH tunneling with health monitoring, and a remote file manager with sudo privileges. The platform integrates Docker container management, real-time server monitoring (CPU/memory/disk/network/firewall), and RBAC-based team collaboration. Built with React and Tailwind CSS, it features OIDC/2FA authentication, encrypted SQLite storage, and automatic SSL setup, serving as a free, all-in-one alternative to commercial solutions like Termius.
@@ -5885,7 +5896,7 @@
 ## Gar-b-age/CookLikeHOC
 
 > [!info]
-> ⭐ 24,932 · JavaScript · 2026-12-05T15:06:56Z  
+> ⭐ 24,934 · JavaScript · 2026-12-06T09:21:12Z  
 > [GitHub](https://github.com/Gar-b-age/CookLikeHOC) · [Website](https://cooklikehoc.soilzhu.su)  
 > `#Chinese Cuisine Standardization` `#Open Source Recipes` `#Docker Deployment` `#AI Illustration` 
 > This repository open-sources standardized recipes from Laoxiangji, compiled from their traceability reports to provide replicable home cooking guides. Technical highlights include Docker containerization, AI-generated hand-drawn illustrations, and a web interface. It democratizes Chinese restaurant-standardized cooking methods for home cooks and culinary tech enthusiasts.
@@ -5895,7 +5906,7 @@
 ## glitternetwork/pinme
 
 > [!info]
-> ⭐ 3,762 · TypeScript · 2026-12-04T16:46:13Z  
+> ⭐ 3,762 · TypeScript · 2026-12-06T09:21:45Z  
 > [GitHub](https://github.com/glitternetwork/pinme) · [Website](https://pinme.eth.limo)  
 > `#Frontend Deployment` `#Decentralized Hosting` `#Zero-Configuration` `#AI Integration` `#ai-tools` `#claude-code-skill` `#claude-skills` `#deployment` `#deployment-tools` `#frontend` `#frontend-deployment` `#hosting` `#serverless` `#skills` `#static-site` `#static-site-deploy` `#static-site-hosting` `#web-hosting` `#zero-configuration` 
 > PinMe is a zero-config static frontend deployment tool that publishes sites to decentralized networks with a single command. It eliminates server management, automatically handling availability and persistence while providing verifiable content to prevent tampering. With deep AI workflow integration supporting Claude Code, it offers a frictionless publishing experience for developers and AI agents, compatible with React/Vue/Next.js frameworks.
@@ -5935,7 +5946,7 @@
 ## google-gemini/gemini-fullstack-langgraph-quickstart
 
 > [!info]
-> ⭐ 18,404 · Jupyter Notebook · 2026-12-05T18:15:49Z  
+> ⭐ 18,405 · Jupyter Notebook · 2026-12-06T10:45:53Z  
 > [GitHub](https://github.com/google-gemini/gemini-fullstack-langgraph-quickstart) · [Website](https://ai.google.dev/gemini-api/docs/google-search)  
 > `#Gemini 2.5` `#LangGraph` `#Research Agent` `#Fullstack AI` `#gemini` `#gemini-api` 
 > Fullstack research agent quickstart template integrating React frontend with LangGraph backend, powered by Gemini 2.5. The agent implements reflective reasoning to dynamically generate search queries, perform web research via Google Search API, identify knowledge gaps, and iteratively refine its approach until producing comprehensive, cited answers. Includes hot-reloading development workflow and CLI example, serving as a production-ready reference for building sophisticated research-augmented conversational AI systems.
@@ -5955,7 +5966,7 @@
 ## microsoft/AI-Red-Teaming-Playground-Labs
 
 > [!info]
-> ⭐ 2,372 · TypeScript · 2026-12-05T12:18:57Z  
+> ⭐ 2,373 · TypeScript · 2026-12-05T23:55:15Z  
 > [GitHub](https://github.com/microsoft/AI-Red-Teaming-Playground-Labs)  
 > `#AI Red Teaming` `#Prompt Injection` `#Adversarial Machine Learning` `#PyRIT` `#ai-red-team` `#ai-red-teaming` `#prompt-injection` 
 > Microsoft AI Red Teaming Playground Labs delivers hands-on training for systematically assessing AI system vulnerabilities. Originating from Black Hat USA 2024, this repository provides practical challenges including credential exfiltration, metaprompt extraction, and multi-turn Crescendo attacks. Built on Chat Copilot infrastructure, it integrates PyRIT automation framework to script adversarial testing workflows. The labs cover novel attack vectors beyond traditional security, incorporating adversarial machine learning and Responsible AI failures. Designed for security professionals, it offers a complete skill development path with Jupyter notebooks and Microsoft Learn video tutorials.
@@ -5965,7 +5976,7 @@
 ## zijie0/HumanSystemOptimization
 
 > [!info]
-> ⭐ 21,935 · N/A · 2026-12-05T11:46:55Z  
+> ⭐ 21,936 · N/A · 2026-12-06T09:03:13Z  
 > [GitHub](https://github.com/zijie0/HumanSystemOptimization)  
 > `#Human system optimization` `#Neuroscience` `#Circadian rhythm` `#Intermittent fasting` 
 > This repository presents a systematic human system optimization framework based on peer-reviewed neuroscience research from Stanford Professor Andrew Huberman. It provides evidence-based, zero-cost interventions to optimize sleep, metabolism, and cognitive performance by treating the human body as a tunable system. Key methodologies include circadian rhythm regulation through light exposure, intermittent fasting for cellular autophagy, precision exercise timing, and targeted nutrition. The guide aims to extend healthspan and enhance daily performance through scientifically-validated practices rather than commercialized wellness trends.
@@ -5975,7 +5986,7 @@
 ## anomalyco/opencode
 
 > [!info]
-> ⭐ 231,233 · TypeScript · 2026-12-05T19:16:01Z  
+> ⭐ 231,325 · TypeScript · 2026-12-06T11:16:52Z  
 > [GitHub](https://github.com/anomalyco/opencode) · [Website](https://opencode.ai)  
 > `#AI Coding Agent` `#Open Source Development` `#Cross-platform` 
 > OpenCode is an open-source AI coding agent that delivers intelligent programming assistance through both terminal and desktop interfaces. It provides comprehensive multi-platform support for macOS, Windows, and Linux, with diverse installation options including npm, Homebrew, Scoop, Chocolatey, pacman, and direct shell scripts. The project maintains an active Discord community for real-time collaboration, offers beta desktop applications for enhanced user experience, ensures continuous updates, and respects XDG Base Directory Specification for flexible installation paths, providing developers with cutting-edge AI-powered coding capabilities across all development environments while maintaining high accessibility standards.
@@ -5995,7 +6006,7 @@
 ## henrygd/beszel
 
 > [!info]
-> ⭐ 27,892 · Go · 2026-12-05T17:30:09Z  
+> ⭐ 27,904 · Go · 2026-12-06T11:01:07Z  
 > [GitHub](https://github.com/henrygd/beszel) · [Website](https://beszel.dev)  
 > `#Server Monitoring` `#Docker Monitoring` `#Lightweight` `#PocketBase` `#homelab` `#monitoring` `#self-hosted` 
 > Beszel is a lightweight server monitoring platform built on PocketBase using a hub-agent architecture. It tracks Docker container metrics, historical data, and configurable alerts while supporting multi-user management, OAuth authentication, and automatic backups. With significantly lower resource consumption than leading solutions and an intuitive web interface, it's ideal for individuals and small teams monitoring physical servers, VMs, and containerized environments.
@@ -6005,7 +6016,7 @@
 ## The-Pocket/PocketFlow-Tutorial-Codebase-Knowledge
 
 > [!info]
-> ⭐ 12,786 · Python · 2026-12-05T16:18:58Z  
+> ⭐ 12,785 · Python · 2026-12-06T00:00:35Z  
 > [GitHub](https://github.com/The-Pocket/PocketFlow-Tutorial-Codebase-Knowledge) · [Website](https://code2tutorial.com/ )  
 > `#Pocket Flow` `#Codebase Intelligence` `#Automated Tutorial Generation` `#Knowledge Graph` `#coding` `#large-language-model` `#large-language-models` `#llm` `#llm-agent` `#llm-agents` `#llm-application` `#llm-apps` `#llm-framework` `#llm-frameworks` `#llms` `#pocket-flow` `#pocketflow` 
 > This project uses the Pocket Flow LLM framework to automatically crawl GitHub repositories and build knowledge bases. It analyzes entire codebases to identify core abstractions and interactions, transforming complex code into beginner-friendly tutorials with visualizations. The system has generated tutorials for popular frameworks like AutoGen, FastAPI, and LangGraph, reaching Hacker News front page with 900+ upvotes. An online service at code2tutorial.com is now available, allowing users to simply paste a GitHub link to generate tutorials without installation.
@@ -6035,7 +6046,7 @@
 ## fmhy/edit
 
 > [!info]
-> ⭐ 13,093 · JavaScript · 2026-12-05T16:29:45Z  
+> ⭐ 13,097 · JavaScript · 2026-12-06T10:55:12Z  
 > [GitHub](https://github.com/fmhy/edit) · [Website](https://fmhy.net/)  
 > `#Free Resources Aggregation` `#Community-Driven` `#API Service` `#fmhy` `#freemediaheckyeah` 
 > FMHY is a community-driven free resources aggregation platform that indexes vast free content across the internet. Leveraging GitHub collaboration, it offers multi-format access via website, JSON API, and Markdown exports with real-time updates and backups. The project serves as a one-stop discovery hub for developers, researchers, and general users seeking free tools and media. Its open contribution model ensures resource diversity and timeliness, establishing a paradigm of 'open-source directory' in digital resources.
@@ -6075,7 +6086,7 @@
 ## JefferyHcool/BiliNote
 
 > [!info]
-> ⭐ 7,886 · Python · 2026-12-05T14:56:22Z  
+> ⭐ 7,887 · Python · 2026-12-06T10:34:57Z  
 > [GitHub](https://github.com/JefferyHcool/BiliNote) · [Website](https://www.bilinote.app/)  
 > `#AI Video Notes` `#Fast-Whisper` `#Local Deployment` `#Multi-platform` 
 > BiliNote is an open-source AI-powered video note-taking tool supporting Bilibili, YouTube, Douyin and more. It leverages Fast-Whisper for local audio transcription and GPT models (OpenAI/DeepSeek/Qwen) to automatically generate structured Markdown notes. Features include auto-screenshots, video timestamp links, customizable summary styles, and local deployment for privacy protection. Ideal for learning, knowledge management, and content creation workflows with GPU acceleration support.
@@ -6085,7 +6096,7 @@
 ## botswin/BotBrowser
 
 > [!info]
-> ⭐ 2,682 · TypeScript · 2026-12-05T12:13:16Z  
+> ⭐ 2,684 · TypeScript · 2026-12-06T03:29:01Z  
 > [GitHub](https://github.com/botswin/BotBrowser) · [Website](https://botbrowser.io)  
 > `#Browser Fingerprint Defense` `#Privacy Browser Core` `#Anti-bot Detection` `#Cross-platform Consistency` `#akamai` `#anti-detection` `#antibot` `#automation` `#bot-detection` `#chromedriver` `#cloudflare` `#datadome` `#incapsula` `#kasada` `#perimeterx` `#puppeteer` `#scraping` `#shapesecurity` `#threatmetrix` `#webdriver` 
 > BotBrowser is a privacy-first browser core engineered to neutralize browser fingerprinting across platforms. Built on the latest Chromium, it maintains identical fingerprint signatures on Windows, macOS, and Linux, defeating over 31 tracking systems including Cloudflare, Akamai, and Kasada. Key features include Playwright/Puppeteer integration with CDP leak blocking, full QUIC/STUN proxy tunneling, per-context fingerprint isolation with millisecond switching, and benchmark-proven performance parity with Chrome. Designed for privacy research and authorized defensive benchmarking.
@@ -6144,7 +6155,7 @@
 ## satnaing/shadcn-admin
 
 > [!info]
-> ⭐ 17,141 · TypeScript · 2026-12-05T18:53:15Z  
+> ⭐ 17,149 · TypeScript · 2026-12-06T11:14:13Z  
 > [GitHub](https://github.com/satnaing/shadcn-admin) · [Website](https://shadcn-admin.netlify.app/)  
 > `#Shadcn UI` `#Admin Dashboard` `#RTL Support` `#Accessibility` `#admin-dashboard` `#admin-panel` `#dashboard` `#shadcn-admin` `#shadcn-ui` 
 > satnaing/shadcn-admin is a production-grade admin dashboard UI library built with Shadcn UI and Vite. It features 10+ pre-built pages, responsive layouts, light/dark themes, comprehensive RTL support, and deep accessibility optimization. By customizing Shadcn components and integrating TanStack Router, it delivers reusable, enterprise-ready UI solutions that dramatically accelerate backend development.
@@ -6154,7 +6165,7 @@
 ## u14app/deep-research
 
 > [!info]
-> ⭐ 4,691 · JavaScript · 2026-12-05T05:31:48Z  
+> ⭐ 4,695 · JavaScript · 2026-12-06T07:52:33Z  
 > [GitHub](https://github.com/u14app/deep-research) · [Website](https://research.u14.app)  
 > `#Multi-LLM` `#Privacy-First` `#Deep-Research` `#Knowledge-Graph` `#anthropic` `#deep-research` `#deep-research-api` `#deepresearch` `#deepseek` `#gemini` `#grok` `#mcp-server` `#ollama` `#openai` 
 > Deep Research is a privacy-first deep research tool that leverages multiple LLMs (Gemini, OpenAI, Deepseek, etc.) to generate comprehensive reports in approximately 2 minutes. Key features include local browser-side data processing for privacy, integration with search engines like Searxng and Tavily, knowledge graph generation, and local knowledge base management. Built with Next.js, it supports MCP server and SSE API, offering one-click deployment to Vercel or Cloudflare. Ideal for rapid research and knowledge organization with full data control.
@@ -6164,7 +6175,7 @@
 ## ConardLi/easy-dataset
 
 > [!info]
-> ⭐ 15,165 · JavaScript · 2026-12-05T19:20:31Z  
+> ⭐ 15,167 · JavaScript · 2026-12-06T04:59:55Z  
 > [GitHub](https://github.com/ConardLi/easy-dataset) · [Website](https://docs.easy-dataset.com)  
 > `#LLM Fine-tuning Dataset` `#Document Segmentation` `#Model Evaluation` `#RAG Data Generation` `#dataset` `#fine-tuning` `#javascript` `#llm` `#rag` 
 > Easy Dataset is a specialized tool for building LLM training datasets. It intelligently parses and chunks documents in PDF, Markdown, DOCX, TXT, and EPUB formats, automatically generating high-quality QA pairs, multi-turn dialogues, and visual QA datasets. Features include domain label trees, data cleaning/augmentation, and support for fine-tuning, RAG, and evaluation scenarios. Version 1.7.0 introduces a comprehensive evaluation system with multi-dimensional assessment and human blind testing capabilities for domain-specific model validation, post-fine-tuning evaluation, and RAG recall rate assessment tasks in production environments.
@@ -6184,7 +6195,7 @@
 ## ophub/amlogic-s9xxx-armbian
 
 > [!info]
-> ⭐ 10,408 · Shell · 2026-12-05T15:03:54Z  
+> ⭐ 10,413 · Shell · 2026-12-06T10:19:17Z  
 > [GitHub](https://github.com/ophub/amlogic-s9xxx-armbian)  
 > `#Armbian porting` `#TV box server` `#Amlogic` `#Rockchip` `#a311d` `#allwinner` `#amlogic` `#armbian` `#debian` `#rockchip` `#s905` `#s905d` `#s905w` `#s905x` `#s905x2` `#s905x3` `#s912` `#s922x` `#ubuntu` 
 > This project ports the Armbian lightweight Linux distribution to TV boxes and ARM single-board computers based on Amlogic, Rockchip, and Allwinner SoCs such as s922x, s905x3, rk3588, and more. It enables users to replace Android TV with a full Debian/Ubuntu-based server operating system, featuring eMMC installation, kernel updates, and SSH remote management capabilities. Ideal for home servers, development platforms, NAS, and media centers, the project provides Docker images and comprehensive documentation to transform consumer devices into powerful, stable Linux machines for various server applications.
@@ -6194,7 +6205,7 @@
 ## vercel/chatbot
 
 > [!info]
-> ⭐ 21,093 · TypeScript · 2026-12-05T13:50:03Z  
+> ⭐ 21,095 · TypeScript · 2026-12-06T05:39:33Z  
 > [GitHub](https://github.com/vercel/chatbot) · [Website](https://chatbot.ai-sdk.dev)  
 > `#Next.js 14 App Router` `#Vercel AI SDK` `#React Server Components` `#shadcn/ui` `#ai` `#chatgpt` `#nextjs` `#react` `#redis` `#shadcn-ui` `#vercel` 
 > Vercel's open-source, full-featured AI chatbot template built with Next.js 14 App Router and React Server Components. Powered by Vercel AI SDK for unified LLM API access, defaulting to xAI while supporting seamless integration with OpenAI, Anthropic, and other providers. Features shadcn/ui components styled with Tailwind CSS, data persistence via Neon Serverless Postgres and Vercel Blob storage, and Auth.js authentication. Enables developers to quickly build and deploy hackable chatbot applications with one-click Vercel deployment.
@@ -6204,7 +6215,7 @@
 ## PublicAffairs/openai-gemini
 
 > [!info]
-> ⭐ 3,683 · JavaScript · 2026-12-05T09:08:24Z  
+> ⭐ 3,685 · JavaScript · 2026-12-06T09:23:37Z  
 > [GitHub](https://github.com/PublicAffairs/openai-gemini) · [Website](https://my-openai-gemini-demo.vercel.app/)  
 > `#Gemini API` `#OpenAI Compatible` `#Serverless` `#chatgpt-api` `#gemini` `#gemini-ai` `#openai` `#proxy` `#serverless` 
 > This project provides a serverless proxy that translates OpenAI API requests to Google Gemini API format. By leveraging Gemini's generous free tier, it enables developers to use OpenAI-exclusive tools with Gemini models at zero cost. Supports one-click deployment to Vercel, Netlify, Cloudflare Workers, and Deno Deploy without server maintenance. Offers local development via Node, Deno, or Bun, allowing users outside supported regions to obtain API keys via VPN and access Gemini's powerful models seamlessly.
@@ -6254,7 +6265,7 @@
 ## airockchip/rknn-toolkit2
 
 > [!info]
-> ⭐ 3,600 · C · 2026-12-03T10:48:56Z  
+> ⭐ 3,601 · C · 2026-12-06T08:25:49Z  
 > [GitHub](https://github.com/airockchip/rknn-toolkit2)  
 > `#RKNN` `#Rockchip NPU` `#Model Deployment` `#Edge AI` 
 > RKNN-Toolkit2 is a complete AI deployment toolchain for Rockchip NPU platforms, enabling model conversion, inference and performance evaluation. It provides both C and Python APIs, supporting multiple chips including RK3588 and RV1106 series. Key features include automatic mixed precision, enhanced graph optimization, and compatibility with Python 3.6-3.12. The toolkit accelerates edge AI application development on embedded devices and is not compatible with the legacy RKNN-Toolkit, requiring migration for new projects.
@@ -6305,15 +6316,15 @@
 > [!info]
 > ⭐ 2,233 · TypeScript · 2026-12-05T06:33:42Z  
 > [GitHub](https://github.com/AnotiaWang/deepfolio) · [Website](https://deep-research.ataw.top)  
-> `#ai-agent` `#citations` `#deep-research` `#docker` `#llm` `#nuxtjs` `#rag` `#research-assistant` `#self-hosted` `#web-search` 
-> Generation failed
+> `#AI 智能体` `#Self-Hosted` `#数据可视化` `#网页爬虫` `#ai-agent` `#citations` `#deep-research` `#docker` `#llm` `#nuxtjs` `#rag` `#research-assistant` `#self-hosted` `#web-search` 
+> DeepFolio is an open-source AI deep-research workbench that turns any question into a cited, verifiable report. An autonomous agent plans searches, reads real web pages, and checks evidence word-for-word, adapting depth from single queries to parallel branching investigations. Users can steer research mid-run, revise specific report blocks with version history, and inspect every citation. It supports multiple AI and search providers, ships Docker-ready with Client and Server modes, streams generative UI charts and tables, and stores threads locally—ideal for in-depth research and evidence-based analysis.
 > <sub>AI deep-research agent that turns any question into a cited report: plans searches, reads real sources, verifies evidence. Self-hosted, multi-provider, Docker-ready.</sub>
 
 ---
 ## echohive42/AI-reads-books-page-by-page
 
 > [!info]
-> ⭐ 3,499 · Python · 2026-12-05T17:10:42Z  
+> ⭐ 3,511 · Python · 2026-12-06T11:16:53Z  
 > [GitHub](https://github.com/echohive42/AI-reads-books-page-by-page) · [Website](https://www.echohive.ai/)  
 > `#AI Knowledge Extraction` `#PDF Intelligent Parsing` `#Progressive Summarization` `#Automated Reading` 
 > This tool performs AI-powered page-by-page analysis of PDF books, automatically extracting key knowledge points and generating progressive summaries at configurable intervals. Featuring intelligent filtering of TOC/index pages, resume capability, and structured Markdown output, it maintains contextual flow while processing. Ideal for deep learning, research material processing, and knowledge base construction, it efficiently transforms massive books into structured knowledge, significantly improving reading efficiency and knowledge internalization through systematic analysis.
@@ -6323,7 +6334,7 @@
 ## publicsuffix/list
 
 > [!info]
-> ⭐ 3,048 · Go · 2026-12-05T07:30:57Z  
+> ⭐ 3,049 · Go · 2026-12-06T06:05:41Z  
 > [GitHub](https://github.com/publicsuffix/list) · [Website](https://publicsuffix.org/)  
 > `#Public Suffix List` `#DNS Security` `#Browser Cookie Policy` `#Internet Infrastructure` 
 > The Public Suffix List (PSL) is a critical internet infrastructure component that defines all publicly registrable domain suffixes, such as .com, .co.uk, and .pvt.k12.ma.us. It enables browsers and network libraries to implement secure cookie scoping, preventing cross-site request forgery and other security vulnerabilities. This volunteer-maintained project provides the definitive bridge between ICANN's domain name system and real-world developer needs through strict validation guidelines and community-driven updates, ensuring universal acceptance across the web ecosystem while maintaining meticulous accuracy through a rigorous PR review process.
@@ -6343,7 +6354,7 @@
 ## viarotel-org/escrcpy
 
 > [!info]
-> ⭐ 12,553 · JavaScript · 2026-12-05T17:20:36Z  
+> ⭐ 12,558 · JavaScript · 2026-12-06T11:09:25Z  
 > [GitHub](https://github.com/viarotel-org/escrcpy) · [Website](https://viarotel.eu.org/)  
 > `#Android Device Management` `#Screen Mirroring` `#Automation Control` `#AI-powered Control` `#android` `#genymobile` `#gnirehtet` `#gui` `#hacktoberfest` `#hacktoberfest2026` `#hacktoberfest2027` `#linux` `#macos` `#mapping` `#mirroring` `#recording` `#scrcpy` `#scrcpy-engine` `#scrcpy-gui` `#screensharing` `#screenshots` `#windows` 
 > Escrcpy is a cross-platform Android device management tool built on scrcpy. It provides an intuitive Electron-based GUI for mirroring and controlling Android devices with low latency. Key features include multi-device orchestration, natural language control via AutoGLM AI, automated workflow execution, and wireless connectivity with Gnirehtet reverse tethering. Ideal for mobile development, testing, and batch device operations.
@@ -6363,7 +6374,7 @@
 ## QuantumNous/new-api
 
 > [!info]
-> ⭐ 53,044 · Go · 2026-12-05T18:16:38Z  
+> ⭐ 53,063 · Go · 2026-12-06T10:04:59Z  
 > [GitHub](https://github.com/QuantumNous/new-api) · [Website](https://www.newapi.ai)  
 > `#LLM Gateway` `#Cross-Model Protocol Conversion` `#AI Asset Governance` `#Unified Access Plane` `#ai-gateway` `#api-management` `#claude` `#deepseek` `#gemini` `#llm-gateway` `#model-routing` `#newapi` `#openai` `#rerank` `#self-hosted` 
 > New API is a next-generation LLM gateway and AI asset management system that unifies diverse large language models through protocol conversion layers into OpenAI, Claude, and Gemini-compatible interfaces. It provides centralized model routing, load balancing, and distribution management for both personal and enterprise deployments. Built with Go for high performance, the system acts as a standardized access plane for cross-model ecosystems, enabling seamless integration, governance, and observability of heterogeneous AI assets while maintaining strict API compatibility and enterprise-grade security.
@@ -6412,7 +6423,7 @@
 ## v2rayA/v2rayA
 
 > [!info]
-> ⭐ 15,936 · Go · 2026-12-05T10:31:57Z  
+> ⭐ 15,938 · Go · 2026-12-06T10:37:34Z  
 > [GitHub](https://github.com/v2rayA/v2rayA)  
 > `#V2Ray` `#Network Proxy` `#Web GUI` `#Transparent Proxy` `#gfw` `#gui` `#hy2` `#juicity` `#linux` `#shadowsocks` `#trojan` `#tuic` `#v2ray` `#xray` 
 > v2rayA is a cross-platform proxy client based on V2Ray core with an intuitive Web GUI. It supports major protocols including VMess, VLESS, SS, SSR, Trojan, Tuic and Juicity, offering global transparent proxy on Linux and system proxy on Windows/macOS. Deployable via Docker, routers, NAS and multiple package managers, it stores all user data locally, ideal for secure and convenient network access.
@@ -6442,7 +6453,7 @@
 ## public-apis/public-apis
 
 > [!info]
-> ⭐ 503,098 · Python · 2026-12-05T19:21:36Z  
+> ⭐ 503,211 · Python · 2026-12-06T11:13:02Z  
 > [GitHub](https://github.com/public-apis/public-apis) · [Website](https://APILayer.com/?utm_source=Github&utm_medium=Referral&utm_campaign=Public-apis-repo)  
 > `#API Directory` `#Free APIs` `#Developer Resources` `#Community Curated` `#api` `#apis` `#dataset` `#development` `#free` `#list` `#lists` `#open-source` `#public` `#public-api` `#public-apis` `#resources` `#software` 
 > The Public APIs repository is a community-curated directory offering free RESTful APIs across diverse domains including finance, weather, geolocation, and telecommunications. Manually reviewed for quality, this collection serves as a valuable resource for developers seeking reliable third-party services without cost. It streamlines API discovery for rapid prototyping and product development, featuring categories like stock market data, IP geolocation, weather information, and phone validation. The project is maintained by both community contributors and APILayer, ensuring ongoing updates and a well-organized structure.
@@ -6452,7 +6463,7 @@
 ## readest/readest
 
 > [!info]
-> ⭐ 27,023 · TypeScript · 2026-12-05T19:33:56Z  
+> ⭐ 27,044 · TypeScript · 2026-12-06T10:58:58Z  
 > [GitHub](https://github.com/readest/readest) · [Website](https://readest.com)  
 > `#Next.js 16` `#Tauri v2` `#Cross-platform Ebook Reader` `#Split-screen Reading` `#calibre` `#calibre-plugin` `#cross-platform` `#crosspoint-plugin` `#ebook` `#ebook-reader` `#epub` `#foliate` `#kindle` `#koreader` `#koreader-plugin` `#mobi` `#nextjs` `#opds` `#pdf` `#reader` `#sync` `#tauri` `#tts` `#webdav` 
 > Readest is a modern, open-source ebook reader engineered for immersive reading experiences. Leveraging Next.js 16 and Tauri v2, it delivers native performance across macOS, Windows, Linux, Android, iOS, and web platforms. Supporting EPUB, MOBI, AZW3, FB2, CBZ, TXT, and experimental PDF formats, it features split-screen parallel reading, code syntax highlighting, full-text search, dictionary lookup, and comprehensive annotation tools. Built as a sophisticated rewrite of Foliate, Readest combines powerful library management with customizable reading settings to serve avid readers and technical professionals.
@@ -6462,7 +6473,7 @@
 ## codexu/note-gen
 
 > [!info]
-> ⭐ 13,096 · TypeScript · 2026-12-05T16:13:48Z  
+> ⭐ 13,095 · TypeScript · 2026-12-06T10:02:36Z  
 > [GitHub](https://github.com/codexu/note-gen) · [Website](https://notegen.top)  
 > `#Markdown Notes` `#AI Knowledge Management` `#RAG` `#MCP` `#agent` `#ai-notes` `#knowledge-base` `#knowledge-management` `#llm` `#local-first` `#markdown` `#markdown-editor` `#mcp` `#nextjs` `#note-taking` `#open-source` `#personal-knowledge-management` `#rag` `#tauri` `#webdav` 
 > Lightweight (25MB) cross-platform Markdown note app with AI, RAG and MCP support for intelligent knowledge organization.
@@ -6472,7 +6483,7 @@
 ## electerm/electerm
 
 > [!info]
-> ⭐ 15,784 · JavaScript · 2026-12-05T17:22:07Z  
+> ⭐ 15,786 · JavaScript · 2026-12-06T11:17:17Z  
 > [GitHub](https://github.com/electerm/electerm) · [Website](https://electerm.org)  
 > `#Electron Terminal` `#Remote Connection Manager` `#AI Assistant Integration` `#MCP Protocol` `#ai` `#android` `#electerm` `#electron` `#ftp` `#harmonyos` `#linux-app` `#macos-app` `#mcp` `#open-source` `#rdp` `#serialport` `#sftp` `#spice` `#ssh` `#telnet` `#terminal` `#vnc` `#windows-app` `#zmodem` 
 > electerm is an open-source, cross-platform terminal and remote connection client that consolidates SSH, SFTP, FTP, Telnet, serial port, RDP, VNC, and Spice protocols into a single application. Built on Electron, it supports Windows, macOS, and Linux (including ARM64 architectures). Key features include global hotkeys for instant access, transparent windows, terminal background images, and integrated AI assistants (DeepSeek, OpenAI) via MCP protocol for command suggestions and script generation. It facilitates file transfers through Zmodem and Trzsz, supports SSH tunneling and proxy configurations, and allows synchronization of bookmarks and settings to GitHub/Gitee Gist, making it a versatile tool for developers and system administrators managing remote infrastructure.
@@ -6502,7 +6513,7 @@
 ## tw93/Pake
 
 > [!info]
-> ⭐ 64,267 · Rust · 2026-12-05T19:28:27Z  
+> ⭐ 64,275 · Rust · 2026-12-06T10:10:02Z  
 > [GitHub](https://github.com/tw93/Pake) · [Website](https://pake.run)  
 > `#Rust Tauri` `#Web to Desktop` `#Lightweight` `#chatgpt` `#claude` `#cli` `#desktop` `#desktop-app` `#electron-alternative` `#gemini` `#linux` `#macos` `#nativefier` `#no-electron` `#rust` `#tauri` `#web-to-desktop` `#website-to-app` `#webview` `#windows` `#youtube` 
 > Pake is a lightweight desktop app packaging tool built with Rust Tauri that converts any webpage into a native standalone application. It reduces package size by approximately 20x compared to Electron (around 5MB), with faster performance and lower memory usage. Supporting macOS, Windows, and Linux, it offers one-command packaging via CLI and online building. Features include keyboard shortcuts, immersive windows, style customization, and ad removal. Pre-built packages are available for popular services like WeRead, Twitter, Grok, and DeepSeek.
@@ -6512,7 +6523,7 @@
 ## open-webui/open-webui
 
 > [!info]
-> ⭐ 160,305 · Svelte · 2026-12-05T19:26:53Z  
+> ⭐ 160,347 · Svelte · 2026-12-06T11:04:25Z  
 > [GitHub](https://github.com/open-webui/open-webui) · [Website](https://openwebui.com)  
 > `#Self-hosted AI` `#Ollama` `#RAG` `#LLM Orchestration` `#ai` `#llm` `#llm-ui` `#llm-webui` `#llms` `#mcp` `#ollama` `#ollama-webui` `#open-webui` `#openai` `#openapi` `#rag` `#self-hosted` `#ui` `#webui` 
 > Open WebUI is a comprehensive self-hosted AI platform that seamlessly integrates Ollama and OpenAI-compatible APIs with full offline deployment capability. Featuring a built-in RAG inference engine and native Python function calling tools, it offers granular user permissions, responsive design, and PWA mobile support. The platform enables voice/video calls, Markdown/LaTeX rendering, and extensible plugin architecture. Deployable via Docker/Kubernetes, it serves as an enterprise-grade solution for private LLM orchestration and AI application development requiring air-gapped security.
@@ -6542,7 +6553,7 @@
 ## stanford-oval/storm
 
 > [!info]
-> ⭐ 32,010 · Python · 2026-12-05T19:26:31Z  
+> ⭐ 32,015 · Python · 2026-12-06T10:32:11Z  
 > [GitHub](https://github.com/stanford-oval/storm) · [Website](http://storm.genie.stanford.edu)  
 > `#LLM Research Agent` `#Knowledge Curation` `#Multi-perspective Questioning` `#Human-AI Collaboration` `#agentic-rag` `#deep-research` `#emnlp2024` `#knowledge-curation` `#large-language-models` `#naacl` `#nlp` `#report-generation` `#retrieval-augmented-generation` 
 > STORM is a Stanford-developed LLM-powered knowledge curation system that automatically generates full-length, cited Wikipedia-style articles through a two-stage pipeline. Its core innovation is perspective-guided question asking that enables deep research, combined with internet retrieval and vector search to build topic outlines before article generation. The enhanced Co-STORM supports human-AI collaboration. Serving over 70,000 users, it integrates GPT-4o, Bing/You.com search, and offers a Python package with Streamlit UI for research assistance and knowledge exploration.
@@ -6562,7 +6573,7 @@
 ## getmaxun/maxun
 
 > [!info]
-> ⭐ 18,628 · TypeScript · 2026-12-05T18:39:31Z  
+> ⭐ 18,632 · TypeScript · 2026-12-06T09:11:37Z  
 > [GitHub](https://github.com/getmaxun/maxun) · [Website](https://www.maxun.dev)  
 > `#No-code scraping` `#AI data extraction` `#Web structuring` `#Automated crawling` `#agents` `#api` `#automation` `#browser-automation` `#crawler` `#crawling` `#data-extraction` `#no-code` `#nocode` `#playwright` `#robotic-process-automation` `#rpa` `#scraper` `#self-hosted` `#web-scraper` `#web-scraping` `#web-search` `#webscraping` 
 > Maxun is an open-source no-code web data platform that transforms any website into structured APIs. It offers four robot types: Extract (with Recorder and AI natural language modes), Scrape (full-page to Markdown/HTML), Crawl (entire site crawling), and Search (automated web searches). By emulating real user behavior, it enables automated data collection workflows for AI pipelines, competitive intelligence, and business analytics.
@@ -6572,7 +6583,7 @@
 ## nilbuild/developer-roadmap
 
 > [!info]
-> ⭐ 373,353 · TypeScript · 2026-12-05T19:33:31Z  
+> ⭐ 373,382 · TypeScript · 2026-12-06T11:10:20Z  
 > [GitHub](https://github.com/nilbuild/developer-roadmap) · [Website](https://roadmap.sh)  
 > `#Career Planning` `#Developer Education` `#Interactive Learning Paths` `#angular-roadmap` `#backend-roadmap` `#blockchain-roadmap` `#computer-science` `#dba-roadmap` `#developer-roadmap` `#devops-roadmap` `#frontend-roadmap` `#go-roadmap` `#java-roadmap` `#javascript-roadmap` `#nodejs-roadmap` `#python-roadmap` `#qa-roadmap` `#react-roadmap` `#roadmap` `#software-architect-roadmap` `#vue-roadmap` 
 > This community-driven project offers interactive visual learning roadmaps for developers across 30+ technical domains including frontend, backend, DevOps, AI engineering, and data science. Users can click nodes to access detailed content, covering complete skill paths from beginner to advanced levels, helping developers clearly plan career development and technical growth.
@@ -6582,7 +6593,7 @@
 ## RooCodeInc/Roo-Code
 
 > [!info]
-> ⭐ 24,223 · TypeScript · 2026-12-05T14:44:45Z  
+> ⭐ 24,226 · TypeScript · 2026-12-06T11:15:19Z  
 > [GitHub](https://github.com/RooCodeInc/Roo-Code) · [Website](https://roocode.com)  
 > `#AI Development Team` `#Multi-modal Agents` `#MCP Integration` `#Natural Language Coding` 
 > RooCode is a VS Code extension that embeds a complete AI-powered development team directly in your code editor. It provides specialized modes including Code for everyday tasks, Architect for system design, Ask for explanations, Debug for issue tracing, and customizable modes for team workflows. The extension integrates with MCP servers for extensible tooling and enables natural language-driven code generation, refactoring, debugging, documentation writing, and task automation.
@@ -6602,7 +6613,7 @@
 ## unclecode/crawl4ai
 
 > [!info]
-> ⭐ 88,537 · Python · 2026-12-05T18:17:26Z  
+> ⭐ 88,557 · Python · 2026-12-06T11:03:42Z  
 > [GitHub](https://github.com/unclecode/crawl4ai) · [Website](https://crawl4ai.com/signin/?ref=github-about)  
 > `#LLM Web Crawler` `#Markdown Extraction` `#Self-Hosted Platform` `#RAG Data Pipeline` `#ai` `#ai-agents` `#crawl4ai-cloud` `#crawler` `#data-extraction` `#llm` `#markdown` `#mcp` `#open-source` `#playwright` `#python` `#rag` `#scraper` `#web-crawler` `#web-crawling` `#web-scraping` 
 > Crawl4AI is an open-source, LLM-friendly web crawler designed for RAG, AI agents, and data pipelines. It converts web content into clean Markdown format optimized for language models. Key features include crash recovery for long-running deep crawls, prefetch mode for 5-10x faster URL discovery, and a self-hosting platform with enterprise-grade monitoring dashboard, REST API, and WebSocket streaming. Battle-tested by a 50k+ star community, it offers a cost-effective alternative to paid solutions with full local deployment capabilities and smart browser pool management.
@@ -6612,7 +6623,7 @@
 ## newsnext/newsnow
 
 > [!info]
-> ⭐ 22,665 · TypeScript · 2026-12-05T15:33:49Z  
+> ⭐ 22,679 · TypeScript · 2026-12-06T10:11:10Z  
 > [GitHub](https://github.com/newsnext/newsnow) · [Website](https://newsnow.busiyi.world)  
 > `#News` `#Real-time Trending News` `#网页爬虫` `#elegant` `#news` 
 > NewsNow is an elegant real-time trending news reader that aggregates multi-source hot topics with adaptive scraping and caching to optimize resources and avoid bans. It supports GitHub OAuth sync, MCP server, clean UI, and easy deployment on Cloudflare, Vercel, or Docker.
@@ -6632,7 +6643,7 @@
 ## spiritLHLS/ecs
 
 > [!info]
-> ⭐ 7,377 · Shell · 2026-12-05T15:57:44Z  
+> ⭐ 7,377 · Shell · 2026-12-06T09:06:40Z  
 > [GitHub](https://github.com/spiritLHLS/ecs) · [Website](https://t.me/+UHVoo2U4VyA5NTQ1)  
 > `#VPS Benchmarking` `#Go Implementation` `#Network Testing` `#IP Quality Validation` `#almalinux` `#arch` `#astralinux` `#bench-script` `#benchmark` `#cdn` `#centos` `#checker` `#debian` `#fedora` `#goecs` `#ipv6` `#lemonbench` `#openai` `#oracle-linux` `#rockylinux` `#speedtest` `#sysbench` `#ubuntu` `#vps` 
 > Fusion Monster (ECS) is a comprehensive server testing script for VPS benchmarking. The Go-based implementation eliminates environment dependencies, supports non-root execution, and maintains compatibility across multiple architectures (amd64/arm64/i386/arm) and Linux distributions. Core capabilities include CPU/memory/disk performance evaluation, triple-network routing analysis, multi-node speed tests, and IP quality validation via 15 databases. Features both interactive menu and headless parameter-driven modes, with customizable options for Geekbench versions, disk test utilities, and China-specific network endpoints, designed for developers and sysadmins.
@@ -6652,7 +6663,7 @@
 ## GitHubDaily/GitHubDaily
 
 > [!info]
-> ⭐ 48,634 · N/A · 2026-12-05T18:07:28Z  
+> ⭐ 48,639 · N/A · 2026-12-06T09:54:28Z  
 > [GitHub](https://github.com/GitHubDaily/GitHubDaily) · [Website](https://githubdaily.com)  
 > `#Open Source Discovery` `#Tech Content Curation` `#Developer Resources` `#ai` `#algorithms-and-data-structures` `#backend` `#developer-tools` `#development` `#frontend` `#github` `#java` `#javascript` `#kubernetes` `#linux` `#markdown` `#open-source` `#python` `#tutorials` `#web` 
 > GitHubDaily is a decade-old open source curation platform that has shared over 10,000 high-quality projects. Through multiple channels including GitHub, WeChat, and Twitter, it systematically recommends technical tutorials, developer tools, and industry insights. Its core value lies in filtering high-value content from massive repositories and organizing it into structured categories like AI tools and development utilities, helping developers expand technical horizons and enhance programming skills.
@@ -6672,7 +6683,7 @@
 ## CyC2018/CS-Notes
 
 > [!info]
-> ⭐ 186,662 · JavaScript · 2026-12-05T16:56:11Z  
+> ⭐ 186,666 · JavaScript · 2026-12-06T11:10:31Z  
 > [GitHub](https://github.com/CyC2018/CS-Notes) · [Website](http://cyc2018.xyz)  
 > `#Technical Interview` `#Algorithms` `#System Design` `#Java` `#algorithm` `#computer-science` `#cpp` `#interview` `#java` `#leetcode` `#python` `#system-design` 
 > CS-Notes is a systematic knowledge repository specifically designed for technical interview preparation, encompassing core CS fundamentals including algorithms (LeetCode, 剑指Offer solutions), operating systems, computer networks, database principles, Java internals (concurrency, JVM, I/O), and large-scale system design. It bridges theory with hands-on practice through extensive coding problems and architectural case studies, offering a complete skill development path from basic concepts to advanced engineering architecture for software engineers.
@@ -6682,7 +6693,7 @@
 ## PaddlePaddle/PaddleOCR
 
 > [!info]
-> ⭐ 93,839 · Python · 2026-12-05T19:28:39Z  
+> ⭐ 93,862 · Python · 2026-12-06T10:43:51Z  
 > [GitHub](https://github.com/PaddlePaddle/PaddleOCR) · [Website](https://www.paddleocr.com)  
 > `#Document Intelligence` `#Multimodal OCR` `#PaddlePaddle` `#Multilingual Recognition` `#ai4science` `#chineseocr` `#document-parsing` `#document-translation` `#kie` `#ocr` `#paddleocr-vl` `#pdf-extractor-rag` `#pdf-parser` `#pdf2markdown` `#pp-ocr` `#pp-structure` `#rag` 
 > PaddleOCR is an industrial-grade OCR toolkit powered by PaddlePaddle, designed for high-performance document intelligence. It supports 100+ languages and multimodal inputs (images/PDFs), delivering end-to-end text detection, recognition, and structure analysis. Key technical advantages include lightweight deployment, multi-hardware acceleration (CPU/GPU/XPU/NPU), and LLM-optimized structured outputs. Ideal for document digitization, form processing, invoice extraction, and AI-driven data pipelines, it seamlessly converts unstructured visual content into machine-readable formats for downstream applications requiring precise text extraction and semantic understanding.
@@ -6692,7 +6703,7 @@
 ## krahets/hello-algo
 
 > [!info]
-> ⭐ 133,086 · Python · 2026-12-05T18:36:51Z  
+> ⭐ 133,113 · Python · 2026-12-06T11:03:04Z  
 > [GitHub](https://github.com/krahets/hello-algo) · [Website](https://www.hello-algo.com)  
 > `#Algorithm Visualization` `#Data Structures and Algorithms` `#Multi-language Implementation` `#algo` `#algorithm` `#algorithms` `#book` `#data-structure` `#data-structures` `#data-structures-and-algorithms` `#dsa` `#education` `#leetcode` `#programming` 
 > Hello Algo is a free open-source tutorial that demystifies data structures and algorithms through animated visualizations and interactive code execution. Supporting 12+ programming languages and four human languages, it offers smooth learning curves with visual explanations and hands-on practice. Ideal for beginners and interview candidates, it effectively bridges theory with implementation to build algorithmic thinking.
@@ -6702,7 +6713,7 @@
 ## microsoft/generative-ai-for-beginners
 
 > [!info]
-> ⭐ 124,909 · Jupyter Notebook · 2026-12-05T19:06:04Z  
+> ⭐ 124,951 · Jupyter Notebook · 2026-12-06T11:05:29Z  
 > [GitHub](https://github.com/microsoft/generative-ai-for-beginners)  
 > `#Generative AI` `#Beginner Curriculum` `#Microsoft Official` `#Hands-on Lessons` `#ai` `#azure` `#chatgpt` `#dall-e` `#generative-ai` `#generativeai` `#gpt` `#language-model` `#llms` `#microsoft-for-beginners` `#openai` `#prompt-engineering` `#semantic-search` `#transformers` 
 > Microsoft's official generative AI curriculum designed for beginners, offering 21 comprehensive lessons that take learners from foundational concepts to practical application development. This open-source project provides multi-language support through automated translations and encourages community contributions. Each lesson combines theoretical knowledge with hands-on coding exercises, covering essential topics like prompt engineering, model fine-tuning, and AI application deployment. With low barriers to entry and enterprise-grade content, it serves as an ideal learning path for individual developers, educators, and organizations seeking to build generative AI capabilities quickly and effectively.
@@ -6722,7 +6733,7 @@
 ## dockur/macos
 
 > [!info]
-> ⭐ 21,798 · Shell · 2026-12-05T16:53:05Z  
+> ⭐ 21,820 · Shell · 2026-12-06T11:06:56Z  
 > [GitHub](https://github.com/dockur/macos)  
 > `#macOS virtualization` `#Docker container` `#KVM acceleration` `#docker` `#docker-container` `#mac` `#macos` `#macos-virtual-machine` `#macos-vm` `#macosx` `#osx` `#osx-virtual-machine` `#virtualization` 
 > This project enables macOS virtualization on non-Apple hardware through Docker containerization with KVM hardware acceleration. It features web-based management, automated deployment of macOS versions 11-15 (Big Sur to Sequoia), and flexible configuration of storage, CPU, and RAM resources. Supporting Docker Compose, Kubernetes, and GitHub Codespaces deployment, it is ideal for iOS/macOS app development testing, CI/CD pipelines, and cross-platform development environments, providing developers with a convenient, production-ready macOS virtualization solution without Apple hardware requirements.
@@ -6732,7 +6743,7 @@
 ## sickcodes/Docker-OSX
 
 > [!info]
-> ⭐ 53,042 · Shell · 2026-12-05T14:13:58Z  
+> ⭐ 53,043 · Shell · 2026-12-06T04:15:16Z  
 > [GitHub](https://github.com/sickcodes/Docker-OSX) · [Website](https://hub.docker.com/r/sickcodes/docker-osx)  
 > `#KVM virtualization` `#macOS security research` `#CI/CD automation` `#USB passthrough` `#container` `#docker` `#docker-osx` `#kvm` `#macos` `#os` `#osx` `#osx-kvm` `#x` `#x11` 
 > Docker-OSX leverages KVM and OpenCore to run near-native macOS virtual machines inside Docker containers. It features X11 GUI forwarding and iPhone USB passthrough, specifically designed for macOS security research (including iMessage analysis) and CI/CD automation. This solution provides security researchers with a portable, isolated, and reproducible testing environment for efficient vulnerability discovery.
@@ -6752,7 +6763,7 @@
 ## utmapp/UTM
 
 > [!info]
-> ⭐ 37,188 · Swift · 2026-12-05T16:58:18Z  
+> ⭐ 37,193 · Swift · 2026-12-06T09:08:05Z  
 > [GitHub](https://github.com/utmapp/UTM) · [Website](https://getutm.app)  
 > `#iOS Virtualization` `#QEMU` `#Multi-architecture Emulation` `#apple` `#emulation` `#ios` `#jailbreak` `#macos` `#qemu` `#utm` `#virtual-machines` `#vm` 
 > UTM is a full-featured system emulator and virtual machine host for iOS and macOS, built on QEMU. It supports 30+ processor architectures including x86_64, ARM64, and RISC-V, enabling users to run Windows, Linux, and other operating systems on iPhones, iPads, and Macs. The platform offers JIT-based acceleration for optimal performance and a special SE (Slow Edition) using threaded interpretation that requires no jailbreak. With native frontends leveraging latest Apple APIs and hardware acceleration via Hypervisor.framework and Virtualization.framework, UTM delivers a powerful cross-platform virtualization solution for both mobile and desktop environments.
@@ -6762,7 +6773,7 @@
 ## hacksider/Deep-Live-Cam
 
 > [!info]
-> ⭐ 99,310 · Python · 2026-12-05T18:58:03Z  
+> ⭐ 99,327 · Python · 2026-12-06T10:50:26Z  
 > [GitHub](https://github.com/hacksider/Deep-Live-Cam) · [Website](https://deeplivecam.net/)  
 > `#Real-time Face Swap` `#Deepfake` `#Single Image Source` `#AI Media Generation` `#ai` `#ai-deep-fake` `#ai-face` `#ai-webcam` `#artificial-intelligence` `#deep-fake` `#deepfake` `#deepfake-webcam` `#faceswap` `#fake-webcam` `#gan` `#real-time-deepfake` `#realtime` `#realtime-deepfake` `#realtime-face-changer` `#video-deepfake` `#webcam` `#webcamera` 
 > Deep-Live-Cam is a real-time face swap and deepfake tool that enables one-click video face replacement with just a single source image. Key technical features include real-time facial capture, mouth mask for natural lip movement preservation, and multi-face mapping for simultaneous subject processing. It supports Windows/Mac platforms and serves content creation, live streaming, film entertainment, and video chat applications. The software incorporates built-in content moderation to prevent misuse and promotes responsible AI usage through ethical guidelines and consent requirements.
@@ -6792,7 +6803,7 @@
 ## subframe7536/maple-font
 
 > [!info]
-> ⭐ 30,097 · Python · 2026-12-05T17:28:01Z  
+> ⭐ 30,109 · Python · 2026-12-06T09:31:29Z  
 > [GitHub](https://github.com/subframe7536/maple-font) · [Website](https://font.subf.dev)  
 > `#Variable Fonts` `#Monospace` `#Coding Ligatures` `#Nerd-Font` `#coding-font` `#font` `#ligatures` `#monospace` `#monospace-font` `#opentype` `#programming-font` `#programming-ligatures` `#typeface` `#typography` `#variable-font` 
 > Maple Mono is an open-source monospace font designed to enhance coding workflow. Key features include rounded corners, smart ligatures, and comprehensive Nerd-Font icon integration. Its unique 2:1 Chinese-English width alignment ensures perfect visual harmony in multilingual code and Markdown tables. The V7 remake introduces variable font technology with infinite weight control and granular customization options, optimized for IDEs and terminals.
@@ -6812,7 +6823,7 @@
 ## karakeep-app/karakeep
 
 > [!info]
-> ⭐ 31,052 · TypeScript · 2026-12-05T19:13:58Z  
+> ⭐ 31,063 · TypeScript · 2026-12-06T11:00:36Z  
 > [GitHub](https://github.com/karakeep-app/karakeep) · [Website](https://karakeep.com)  
 > `#self-hosted` `#AI bookmarking` `#NextJS` `#knowledge management` `#bookmark-manager` `#bookmarks` `#bookmarks-manager` `#nextjs` `#react-native` `#read-it-later` `#self-hosted` 
 > Karakeep is a self-hostable bookmark manager designed for digital hoarders to collect links, notes, images, and PDFs. It leverages AI for automatic tagging and summarization, supporting both ChatGPT and local Ollama models. The app provides full-text search, OCR for image text extraction, and complete web/video archiving using monolith and yt-dlp. Available on web, mobile (iOS/Android), and browsers via extensions, it includes RSS auto-hoarding, REST API, and SSO. Built with NextJS, Drizzle ORM, and tRPC, it emphasizes privacy and data sovereignty.
@@ -6822,7 +6833,7 @@
 ## 233boy/v2ray
 
 > [!info]
-> ⭐ 29,961 · Shell · 2026-12-05T18:43:09Z  
+> ⭐ 29,960 · Shell · 2026-12-05T23:23:04Z  
 > [GitHub](https://github.com/233boy/v2ray) · [Website](https://233boy.com/v2ray/v2ray-script/)  
 > `#V2Ray management script` `#automated deployment` `#network proxy` `#multi-protocol support` `#shell-script` `#v2ray` `#vmess` 
 > 233boy/v2ray is a Shell script tool focused on automated deployment and management of V2Ray. It simplifies complex configurations through minimal command-line interactions, enabling one-click installation, configuration management, and protocol switching. Key features include multi-protocol support (VMess/VLESS/Trojan/Shadowsocks), automated TLS certificate provisioning, concurrent multi-configuration operation, and dynamic port management. Ideal for rapidly deploying scientific上网 proxy servers for privacy protection and network access needs.
@@ -6842,7 +6853,7 @@
 ## supermemoryai/supermemory
 
 > [!info]
-> ⭐ 32,067 · TypeScript · 2026-12-05T18:44:49Z  
+> ⭐ 32,086 · TypeScript · 2026-12-06T11:17:54Z  
 > [GitHub](https://github.com/supermemoryai/supermemory) · [Website](https://supermemory.ai/docs)  
 > `#AI Memory Engine` `#MCP Integration` `#Knowledge Management` `#Second Brain` `#agent-memory` `#ai-memory` `#cloudflare-kv` `#cloudflare-pages` `#cloudflare-workers` `#drizzle-orm` `#memory` `#postgres` `#remix` `#tailwindcss` `#typescript` `#vite` 
 > Supermemory is a high-performance, scalable AI memory engine positioned as your 'second brain.' Its core strength lies in MCP protocol integration, enabling seamless connectivity with AI tools like Claude and Cursor for intelligent memory retrieval and chat. It supports multi-format content import (URLs, PDFs, text) via browser extensions and Raycast. API-first design allows both personal knowledge management and enterprise workflow integration through its developer console, with self-hosting options available.
@@ -6852,7 +6863,7 @@
 ## dqzboy/Docker-Proxy
 
 > [!info]
-> ⭐ 4,485 · JavaScript · 2026-12-05T08:04:26Z  
+> ⭐ 4,486 · JavaScript · 2026-12-06T10:25:50Z  
 > [GitHub](https://github.com/dqzboy/Docker-Proxy) · [Website](https://docker-proxy-desc.vercel.app)  
 > `#Docker Registry Proxy` `#One-Click Deployment` `#Multi-Registry Proxy` `#Private Deployment` `#docker` `#docker-image` `#docker-proxy` `#docker-registry` `#dockerhub` `#gcr-registry` 
 > This project provides a one-click deployable Docker image acceleration service based on the official Registry, supporting proxies for Docker Hub, K8s, Quay, and other major registries. It features automatic reverse proxy (Nginx/Caddy) setup, cache control, IP whitelisting/blacklisting, and private image pulling to address slow downloads and rate limits in China. It can be deployed on private servers or free platforms like ClawCloud/Render, with a web management panel for image search and container monitoring.
@@ -6871,7 +6882,7 @@
 ## kovidgoyal/calibre
 
 > [!info]
-> ⭐ 26,624 · Python · 2026-12-05T18:55:27Z  
+> ⭐ 26,628 · Python · 2026-12-06T10:52:34Z  
 > [GitHub](https://github.com/kovidgoyal/calibre) · [Website](https://calibre-ebook.com)  
 > `#E-book Management` `#Format Conversion` `#Cross-platform` `#Digital Library` `#calibre` `#ebook` `#ebook-formats` `#ebook-manager` `#ebook-reader` `#ebooks` `#epub` `#epub-generation` `#kindle` `#python` 
 > calibre is a comprehensive e-book management suite offering viewing, conversion, editing, and cataloging across major formats. Key strengths include a powerful conversion engine, cross-platform support (Linux/Windows/macOS), device synchronization, automated metadata fetching, and news-to-ebook conversion capabilities, making it ideal for personal digital library management.
@@ -6881,7 +6892,7 @@
 ## jianchang512/pyvideotrans
 
 > [!info]
-> ⭐ 19,978 · Python · 2026-12-05T18:33:26Z  
+> ⭐ 19,987 · Python · 2026-12-06T10:21:22Z  
 > [GitHub](https://github.com/jianchang512/pyvideotrans) · [Website](https://pyvideotrans.com)  
 > `#Video Translation` `#AI Dubbing` `#Voice Cloning` `#Multi-Model Integration` `#speech-to-text` `#stt` `#subtitle-translation` `#text-to-speech` `#tts` `#video-transition` 
 > pyVideoTrans is a powerful open-source video translation toolkit that automates the entire pipeline from speech recognition to AI dubbing and subtitle embedding. It integrates local and cloud APIs for ASR, LLM translation, and TTS, featuring voice cloning (F5-TTS, CosyVoice), multi-role speaker diarization, and interactive proofreading. Supports both GUI and CLI operation across Windows, macOS, and Linux, enabling efficient batch processing and video localization for content creators and developers.
@@ -6891,7 +6902,7 @@
 ## Chuyu-Team/Dism-Multi-language
 
 > [!info]
-> ⭐ 20,897 · HTML · 2026-12-05T14:39:11Z  
+> ⭐ 20,902 · HTML · 2026-12-06T11:13:36Z  
 > [GitHub](https://github.com/Chuyu-Team/Dism-Multi-language)  
 > `#Dism++` `#Multilingual-Localization` `#Windows-System-Optimization` `#XML-Resources` 
 > This repository hosts multilingual localization resources for Dism++, a Windows system optimization utility. It provides translation files for 16+ languages covering both the application interface and official website. The project includes Data.xml with system cleanup rules and a crash statistics backend. Default development language is Simplified Chinese, maintained through global translator collaboration to ensure localization quality across all language versions.
@@ -6911,7 +6922,7 @@
 ## cluic/wxauto
 
 > [!info]
-> ⭐ 7,490 · Python · 2026-12-05T07:29:43Z  
+> ⭐ 7,491 · Python · 2026-12-06T11:10:54Z  
 > [GitHub](https://github.com/cluic/wxauto) · [Website](https://wxauto.org)  
 > `#WeChat Automation` `#UIAutomation` `#Windows Native` `#automatic` `#python` `#rpa` `#wechat` `#weixin` 
 > wxauto is a Python automation library for native Windows WeChat client (v3.9.X) that leverages UIAutomation technology to directly control the desktop application. It enables sending/receiving messages, building simple chatbots, and automating WeChat interactions without web versions. Compatible with Windows 10/11 and Python 3.9+, it serves personal automation needs. Important: Discontinued in October 2025, intended solely for educational and research purposes.
@@ -6921,7 +6932,7 @@
 ## hiroi-sora/Umi-OCR
 
 > [!info]
-> ⭐ 49,248 · Python · 2026-12-05T17:20:25Z  
+> ⭐ 49,265 · Python · 2026-12-06T09:49:47Z  
 > [GitHub](https://github.com/hiroi-sora/Umi-OCR)  
 > `#Offline OCR` `#Screenshot OCR` `#PDF Text Extraction` `#Batch Processing` `#ocr` `#ocr-python` `#paddleocr` `#qml` `#qt` `#screenshot` `#umi-ocr` 
 > Umi-OCR is a free, open-source offline OCR software for Windows and Linux. It offers screenshot OCR, batch image/PDF processing, QR code recognition/generation, and formula recognition. Key technical features include a built-in high-efficiency offline engine (supporting Rapid-OCR and PaddleOCR), layout analysis and text post-processing (e.g., excluding watermarks/headers/footers), and support for CLI and HTTP API integration, meeting the needs for efficient, privacy-preserving local text recognition.
@@ -6951,7 +6962,7 @@
 ## koodo-reader/koodo-reader
 
 > [!info]
-> ⭐ 29,078 · JavaScript · 2026-12-05T17:39:01Z  
+> ⭐ 29,087 · JavaScript · 2026-12-06T10:16:23Z  
 > [GitHub](https://github.com/koodo-reader/koodo-reader) · [Website](https://koodoreader.com)  
 > `#Cross-platform Ebook Reader` `#Cloud Storage Sync` `#AI Reading Assistant` `#Multi-format Support` `#book` `#cb7` `#cbr` `#cbt` `#cbz` `#comic` `#docx` `#ebook` `#epub` `#fb2` `#html` `#markdown` `#mobi` `#pdf` `#reader` `#rtf` `#txt` `#xml` 
 > Koodo Reader is an open-source, cross-platform ebook management and reading application supporting Windows, macOS, Linux, Android, iOS, and Web. Key features include: compatibility with 15+ formats including EPUB, PDF, and MOBI; seamless synchronization via 10+ cloud services like OneDrive and Google Drive; integrated AI-powered dictionary, translation and text-to-speech; extensive customization for fonts, themes and layouts. It provides a comprehensive solution for personal digital reading management across all devices.
@@ -6961,7 +6972,7 @@
 ## jeessy2/ddns-go
 
 > [!info]
-> ⭐ 17,652 · Go · 2026-12-05T19:33:17Z  
+> ⭐ 17,655 · Go · 2026-12-06T08:33:35Z  
 > [GitHub](https://github.com/jeessy2/ddns-go)  
 > `#Dynamic DNS` `#Golang` `#Multi-DNS Providers` `#IPv6 Support` `#alidns` `#baiduyun` `#cloudflare` `#ddns` `#ddns-go` `#dnspod` `#porkbun` 
 > ddns-go is a lightweight Dynamic DNS client built with Golang, supporting 20+ major DNS providers like Aliyun, Tencent Cloud, Cloudflare and more. It automatically detects public IPv4/IPv6 address changes and synchronizes them to domain records in real-time, perfect for home broadband, small servers and IoT devices with dynamic IPs. The tool offers a user-friendly web interface, Docker deployment, system service integration, multi-platform compatibility (Windows/macOS/Linux, ARM/x86/RISC-V) and customizable webhook notifications.
@@ -6971,7 +6982,7 @@
 ## Lessica/TrollFools
 
 > [!info]
-> ⭐ 3,707 · Swift · 2026-12-05T15:41:38Z  
+> ⭐ 3,708 · Swift · 2026-12-06T01:17:29Z  
 > [GitHub](https://github.com/Lessica/TrollFools) · [Website](https://havoc.app/package/trollfools)  
 > `#Mach-O injection` `#iOS tweak` `#TrollStore` `#SwiftUI` `#dylib` `#dylib-injection` `#jailbreak` `#sideload` `#sideloading` `#sideloading-ipas` `#swiftui` `#trollstore` `#tweak` 
 > TrollFools is a lightweight tweak injection tool specifically designed for TrollStore ecosystem, leveraging insert_dylib and ChOma to perform in-place dynamic library injection directly into Mach-O binaries. It supports iOS 14-17, capable of modifying removable system applications, decrypted App Store apps, and even encrypted App Store apps with bare dynamic libraries. Written entirely in SwiftUI, it delivers a modern user interface while maintaining a small package size. The project aims to replace the problematic optool by compiling a statically linked install_name_tool, providing the jailbreak community with a more reliable and efficient solution for tweak deployment.
@@ -6981,7 +6992,7 @@
 ## Paisseon/SatellaJailed
 
 > [!info]
-> ⭐ 1,738 · Swift · 2026-12-04T22:25:00Z  
+> ⭐ 1,741 · Swift · 2026-12-06T08:10:57Z  
 > [GitHub](https://github.com/Paisseon/SatellaJailed)  
 > `#iOS Reverse Engineering` `#In-App Purchase Cracking` `#Dynamic Library Injection` 
 > SatellaJailed is an iOS 12-16 in-app purchase cracker designed for jailed and partially jailbroken devices. It employs dynamic library injection to intercept and bypass Apple's payment verification during purchase flows. The tool offers three installation methods: computer-based script patching, Azula app patching, and Esign signature integration, compatible with TrollStore and Dopamine environments. Users initiate a purchase and cancel the Apple ID confirmation popup to activate. Core functionality is enabled by default, with advanced features available for iOS 15+. Note that not all applications are supported, and success rates may vary depending on the target app.
@@ -6991,7 +7002,7 @@
 ## xiaoyaocz/dart_simple_live
 
 > [!info]
-> ⭐ 16,295 · Dart · 2026-12-05T17:14:23Z  
+> ⭐ 16,296 · Dart · 2026-12-06T10:29:52Z  
 > [GitHub](https://github.com/xiaoyaocz/dart_simple_live)  
 > `#Flutter Cross-platform` `#Live Streaming Aggregation` `#Multi-platform Support` 
 > Simple Live is a cross-platform live streaming aggregation application developed with Flutter 3.38 and Dart language. It integrates mainstream platforms including Huya, Douyu, Bilibili, and TikTok, providing a unified viewing experience. The project adopts a modular architecture with separate core library, console, mobile app, and TV client, supporting Android, iOS, Windows, macOS, Linux, and Android TV. Key features include real-time danmaku display and multi-platform synchronization. As an educational open-source project, it showcases practical implementations of live streaming protocol parsing and Flutter's full-platform development capabilities.
@@ -7001,7 +7012,7 @@
 ## mlabonne/llm-course
 
 > [!info]
-> ⭐ 85,509 · N/A · 2026-12-05T18:59:48Z  
+> ⭐ 85,547 · N/A · 2026-12-06T10:02:02Z  
 > [GitHub](https://github.com/mlabonne/llm-course) · [Website](https://mlabonne.github.io/blog/)  
 > `#Large Language Models` `#LLM Roadmaps` `#Model Fine-tuning & Deployment` `#course` `#large-language-models` `#llm` `#machine-learning` `#roadmap` 
 > This is a free, comprehensive LLM course offering structured learning paths from mathematical foundations to production deployment. The curriculum is divided into three parts: LLM Fundamentals, The LLM Scientist (focusing on building optimal models with cutting-edge techniques), and The LLM Engineer (covering application development and deployment). It provides extensive Google Colab notebooks for hands-on practice, including tools for fine-tuning, model merging, quantization, and automated evaluation. Based on the LLM Engineer's Handbook, it's designed for developers seeking practical LLM expertise.
@@ -7040,7 +7051,7 @@
 ## cmliu/edgetunnel
 
 > [!info]
-> ⭐ 50,422 · JavaScript · 2026-12-05T19:29:28Z  
+> ⭐ 50,452 · JavaScript · 2026-12-06T11:00:27Z  
 > [GitHub](https://github.com/cmliu/edgetunnel) · [Website](https://EDT-Pages.github.io/admin)  
 > `#Cloudflare Edge Computing` `#VLESS/Trojan Protocols` `#Visual Tunnel Management` `#Subscription Conversion` `#shadowsocks` `#shadowsocks-ws-tls` `#trojan` `#vless` `#vless-ws-tls` 
 > edgetunnel 2.0 is a Cloudflare Workers/Pages-based edge computing tunnel solution with deep VLESS and Trojan protocol integration. It features a visual management panel for real-time configuration, log monitoring, and traffic statistics. The built-in subscription system auto-generates configurations compatible with Clash, Sing-box, Surge and other clients. Supporting custom ProxyIP, chain proxies, and optimized APIs, it accelerates performance across Windows, Android, iOS, macOS and router firmware with flexible deployment options.
@@ -7050,7 +7061,7 @@
 ## ArchiveBox/ArchiveBox
 
 > [!info]
-> ⭐ 29,162 · Python · 2026-12-05T19:24:14Z  
+> ⭐ 29,164 · Python · 2026-12-06T06:10:53Z  
 > [GitHub](https://github.com/ArchiveBox/ArchiveBox) · [Website](https://archivebox.io)  
 > `#Web Archiving` `#Self-hosted` `#Digital Preservation` `#Open Formats` `#archivebox` `#backups` `#bookmark-archiver` `#browser-bookmarks` `#chromium` `#digipres` `#firefox` `#headless-browser` `#internet-archiving` `#pinboard` `#pocket` `#python` `#rss` `#self-hosted` `#singlefile` `#warc` `#wayback-machine` `#web-archiving` `#wget` `#youtube-dl` 
 > ArchiveBox is an open-source self-hosted web archiving solution that preserves web content from URLs, browser history, bookmarks, Pocket, Pinboard, and more. It captures comprehensive snapshots including HTML, JavaScript, PDFs, and media files in standardized formats (WARC, SQLite, JSON) ensuring long-term accessibility. The tool offers CLI, REST API, and webhook integrations for automation, with Docker support for easy deployment. Ideal for personal knowledge management, legal evidence preservation, and social media backup, it gives users full control over their archived data.
@@ -7060,7 +7071,7 @@
 ## wei/pull
 
 > [!info]
-> ⭐ 7,247 · TypeScript · 2026-12-04T15:44:02Z  
+> ⭐ 7,247 · TypeScript · 2026-12-06T07:29:06Z  
 > [GitHub](https://github.com/wei/pull) · [Website](https://github.com/apps/pull)  
 > `#GitHub App` `#fork-synchronization` `#automation` `#Deno` `#fork` `#forks-insight` `#hacktoberfest` `#probot` `#probot-app` `#probot-apps` `#pull` `#repository-management` `#reviewer` `#reviewers` `#sync` `#trigger` `#upstream` `#upstreams` 
 > Pull is a GitHub App that automates fork synchronization with upstream repositories via pull requests. Built on Deno 2.0 and TypeScript, it supports configurable merge strategies including merge, squash, rebase, and hard reset. The app periodically checks for upstream changes, automatically creates PRs with assignees and reviewers, and respects branch protection rules. With flexible YAML configuration and GitHub Enterprise Server support, it eliminates manual fork maintenance overhead and streamlines open-source collaboration workflows.
@@ -7070,7 +7081,7 @@
 ## taojy123/KeymouseGo
 
 > [!info]
-> ⭐ 10,694 · Python · 2026-12-05T17:29:22Z  
+> ⭐ 10,695 · Python · 2026-12-06T03:17:50Z  
 > [GitHub](https://github.com/taojy123/KeymouseGo) · [Website](http://taojy123.github.io/KeymouseGo)  
 > `#Python Input Control` `#Desktop Automation` `#JSON5 Scripting` `#Hotkey Macro` `#automate` `#keyboard` `#mouse` `#python` `#simulation` 
 > KeymouseGo is a lightweight cross-platform automation tool that records mouse and keyboard actions into JSON5 scripts for playback. Supporting Windows/Linux/macOS, it offers both GUI and CLI modes with configurable execution count and hotkeys. Built on Python and pynput, it enables automating repetitive tasks like office work and testing without programming knowledge, serving as a compact alternative to key wizard software.
@@ -7080,7 +7091,7 @@
 ## notionnext-org/NotionNext
 
 > [!info]
-> ⭐ 11,941 · JavaScript · 2026-12-05T11:04:48Z  
+> ⭐ 11,945 · JavaScript · 2026-12-06T06:55:27Z  
 > [GitHub](https://github.com/notionnext-org/NotionNext) · [Website](https://notionnext.tangly1024.com)  
 > `#Creator Website` `#Next.js` `#Notion API` `#Static Site Generation` `#blog` `#nextjs` `#notion` `#react` `#tailwindcss` `#vercel` `#zeabur` 
 > NotionNext is a visually appealing static blog system built with Next.js and Notion API, supporting multiple deployment options like Vercel for zero-server website setup. Designed for creators, it seamlessly transforms Notion pages into blog content with theme customization, SEO optimization, and automated deployment, significantly lowering technical barriers.
@@ -7100,7 +7111,7 @@
 ## geekan/HowToLiveLonger
 
 > [!info]
-> ⭐ 36,366 · HTML · 2026-12-05T18:05:15Z  
+> ⭐ 36,370 · HTML · 2026-12-06T03:41:14Z  
 > [GitHub](https://github.com/geekan/HowToLiveLonger) · [Website](https://geekan.github.io/HowToLiveLonger/)  
 > `#Programmer Health` `#Longevity Science` `#Quantified Health Metrics` `#github-pages` `#health` `#livelonger` `#longevity` `#multilingual` `#programmer` 
 > Tailored for programmers, this guide leverages all-cause mortality (ACM) research to deliver quantified longevity strategies. Key actions include dietary optimization (e.g., fruits/nuts reducing ACM by 27%), racket sports (47% ACM reduction), and sleep management (7-hour optimum), targeting 66.67% ACM decrease and ~20-year lifespan gain. Unique for its input-output framework and evidence-based controversy analysis, addressing sedentary occupational health risks.
@@ -7110,7 +7121,7 @@
 ## bookfere/Ebook-Translator-Calibre-Plugin
 
 > [!info]
-> ⭐ 2,705 · Python · 2026-12-05T01:19:49Z  
+> ⭐ 2,704 · Python · 2026-12-06T11:03:01Z  
 > [GitHub](https://github.com/bookfere/Ebook-Translator-Calibre-Plugin) · [Website](https://translator.bookfere.com)  
 > `#Calibre Plugin` `#Multi-engine Translation` `#Ebook Localization` `#Batch Processing` `#bilingual` `#calibre` `#calibre-plugin` `#chatgpt` `#deepl` `#epub` `#kindle` `#openai` `#translate` `#translator` 
 > Bookfere Ebook Translator is a professional Calibre plugin integrating Google Translate, DeepL, ChatGPT, Gemini, and custom APIs to translate ebooks across 48 input formats. It offers advanced and batch modes, parallel processing, intelligent caching, and seamless Calibre library integration, delivering a robust solution for cross-language reading and ebook localization with extensive customization options and format compatibility.
@@ -7130,7 +7141,7 @@
 ## Molunerfinn/PicGo
 
 > [!info]
-> ⭐ 27,539 · TypeScript · 2026-12-05T16:47:03Z  
+> ⭐ 27,542 · TypeScript · 2026-12-06T11:06:37Z  
 > [GitHub](https://github.com/Molunerfinn/PicGo) · [Website](https://picgo.app/)  
 > `#Image Uploader` `#Editor Integration` `#Plugin Architecture` `#Creator Productivity` `#aliyun-oss` `#cloudflare-r2` `#dsh-plugin` `#electron` `#electron-app` `#electron-vue` `#github` `#image` `#imageuploader` `#imgur` `#imgur-uploader` `#qiniu` `#s3-uploader` `#smms` `#tencent-cos` `#upyun` `#vue` `#weibo` 
 > PicGo is the ultimate image uploader for efficient creators, seamlessly integrating with Obsidian, VS Code, Typora and other editors. Supporting 60+ image hosts (GitHub, Alibaba Cloud OSS, AWS S3), it enables instant uploads via drag-and-drop/clipboard/hotkeys with auto-copied links. Its extensible plugin system adds support for Cloudflare R2 and more, eliminating context switching to maximize creative focus.
@@ -7150,7 +7161,7 @@
 ## ngosang/trackerslist
 
 > [!info]
-> ⭐ 55,913 · N/A · 2026-12-05T18:48:11Z  
+> ⭐ 55,917 · N/A · 2026-12-06T08:03:51Z  
 > [GitHub](https://github.com/ngosang/trackerslist) · [Website](https://ngosang.github.io/trackerslist/)  
 > `#BitTorrent` `#P2P Networking` `#Automated Updates` `#Decentralization` `#bittorrent` `#bittorrent-tracker` `#bittorrent-trackers` `#http` `#list` `#lists` `#public-tracker` `#public-trackers` `#torrent` `#tracker` `#trackers` `#trackerslist` `#udp` `#webtorrent` `#ws` 
 > Daily automatically updated public BitTorrent tracker lists supporting multiple protocols including UDP, HTTP, HTTPS, WebSocket, i2p and Yggdrasil. Provides both domain and IP address formats, with automated deduplication to optimize P2P file sharing connectivity and stability for BT clients and decentralized network applications.
@@ -7170,7 +7181,7 @@
 ## LiLittleCat/awesome-free-chatgpt
 
 > [!info]
-> ⭐ 21,398 · Python · 2026-12-05T15:19:27Z  
+> ⭐ 21,400 · Python · 2026-12-06T10:39:33Z  
 > [GitHub](https://github.com/LiLittleCat/awesome-free-chatgpt)  
 > `#ChatGPT Mirror` `#Free AI Tools` `#AI Resource Aggregation` `#awesome` `#awesome-list` `#chat` `#chatgpt` `#free` `#freechatgpt` 
 > This repository maintains a continuously updated list of 312 free ChatGPT mirror sites, offering developers, researchers, and general users easy access to AI models like GPT-4, Claude, and DeepSeek without login or low barriers. It categorizes sites by free tiers, login requirements, and model support, while providing alternatives, self-hosting guides, prompt engineering resources, and developer tools for convenient AI tool discovery and implementation.
@@ -7200,7 +7211,7 @@
 ## awesome-selfhosted/awesome-selfhosted
 
 > [!info]
-> ⭐ 343,441 · N/A · 2026-12-05T19:33:44Z  
+> ⭐ 343,618 · N/A · 2026-12-06T11:17:29Z  
 > [GitHub](https://github.com/awesome-selfhosted/awesome-selfhosted) · [Website](https://awesome-selfhosted.net/)  
 > `#Self-hosting` `#Open Source` `#Private Deployment` `#Network Services` `#awesome` `#awesome-list` `#cloud` `#free-software` `#hosting` `#privacy` `#self-hosted` `#selfhosted` 
 > A comprehensive directory of self-hostable open-source network services and web applications spanning communications, storage, management, media, and dozens of categories. It enables private deployment alternatives to SaaS, empowering data sovereignty, privacy protection, and infrastructure autonomy. Continuously maintained with automated dead link validation and project health monitoring, it serves as the definitive reference for building and maintaining a self-hosted server ecosystem.
@@ -7210,7 +7221,7 @@
 ## programthink/books
 
 > [!info]
-> ⭐ 20,544 · N/A · 2026-12-05T07:21:52Z  
+> ⭐ 20,544 · N/A · 2026-12-06T10:49:24Z  
 > [GitHub](https://github.com/programthink/books)  
 > `#P2P Sync` `#Decentralized Distribution` `#Digital Library` `#Censorship-Resistant` 
 > This repository hosts cross-disciplinary e-books curated by 'ProgramThink', covering politics, technology, and more. Its core innovation leverages Resilio Sync P2P technology for decentralized distribution, enabling censorship-resistant, auto-syncing downloads without VPN. It provides comprehensive format support (PDF/EPUB/MOBI) and detailed technical guides, forming a robust anti-censorship digital knowledge dissemination system.
@@ -7220,7 +7231,7 @@
 ## yihong0618/bilingual_book_maker
 
 > [!info]
-> ⭐ 9,974 · Python · 2026-12-05T19:15:05Z  
+> ⭐ 9,973 · Python · 2026-12-06T04:13:48Z  
 > [GitHub](https://github.com/yihong0618/bilingual_book_maker)  
 > `#LLM Translation` `#Bilingual eBooks` `#Public Domain` `#Multi-model Integration` 
 > bilingual_book_maker is an AI-powered tool for creating bilingual e-books from epub/txt/pdf/srt files. Key features: integrates multiple LLMs including GPT-4, Claude, and Gemini via litellm for unified non-OpenAI model management; context-aware translation preserves semantic coherence across paragraphs; automatic load balancing across models prevents rate limiting and optimizes API costs; provides CLI for batch processing; specifically designed for public domain works to avoid copyright infringement risks while supporting parallel API keys.
@@ -7230,7 +7241,7 @@
 ## Anduin2017/HowToCook
 
 > [!info]
-> ⭐ 104,564 · N/A · 2026-12-05T17:39:48Z  
+> ⭐ 104,582 · N/A · 2026-12-06T10:01:27Z  
 > [GitHub](https://github.com/Anduin2017/HowToCook) · [Website](https://howtocook.aiursoft.com)  
 > `#Programmer Cooking` `#Structured Recipes` `#Open Source Community` `#Engineering Mindset` `#chinese` `#cookbook` `#cooking` `#dishes` `#recipes` 
 > An open-source cooking guide specifically designed for programmers, reconstructing recipes with code-like thinking. Each dish features precise ingredient lists, standardized procedures, and quantified cooking parameters as rigorously as writing code. The project includes engineering features like Docker deployment, CI/CD automation, and PDF export, with a complete contribution system. Through technical metaphors and structured documentation, it transforms cooking into a programmable deterministic process, lowering the barrier for programmers to cook at home.
